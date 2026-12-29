@@ -1,0 +1,1952 @@
+Compiled from "FinalTechItemStacks.java"
+public final class io.taraxacum.finaltech.setup.FinalTechItemStacks {
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack GEARWHEEL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack UNORDERED_DUST;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ORDERED_DUST;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BUG;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ETHER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BOX;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENTROPY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack COPY_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ANNULAR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SINGULARITY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SPIROCHETE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SHELL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack PHONY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack JUSTIFIABILITY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EQUIVALENT_CONCEPT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack WATER_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LAVA_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MILK_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack FLINT_AND_STEEL_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack QUANTITY_MODULE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_QUANTITY_MODULE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_QUANTITY_MODULE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_FALSE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_TRUE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_ZERO;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_ONE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_TWO;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_THREE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_FOUR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_FIVE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_SIX;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_SEVEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_EIGHT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_NINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_TEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_ELEVEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_TWELVE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_THIRTEEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_FOURTEEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_FIFTEEN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack POTION_EFFECT_COMPRESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack POTION_EFFECT_DILATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack POTION_EFFECT_PURIFIER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack GRAVITY_REVERSAL_RUNE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STAFF_ELEMENTAL_LINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MENU_VIEWER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ROUTE_VIEWER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOCATION_RECORDER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_CONFIGURATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack PORTABLE_ENERGY_STORAGE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENTROPY_CLEANER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_CHARGE_CARD_L1;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_CHARGE_CARD_L2;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_CHARGE_CARD_L3;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACCELERATE_CARD_L1;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACCELERATE_CARD_L2;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACCELERATE_CARD_L3;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACTIVATE_CARD_L1;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACTIVATE_CARD_L2;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MACHINE_ACTIVATE_CARD_L3;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_CARD_K;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_CARD_M;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_CARD_B;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_CARD_T;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_CARD_Q;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MAGIC_HYPNOTIC;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack RESEARCH_UNLOCK_TICKET;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SUPER_SHOVEL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ULTIMATE_SHOVEL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SUPER_PICKAXE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ULTIMATE_PICKAXE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SUPER_AXE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ULTIMATE_AXE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SUPER_HOE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ULTIMATE_HOE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BASIC_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CARBONADO_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_STACK_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ORDERED_DUST_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TIME_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_CHARGE_BASE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_CHARGE_BASE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SMALL_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MEDIUM_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BIG_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LARGE_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CARBONADO_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_STACK_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TIME_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack NORMAL_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack VARIABLE_WIRE_RESISTANCE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack VARIABLE_WIRE_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack NORMAL_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIVIDED_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LIMITED_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STACK_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIVIDED_LIMITED_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIVIDED_STACK_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LIMITED_STACK_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack RANDOM_INPUT_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack RANDOM_OUTPUT_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack RANDOM_ACCESS_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DISTRIBUTE_LEFT_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DISTRIBUTE_RIGHT_STORAGE_UNIT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STORAGE_INTERACT_PORT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STORAGE_INSERT_PORT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STORAGE_WITHDRAW_PORT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STORAGE_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack REMOTE_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONSUMABLE_REMOTE_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONFIGURABLE_REMOTE_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EXPANDED_CONSUMABLE_REMOTE_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack RANDOM_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack AREA_ACCESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TRANSPORTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONSUMABLE_TRANSPORTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONFIGURABLE_TRANSPORTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EXPANDED_CONSUMABLE_TRANSPORTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EXPANDED_CONFIGURABLE_TRANSPORTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_COMPARATOR_NOTNULL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_COMPARATOR_AMOUNT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_COMPARATOR_SIMILAR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_COMPARATOR_EQUAL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_CRAFTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGIT_ADDER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BASIC_FRAME_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack POINT_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MESH_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LINE_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOCATION_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_POINT_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_MESH_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_LINE_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_LOCATION_TRANSFER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONFIGURATION_COPIER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONFIGURATION_PASTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CLICK_WORK_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SIMULATE_CLICK_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CONSUMABLE_SIMULATE_CLICK_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BEDROCK_CRAFT_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_CRAFTING_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CARD_OPERATION_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ELECTRIC_REACTOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ORDERED_DUST_FACTORY_DIRT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ORDERED_DUST_FACTORY_STONE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack EQUIVALENT_EXCHANGE_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ITEM_SERIALIZATION_CONSTRUCTOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ITEM_DESERIALIZE_PARSER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ETHER_MINER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_INPUT_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGY_OUTPUT_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ITEM_DISMANTLE_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack AUTO_ITEM_DISMANTLE_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_AUTO_CRAFT_FRAME;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MULTI_FRAME_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ITEM_FIXER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack COBBLESTONE_FACTORY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack FUEL_CHARGER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack FUEL_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack FUEL_OPERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OPERATION_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENERGIZED_OPERATION_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack OVERLOADED_OPERATION_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack CURE_TOWER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack PURIFY_LEVEL_TOWER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack PURIFY_TIME_TOWER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_CRAFT_MACHINE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_CRAFTING_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_ENHANCED_CRAFTING_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_GRIND_STONE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_ARMOR_FORGE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_ORE_CRUSHER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_COMPRESSOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_SMELTERY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_PRESSURE_CHAMBER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_MAGIC_WORKBENCH;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_ORE_WASHER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_COMPOSTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_GOLD_PAN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_CRUCIBLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_JUICER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_ANCIENT_ALTAR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MANUAL_HEATED_PRESSURE_CHAMBER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack BASIC_LOGIC_FACTORY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_COMPOSTER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_JUICER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_FURNACE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_GOLD_PAN;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_DUST_WASHER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_INGOT_FACTORY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_CRUCIBLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_ORE_GRINDER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_HEATED_PRESSURE_CHAMBER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_INGOT_PULVERIZER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_AUTO_DRIER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_PRESS;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_FOOD_FACTORY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_FREEZER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_CARBON_PRESS;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_SMELTERY;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack GRAVEL_CONVERSION;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack SOUL_SAND_CONVERSION;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_TO_DIGITAL_CONVERSION;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_EXTRACTION;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LIQUID_CARD_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack LOGIC_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack DIGITAL_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack STRING;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENTROPY_SEED;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_MACHINE_CHARGE_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_MACHINE_ACCELERATE_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_MACHINE_ACTIVATE_CARD;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_QUANTITY_MODULE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_OPERATION_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ENTROPY_CONSTRUCTOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_EXPANDED_CAPACITOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_GENERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack ADVANCED_AUTO_CRAFT;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_ITEM_DISMANTLE_TABLE;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_ACCELERATOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_ITEM_DESERIALIZE_PARSER;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack MATRIX_REACTOR;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TROPHY_MEAWERFUL;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TROPHY_QYhB05;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TROPHY_SHIXINZIA;
+
+  public static final io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack TROPHY_BALUGAQ;
+
+  public io.taraxacum.finaltech.setup.FinalTechItemStacks();
+    Code:
+aload_0
+invokespecial Object."<init>":()V
+return
+
+  static {};
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_GEARWHEEL
+getstatic Material.REDSTONE_TORCH:Material;
+ldc String Gear Wheel
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic GEARWHEEL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_UNORDERED_DUST
+getstatic Material.WHEAT_SEEDS:Material;
+ldc String Unordered Dust
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic UNORDERED_DUST:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_ORDERED_DUST
+getstatic Material.SLIME_BALL:Material;
+ldc String Ordered Dust
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ORDERED_DUST:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_BUG
+getstatic Material.BONE_MEAL:Material;
+ldc String Bug
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BUG:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_ETHER
+getstatic Material.BLACK_DYE:Material;
+ldc String Ether
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ETHER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_BOX
+getstatic Material.CHEST:Material;
+ldc String Box
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BOX:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_SHINE
+getstatic Material.GLOWSTONE_DUST:Material;
+ldc String Shine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_ENTROPY
+getstatic Material.COAL:Material;
+ldc String Entropy
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENTROPY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_COPY_CARD
+getstatic Material.FLINT:Material;
+ldc String Copy Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic COPY_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_ANNULAR
+getstatic Material.BOWL:Material;
+ldc String Annular
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ANNULAR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_SINGULARITY
+getstatic Material.NETHER_STAR:Material;
+ldc String Singularity
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SINGULARITY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_SPIROCHETE
+getstatic Material.STRING:Material;
+ldc String Spirochete
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SPIROCHETE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_SHELL
+getstatic Material.NETHERITE_SCRAP:Material;
+ldc String Shell
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SHELL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_PHONY
+getstatic Material.END_CRYSTAL:Material;
+ldc String Phony
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic PHONY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_JUSTIFIABILITY
+getstatic Material.BLACK_CONCRETE:Material;
+ldc String Justifiability
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic JUSTIFIABILITY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_EQUIVALENT_CONCEPT
+getstatic Material.BLACK_CONCRETE:Material;
+ldc String Equivalent Concept
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EQUIVALENT_CONCEPT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_WATER_CARD
+getstatic Material.PAPER:Material;
+ldc String Water Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic WATER_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_LAVA_CARD
+getstatic Material.PAPER:Material;
+ldc String Lava Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LAVA_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_MILK_CARD
+getstatic Material.PAPER:Material;
+ldc String Milk Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MILK_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_FLINT_AND_STEEL_CARD
+getstatic Material.PAPER:Material;
+ldc String Flint And Steel Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic FLINT_AND_STEEL_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_QUANTITY_MODULE
+getstatic Material.AMETHYST_SHARD:Material;
+ldc String Quantity Module
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic QUANTITY_MODULE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_ENERGIZED_QUANTITY_MODULE
+getstatic Material.AMETHYST_SHARD:Material;
+ldc String Energized Quantity Module
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_OVERLOADED_QUANTITY_MODULE
+getstatic Material.AMETHYST_SHARD:Material;
+ldc String Overloaded Quantity Module
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_LOGIC_FALSE
+getstatic Material.STICK:Material;
+ldc String LOGIC FALSE
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_FALSE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_LOGIC_TRUE
+getstatic Material.STICK:Material;
+ldc String LOGIC TRUE
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_TRUE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc String _FINALTECH_DIGITAL_ZERO
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 0
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_ZERO:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_ONE
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 1
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_ONE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_TWO
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 2
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_TWO:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_THREE
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 3
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_THREE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_FOUR
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 4
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_FOUR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_FIVE
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 5
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_FIVE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_SIX
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 6
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_SIX:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_SEVEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 7
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_SEVEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_EIGHT
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 8
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_EIGHT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_NINE
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 9
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_NINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_TEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 10
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_TEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_ELEVEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 11
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_ELEVEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_TWELVE
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 12
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_TWELVE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_THIRTEEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 13
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_THIRTEEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_FOURTEEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 14
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_FOURTEEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_FIFTEEN
+getstatic Material.BLAZE_ROD:Material;
+ldc_w String DIGITAL 15
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_FIFTEEN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_POTION_EFFECT_COMPRESSOR
+getstatic Material.GOLD_INGOT:Material;
+ldc_w String Potion Effect Compressor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic POTION_EFFECT_COMPRESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_POTION_EFFECT_DILATOR
+getstatic Material.COPPER_INGOT:Material;
+ldc_w String Potion Effect Dilator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic POTION_EFFECT_DILATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_POTION_EFFECT_PURIFIER
+getstatic Material.IRON_INGOT:Material;
+ldc_w String Potion Effect Purifier
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic POTION_EFFECT_PURIFIER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_GRAVITY_REVERSAL_RUNE
+getstatic Material.FEATHER:Material;
+ldc_w String Gravity Reversal Rune
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic GRAVITY_REVERSAL_RUNE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STAFF_ELEMENTAL_LINE
+getstatic Material.STICK:Material;
+ldc_w String &6Elemental Staff &7- &f&oLine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STAFF_ELEMENTAL_LINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MENU_VIEWER
+getstatic Material.SPYGLASS:Material;
+ldc_w String Menu Viewer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MENU_VIEWER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ROUTE_VIEWER
+getstatic Material.ENDER_EYE:Material;
+ldc_w String Route Viewer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ROUTE_VIEWER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOCATION_RECORDER
+getstatic Material.COMPASS:Material;
+ldc_w String Location Recorder
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOCATION_RECORDER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_CONFIGURATOR
+getstatic Material.CLOCK:Material;
+ldc_w String Machine Configurator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_CONFIGURATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_PORTABLE_ENERGY_STORAGE
+getstatic Material.FISHING_ROD:Material;
+ldc_w String Portable Energy Storage
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic PORTABLE_ENERGY_STORAGE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENTROPY_CLEANER
+getstatic Material.STICK:Material;
+ldc_w String Entropy Cleaner
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENTROPY_CLEANER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_CHARGE_CARD_L1
+getstatic Material.BRICK:Material;
+ldc_w String Charge Card L1
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_CHARGE_CARD_L1:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_CHARGE_CARD_L2
+getstatic Material.BRICK:Material;
+ldc_w String Charge Card L2
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_CHARGE_CARD_L2:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_CHARGE_CARD_L3
+getstatic Material.BRICK:Material;
+ldc_w String Charge Card L3
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_CHARGE_CARD_L3:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACCELERATE_CARD_L1
+getstatic Material.NETHER_BRICK:Material;
+ldc_w String Accelerate Card L1
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACCELERATE_CARD_L1:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACCELERATE_CARD_L2
+getstatic Material.NETHER_BRICK:Material;
+ldc_w String Accelerate Card L2
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACCELERATE_CARD_L2:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACCELERATE_CARD_L3
+getstatic Material.NETHER_BRICK:Material;
+ldc_w String Accelerate Card L3
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACCELERATE_CARD_L3:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACTIVATE_CARD_L1
+getstatic Material.COPPER_INGOT:Material;
+ldc_w String Activate Card L1
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACTIVATE_CARD_L1:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACTIVATE_CARD_L2
+getstatic Material.COPPER_INGOT:Material;
+ldc_w String Activate Card L2
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACTIVATE_CARD_L2:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MACHINE_ACTIVATE_CARD_L3
+getstatic Material.COPPER_INGOT:Material;
+ldc_w String Activate Card L3
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MACHINE_ACTIVATE_CARD_L3:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_CARD_K
+getstatic Material.PAPER:Material;
+ldc_w String Energy Card - 1K
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_CARD_K:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_CARD_M
+getstatic Material.PAPER:Material;
+ldc_w String Energy Card - 1M
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_CARD_M:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_CARD_B
+getstatic Material.PAPER:Material;
+ldc_w String Energy Card - 1B
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_CARD_B:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_CARD_T
+getstatic Material.PAPER:Material;
+ldc_w String Energy Card - 1T
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_CARD_T:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_CARD_Q
+getstatic Material.PAPER:Material;
+ldc_w String Energy Card - 1Q
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_CARD_Q:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MAGIC_HYPNOTIC
+getstatic Material.DRAGON_BREATH:Material;
+ldc_w String Magic Hypnotic
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MAGIC_HYPNOTIC:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_RESEARCH_UNLOCK_TICKET
+getstatic Material.ENCHANTED_BOOK:Material;
+ldc_w String Research Unlock Ticket
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic RESEARCH_UNLOCK_TICKET:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SUPER_SHOVEL
+getstatic Material.IRON_SHOVEL:Material;
+ldc_w String Super Shovel
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SUPER_SHOVEL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ULTIMATE_SHOVEL
+getstatic Material.DIAMOND_SHOVEL:Material;
+ldc_w String Ultimate Shovel
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ULTIMATE_SHOVEL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SUPER_PICKAXE
+getstatic Material.IRON_PICKAXE:Material;
+ldc_w String Super Pickaxe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SUPER_PICKAXE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ULTIMATE_PICKAXE
+getstatic Material.DIAMOND_PICKAXE:Material;
+ldc_w String Ultimate Pickaxe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ULTIMATE_PICKAXE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SUPER_AXE
+getstatic Material.IRON_AXE:Material;
+ldc_w String Super Axe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SUPER_AXE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ULTIMATE_AXE
+getstatic Material.DIAMOND_AXE:Material;
+ldc_w String Ultimate Axe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ULTIMATE_AXE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SUPER_HOE
+getstatic Material.IRON_HOE:Material;
+ldc_w String Super Hoe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SUPER_HOE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ULTIMATE_HOE
+getstatic Material.DIAMOND_HOE:Material;
+ldc_w String Ultimate Hoe
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ULTIMATE_HOE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_BASIC_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Basic Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BASIC_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Advanced Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CARBONADO_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Carbonado Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CARBONADO_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Energized Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_STACK_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Energized Stack Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_STACK_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_GENERATOR
+getstatic Material.GLOWSTONE:Material;
+ldc_w String Overloaded Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ORDERED_DUST_GENERATOR
+getstatic Material.BROWN_MUSHROOM_BLOCK:Material;
+ldc_w String Ordered Dust Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ORDERED_DUST_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TIME_GENERATOR
+getstatic Material.MUSHROOM_STEM:Material;
+ldc_w String Time Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic TIME_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_CHARGE_BASE
+getstatic Material.CRIMSON_FENCE:Material;
+ldc_w String Energized Charge Base
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_CHARGE_BASE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_CHARGE_BASE
+getstatic Material.WARPED_FENCE:Material;
+ldc_w String Overloaded Charge Base
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_CHARGE_BASE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SMALL_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Small Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SMALL_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MEDIUM_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Medium Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MEDIUM_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_BIG_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Big Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BIG_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LARGE_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Large Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LARGE_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CARBONADO_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Carbonado Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CARBONADO_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Energized Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_STACK_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Energized Stack Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_STACK_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Overloaded Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TIME_CAPACITOR
+getstatic Material.BLUE_STAINED_GLASS:Material;
+ldc_w String Time Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic TIME_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_NORMAL_ELECTRICITY_SHOOT_PILE
+getstatic Material.DISPENSER:Material;
+ldc_w String Normal Electricity Shoot Pile
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic NORMAL_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE
+getstatic Material.DISPENSER:Material;
+ldc_w String Normal Electricity Shoot Pile - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE
+getstatic Material.DISPENSER:Material;
+ldc_w String Normal Electricity Shoot Pile - Configurable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_ELECTRICITY_SHOOT_PILE
+getstatic Material.DISPENSER:Material;
+ldc_w String Energized Electricity Shoot Pile
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_ELECTRICITY_SHOOT_PILE
+getstatic Material.DISPENSER:Material;
+ldc_w String Overloaded Electricity Shoot Pile
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_VARIABLE_WIRE_RESISTANCE
+getstatic Material.RED_STAINED_GLASS:Material;
+ldc_w String Variable Wire（Resistance）
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic VARIABLE_WIRE_RESISTANCE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_VARIABLE_WIRE_CAPACITOR
+getstatic Material.GREEN_STAINED_GLASS:Material;
+ldc_w String Variable Wire（Capacitor）
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic VARIABLE_WIRE_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_ACCELERATOR
+getstatic Material.TARGET:Material;
+ldc_w String Energized Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_ACCELERATOR
+getstatic Material.TARGET:Material;
+ldc_w String Overloaded Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_NORMAL_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Normal
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic NORMAL_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIVIDED_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Divided
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIVIDED_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LIMITED_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Limited
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LIMITED_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STACK_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Stack
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STACK_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIVIDED_LIMITED_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Divided | Limited
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIVIDED_LIMITED_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIVIDED_STACK_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Divided | Stack
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIVIDED_STACK_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LIMITED_STACK_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Storage Unit - Limited | Stack
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LIMITED_STACK_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_RANDOM_INPUT_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Random Input Storage Unit
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic RANDOM_INPUT_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_RANDOM_OUTPUT_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Random Output Storage Unit
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic RANDOM_OUTPUT_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_RANDOM_ACCESS_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Random Access Storage Unit
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic RANDOM_ACCESS_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DISTRIBUTE_LEFT_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Distribute Left Storage Unit
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DISTRIBUTE_LEFT_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DISTRIBUTE_RIGHT_STORAGE_UNIT
+getstatic Material.GLASS:Material;
+ldc_w String Distribute Right Storage Unit
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DISTRIBUTE_RIGHT_STORAGE_UNIT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STORAGE_INTERACT_PORT
+getstatic Material.BOOKSHELF:Material;
+ldc_w String Storage Interact Port
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STORAGE_INTERACT_PORT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STORAGE_INSERT_PORT
+getstatic Material.BOOKSHELF:Material;
+ldc_w String Storage Insert Port
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STORAGE_INSERT_PORT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STORAGE_WITHDRAW_PORT
+getstatic Material.BOOKSHELF:Material;
+ldc_w String Storage Withdraw Port
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STORAGE_WITHDRAW_PORT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STORAGE_CARD
+getstatic Material.MUSIC_DISC_BLOCKS:Material;
+ldc_w String Storage Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STORAGE_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_REMOTE_ACCESSOR
+getstatic Material.OBSERVER:Material;
+ldc_w String Remote Accessor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic REMOTE_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONSUMABLE_REMOTE_ACCESSOR
+getstatic Material.OBSERVER:Material;
+ldc_w String Remote Accessor - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONFIGURABLE_REMOTE_ACCESSOR
+getstatic Material.OBSERVER:Material;
+ldc_w String Remote Accessor - Configurable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_EXPANDED_CONSUMABLE_REMOTE_ACCESSOR
+getstatic Material.OBSERVER:Material;
+ldc_w String Expanded Remote Accessor - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR
+getstatic Material.OBSERVER:Material;
+ldc_w String Expanded Remote Accessor - Configurable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_RANDOM_ACCESSOR
+getstatic Material.CHISELED_STONE_BRICKS:Material;
+ldc_w String Random Accessor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic RANDOM_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_AREA_ACCESSOR
+getstatic Material.REDSTONE_LAMP:Material;
+ldc_w String Area Accessor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic AREA_ACCESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TRANSPORTER
+getstatic Material.PISTON:Material;
+ldc_w String Transporter
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic TRANSPORTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONSUMABLE_TRANSPORTER
+getstatic Material.PISTON:Material;
+ldc_w String Transporter - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONFIGURABLE_TRANSPORTER
+getstatic Material.PISTON:Material;
+ldc_w String Transporter - Configurable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_EXPANDED_CONSUMABLE_TRANSPORTER
+getstatic Material.PISTON:Material;
+ldc_w String Expanded Transporter - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EXPANDED_CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_EXPANDED_CONFIGURABLE_TRANSPORTER
+getstatic Material.PISTON:Material;
+ldc_w String Expanded Transporter - Configurable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EXPANDED_CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_COMPARATOR_NOTNULL
+getstatic Material.STONE_BRICKS:Material;
+ldc_w String Logic Comparator - Not Null
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_COMPARATOR_NOTNULL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_COMPARATOR_AMOUNT
+getstatic Material.STONE_BRICKS:Material;
+ldc_w String Logic Comparator - Same Amount
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_COMPARATOR_AMOUNT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_COMPARATOR_SIMILAR
+getstatic Material.STONE_BRICKS:Material;
+ldc_w String Logic Comparator - Similar Without Amount
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_COMPARATOR_SIMILAR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_COMPARATOR_EQUAL
+getstatic Material.STONE_BRICKS:Material;
+ldc_w String Logic Comparator - Equal
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_COMPARATOR_EQUAL:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_CRAFTER
+getstatic Material.LOOM:Material;
+ldc_w String Logic Crafter
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_CRAFTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGIT_ADDER
+getstatic Material.SMITHING_TABLE:Material;
+ldc_w String Digit Adder
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGIT_ADDER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_BASIC_FRAME_MACHINE
+getstatic Material.STONE:Material;
+ldc_w String Basic Frame Machine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BASIC_FRAME_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_POINT_TRANSFER
+getstatic Material.END_ROD:Material;
+ldc_w String Point Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic POINT_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MESH_TRANSFER
+getstatic Material.TINTED_GLASS:Material;
+ldc_w String Station Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MESH_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LINE_TRANSFER
+getstatic Material.DROPPER:Material;
+ldc_w String Line Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LINE_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOCATION_TRANSFER
+getstatic Material.NOTE_BLOCK:Material;
+ldc_w String Location Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOCATION_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_POINT_TRANSFER
+getstatic Material.END_ROD:Material;
+ldc_w String Advanced Point Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_POINT_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_MESH_TRANSFER
+getstatic Material.TINTED_GLASS:Material;
+ldc_w String Advanced Station Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_MESH_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_LINE_TRANSFER
+getstatic Material.DROPPER:Material;
+ldc_w String Advanced Line Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_LINE_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_LOCATION_TRANSFER
+getstatic Material.NOTE_BLOCK:Material;
+ldc_w String Advanced Location Transfer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_LOCATION_TRANSFER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONFIGURATION_COPIER
+getstatic Material.STICKY_PISTON:Material;
+ldc_w String Configuration Copier
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONFIGURATION_COPIER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONFIGURATION_PASTER
+getstatic Material.STICKY_PISTON:Material;
+ldc_w String Configuration Paster
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONFIGURATION_PASTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CLICK_WORK_MACHINE
+getstatic Material.RED_NETHER_BRICKS:Material;
+ldc_w String Click Work Machine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CLICK_WORK_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SIMULATE_CLICK_MACHINE
+getstatic Material.EMERALD_BLOCK:Material;
+ldc_w String Simulate Click Machine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CONSUMABLE_SIMULATE_CLICK_MACHINE
+getstatic Material.EMERALD_BLOCK:Material;
+ldc_w String Simulate Click Machine - Consumable
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CONSUMABLE_SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_BEDROCK_CRAFT_TABLE
+getstatic Material.CRAFTING_TABLE:Material;
+ldc_w String Bedrock Craft Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BEDROCK_CRAFT_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_CRAFTING_TABLE
+getstatic Material.LECTERN:Material;
+ldc_w String Matrix Crafting Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_CRAFTING_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CARD_OPERATION_TABLE
+getstatic Material.CARTOGRAPHY_TABLE:Material;
+ldc_w String Card Operation Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CARD_OPERATION_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ELECTRIC_REACTOR
+getstatic Material.REDSTONE_LAMP:Material;
+ldc_w String ElectricReactor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ELECTRIC_REACTOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ORDERED_DUST_FACTORY_DIRT
+getstatic Material.DIRT:Material;
+ldc_w String Ordered Dust Factory
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ORDERED_DUST_FACTORY_DIRT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ORDERED_DUST_FACTORY_STONE
+getstatic Material.COBBLESTONE:Material;
+ldc_w String Ordered Dust Factory
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ORDERED_DUST_FACTORY_STONE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_EQUIVALENT_EXCHANGE_TABLE
+getstatic Material.RESPAWN_ANCHOR:Material;
+ldc_w String Equivalent Exchange Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic EQUIVALENT_EXCHANGE_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ITEM_SERIALIZATION_CONSTRUCTOR
+getstatic Material.AMETHYST_BLOCK:Material;
+ldc_w String Item Seriazilation Constructor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ITEM_DESERIALIZE_PARSER
+getstatic Material.BUDDING_AMETHYST:Material;
+ldc_w String Item Deserialize Parser
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ETHER_MINER
+getstatic Material.CHISELED_DEEPSLATE:Material;
+ldc_w String Ether Miner
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ETHER_MINER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_TABLE
+getstatic Material.CHISELED_SANDSTONE:Material;
+ldc_w String Energy table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_INPUT_TABLE
+getstatic Material.CHISELED_SANDSTONE:Material;
+ldc_w String Energy Input table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_INPUT_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGY_OUTPUT_TABLE
+getstatic Material.CHISELED_SANDSTONE:Material;
+ldc_w String Energy Output table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGY_OUTPUT_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ITEM_DISMANTLE_TABLE
+getstatic Material.OXIDIZED_CUT_COPPER:Material;
+ldc_w String Item Dismantle Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_AUTO_ITEM_DISMANTLE_TABLE
+getstatic Material.CUT_COPPER:Material;
+ldc_w String Auto Item Dismantle Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic AUTO_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_AUTO_CRAFT_FRAME
+getstatic Material.BEACON:Material;
+ldc_w String Advanced Auto Craft Frame
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_AUTO_CRAFT_FRAME:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MULTI_FRAME_MACHINE
+getstatic Material.PURPUR_PILLAR:Material;
+ldc_w String Multi Frame Machine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MULTI_FRAME_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ITEM_FIXER
+getstatic Material.SLIME_BLOCK:Material;
+ldc_w String Item Fixer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ITEM_FIXER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_COBBLESTONE_FACTORY
+getstatic Material.CHISELED_POLISHED_BLACKSTONE:Material;
+ldc_w String Cobblestone Erupter
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic COBBLESTONE_FACTORY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_FUEL_CHARGER
+getstatic Material.BRICK_WALL:Material;
+ldc_w String Fuel Charger
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic FUEL_CHARGER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_FUEL_ACCELERATOR
+getstatic Material.RED_NETHER_BRICK_WALL:Material;
+ldc_w String Fuel Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic FUEL_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_FUEL_OPERATOR
+getstatic Material.PRISMARINE_WALL:Material;
+ldc_w String Fuel Operator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic FUEL_OPERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OPERATION_ACCELERATOR
+getstatic Material.DEEPSLATE_TILE_WALL:Material;
+ldc_w String Operation Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENERGIZED_OPERATION_ACCELERATOR
+getstatic Material.DEEPSLATE_TILE_WALL:Material;
+ldc_w String Energized Operation Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENERGIZED_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_OVERLOADED_OPERATION_ACCELERATOR
+getstatic Material.DEEPSLATE_TILE_WALL:Material;
+ldc_w String Overloaded Operation Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic OVERLOADED_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CURE_TOWER
+getstatic Material.RED_GLAZED_TERRACOTTA:Material;
+ldc_w String Cure Tower
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic CURE_TOWER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_PURIFY_LEVEL_TOWER
+getstatic Material.WHITE_GLAZED_TERRACOTTA:Material;
+ldc_w String Purify Level Tower
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic PURIFY_LEVEL_TOWER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_PURIFY_TIME_TOWER
+getstatic Material.WHITE_GLAZED_TERRACOTTA:Material;
+ldc_w String Purify Time Tower
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic PURIFY_TIME_TOWER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_CRAFT_MACHINE
+getstatic Material.BOOK:Material;
+ldc_w String Manual Craft Machine
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_CRAFT_MACHINE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_CRAFTING_TABLE
+getstatic Material.CRAFTING_TABLE:Material;
+ldc_w String Manual Crafting Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_CRAFTING_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_ENHANCED_CRAFTING_TABLE
+getstatic Material.CRAFTING_TABLE:Material;
+ldc_w String Manual Enhanced Crafting Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_ENHANCED_CRAFTING_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_GRIND_STONE
+getstatic Material.DISPENSER:Material;
+ldc_w String Manual Grind Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_GRIND_STONE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_ARMOR_FORGE
+getstatic Material.IRON_BLOCK:Material;
+ldc_w String Manual Armor Forge
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_ARMOR_FORGE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_ORE_CRUSHER
+getstatic Material.DROPPER:Material;
+ldc_w String Manual Ore Crusher
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_ORE_CRUSHER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_COMPRESSOR
+getstatic Material.PISTON:Material;
+ldc_w String Manual Compressor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_COMPRESSOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_SMELTERY
+getstatic Material.BLAST_FURNACE:Material;
+ldc_w String Manual Smeltery
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_SMELTERY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_PRESSURE_CHAMBER
+getstatic Material.STICKY_PISTON:Material;
+ldc_w String Manual Pressure Chamber
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_PRESSURE_CHAMBER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_MAGIC_WORKBENCH
+getstatic Material.BOOKSHELF:Material;
+ldc_w String Manual Magic Workbench
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_MAGIC_WORKBENCH:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_ORE_WASHER
+getstatic Material.BLUE_STAINED_GLASS:Material;
+ldc_w String Manual Ore Washer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_ORE_WASHER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_COMPOSTER
+getstatic Material.CAULDRON:Material;
+ldc_w String Manual Composter
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_COMPOSTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_GOLD_PAN
+getstatic Material.BROWN_TERRACOTTA:Material;
+ldc_w String Manual Gold Pan
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_GOLD_PAN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_CRUCIBLE
+getstatic Material.RED_TERRACOTTA:Material;
+ldc_w String Manual Crucible
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_CRUCIBLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_JUICER
+getstatic Material.GLASS:Material;
+ldc_w String Manual Juicer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_JUICER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_ANCIENT_ALTAR
+getstatic Material.ENCHANTING_TABLE:Material;
+ldc_w String Manual Ancient Altar
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_ANCIENT_ALTAR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MANUAL_HEATED_PRESSURE_CHAMBER
+getstatic Material.LIGHT_GRAY_STAINED_GLASS:Material;
+ldc_w String Manual Heated Pressure Chamber
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MANUAL_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_BASIC_LOGIC_FACTORY
+getstatic Material.OBSIDIAN:Material;
+ldc_w String Basic Logic Factory
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic BASIC_LOGIC_FACTORY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_COMPOSTER
+getstatic Material.CAULDRON:Material;
+ldc_w String Advanced Composter
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_COMPOSTER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_JUICER
+getstatic Material.GLASS:Material;
+ldc_w String Advanced Juicer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_JUICER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_FURNACE
+getstatic Material.FURNACE:Material;
+ldc_w String Advanced Furnace
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_FURNACE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_GOLD_PAN
+getstatic Material.BROWN_TERRACOTTA:Material;
+ldc_w String Advanced Gold Pan
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_GOLD_PAN:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_DUST_WASHER
+getstatic Material.BLUE_STAINED_GLASS:Material;
+ldc_w String Advanced Dust Washer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_DUST_WASHER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_INGOT_FACTORY
+getstatic Material.RED_TERRACOTTA:Material;
+ldc_w String Advanced Ingot Factory
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_INGOT_FACTORY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_CRUCIBLE
+getstatic Material.RED_TERRACOTTA:Material;
+ldc_w String Advanced Crucible
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_CRUCIBLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_ORE_GRINDER
+getstatic Material.FURNACE:Material;
+ldc_w String Advanced Ore Grinder
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_ORE_GRINDER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_HEATED_PRESSURE_CHAMBER
+getstatic Material.LIGHT_GRAY_STAINED_GLASS:Material;
+ldc_w String Advanced Heated Pressure Chamber
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_INGOT_PULVERIZER
+getstatic Material.FURNACE:Material;
+ldc_w String Advanced Ingot Pulverizer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_INGOT_PULVERIZER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_AUTO_DRIER
+getstatic Material.SMOKER:Material;
+ldc_w String Advanced Auto Drier
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_AUTO_DRIER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_PRESS
+getstatic HeadTexture.ELECTRIC_PRESS:HeadTexture;
+invokevirtual HeadTexture.getTexture:()String;
+ldc_w String Advanced Press
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;String;String;)SlimefunItemStack;
+putstatic ADVANCED_PRESS:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_FOOD_FACTORY
+getstatic Material.GREEN_TERRACOTTA:Material;
+ldc_w String Advanced Food Factory
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_FOOD_FACTORY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_FREEZER
+getstatic Material.LIGHT_BLUE_STAINED_GLASS:Material;
+ldc_w String Advanced Freezer
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_FREEZER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_CARBON_PRESS
+getstatic Material.BLACK_STAINED_GLASS:Material;
+ldc_w String Advanced Carbon Press
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_CARBON_PRESS:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_SMELTERY
+getstatic Material.FURNACE:Material;
+ldc_w String Advanced Smeltery
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_SMELTERY:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_GRAVEL_CONVERSION
+getstatic Material.POLISHED_ANDESITE:Material;
+ldc_w String Gravel Conversion
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic GRAVEL_CONVERSION:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_SOUL_SAND_CONVERSION
+getstatic Material.SOUL_SOIL:Material;
+ldc_w String Soul Sand Conversion
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic SOUL_SAND_CONVERSION:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_TO_DIGITAL_CONVERSION
+getstatic Material.BONE_BLOCK:Material;
+ldc_w String Logic To Digital Conversion
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_TO_DIGITAL_CONVERSION:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_EXTRACTION
+getstatic Material.RED_NETHER_BRICKS:Material;
+ldc_w String Digital Extraction
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_EXTRACTION:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LIQUID_CARD_GENERATOR
+getstatic Material.BLUE_TERRACOTTA:Material;
+ldc_w String Liquid Card Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LIQUID_CARD_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_LOGIC_GENERATOR
+getstatic Material.WARPED_HYPHAE:Material;
+ldc_w String Logic Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic LOGIC_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_DIGITAL_GENERATOR
+getstatic Material.CRIMSON_HYPHAE:Material;
+ldc_w String Digital Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic DIGITAL_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_STRING
+getstatic Material.WHITE_CONCRETE:Material;
+ldc_w String StringSeed
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic STRING:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENTROPY_SEED
+getstatic Material.BLACK_CONCRETE:Material;
+ldc_w String Entropy Seed
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENTROPY_SEED:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_MACHINE_CHARGE_CARD
+getstatic Material.BRICK:Material;
+ldc_w String Matrix Charge Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_MACHINE_CHARGE_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_MACHINE_ACCELERATE_CARD
+getstatic Material.NETHER_BRICK:Material;
+ldc_w String Matrix Accelerate Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_MACHINE_ACCELERATE_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_MACHINE_ACTIVATE_CARD
+getstatic Material.COPPER_INGOT:Material;
+ldc_w String Matrix Active Card
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_MACHINE_ACTIVATE_CARD:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_QUANTITY_MODULE
+getstatic Material.AMETHYST_SHARD:Material;
+ldc_w String Matrix Quantity Module
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_OPERATION_ACCELERATOR
+getstatic Material.DEEPSLATE_TILE_WALL:Material;
+ldc_w String Matrix Operation Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ENTROPY_CONSTRUCTOR
+getstatic Material.COMPOSTER:Material;
+ldc_w String Entropy Constructor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ENTROPY_CONSTRUCTOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_EXPANDED_CAPACITOR
+getstatic Material.YELLOW_STAINED_GLASS:Material;
+ldc_w String Matrix Expanded Capacitor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_GENERATOR
+getstatic Material.SEA_LANTERN:Material;
+ldc_w String Matrix Generator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_GENERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_ADVANCED_AUTO_CRAFT
+getstatic Material.BEACON:Material;
+ldc_w String Advanced Auto Craft
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic ADVANCED_AUTO_CRAFT:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_ITEM_DISMANTLE_TABLE
+getstatic Material.OXIDIZED_CUT_COPPER:Material;
+ldc_w String Matrix Item Dismantle Table
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_ACCELERATOR
+getstatic Material.TARGET:Material;
+ldc_w String Matrix Accelerator
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_ACCELERATOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_ITEM_DESERIALIZE_PARSER
+getstatic Material.BUDDING_AMETHYST:Material;
+ldc_w String Item Deserialize Parser
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR
+getstatic Material.AMETHYST_BLOCK:Material;
+ldc_w String Matrix Item Serialization Constructor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_MATRIX_REACTOR
+getstatic Material.COAL_BLOCK:Material;
+ldc_w String Matrix Reactor
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;Material;String;)SlimefunItemStack;
+putstatic MATRIX_REACTOR:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TROPHY_MEAWERFUL
+ldc_w String 3c8c397e89c92745ef27a43df1636586ed0bbaeca49e2604c1347c2e149ae58d
+ldc_w String §fmeawerful
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;String;String;)SlimefunItemStack;
+putstatic TROPHY_MEAWERFUL:SlimefunItemStack;
+new SlimefunItemStack
+dup
+ldc_w String _FINALTECH_TROPHY_QY
+new CustomItemStack
+dup
+ldc_w String eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjFkZWYxYzZmMTE4ODk5M2ExNGE2YjFhODc0NDM3MmViZDMyMDdkNWFjZDVjNDgyNjg4ZTAyZjA3YjJlMjliOSJ9fX0=
+invokestatic SlimefunUtils.getCustomHead:(String;)ItemStack;
+ldc_w String &fQYhB05
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc_w String &f此乱序改版作者, 基于作者原有build 75进行修复、调整与魔改
+aastore
+invokespecial CustomItemStack."<init>":(ItemStack;String;[String;)V
+invokespecial SlimefunItemStack."<init>":(String;ItemStack;)V
+putstatic TROPHY_QYhB05:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TROPHY_SHIXINZIA
+ldc_w String 2d461f5c7a9bc81c77910980d821d4a550766c7867e112f040794c4fa949b974
+ldc_w String §fshixinzia
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;String;String;)SlimefunItemStack;
+putstatic TROPHY_SHIXINZIA:SlimefunItemStack;
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String _FINALTECH_TROPHY_BALUGAQ
+ldc_w String 73112785f64d814103931505ace00048c087337785550c99a67449c392b39772
+ldc_w String §fbalugaq
+invokestatic ConfigUtil.getSlimefunItemStack:(LanguageManager;String;String;String;)SlimefunItemStack;
+putstatic TROPHY_BALUGAQ:SlimefunItemStack;
+return
+}

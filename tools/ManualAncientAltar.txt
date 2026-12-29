@@ -1,0 +1,19 @@
+Compiled from "ManualAncientAltar.java"
+public class io.taraxacum.finaltech.core.item.machine.manual.craft.ManualAncientAltar extends io.taraxacum.finaltech.core.item.machine.manual.craft.AbstractManualCraftMachine {
+  public io.taraxacum.finaltech.core.item.machine.manual.craft.ManualAncientAltar(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractManualCraftMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+aload_0
+getstatic RecipeType.ANCIENT_ALTAR:RecipeType;
+invokestatic RecipeUtil.registerRecipeByRecipeType:(RecipeItem;RecipeType;)V
+return
+}

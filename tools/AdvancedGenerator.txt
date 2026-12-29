@@ -1,0 +1,56 @@
+Compiled from "AdvancedGenerator.java"
+public class io.taraxacum.finaltech.core.item.machine.range.cube.generator.AdvancedGenerator extends io.taraxacum.finaltech.core.item.machine.range.cube.generator.AbstractCubeElectricGenerator {
+  private final int energy;
+
+  private final int range;
+
+  public io.taraxacum.finaltech.core.item.machine.range.cube.generator.AdvancedGenerator(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractCubeElectricGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+iconst_4
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String energy
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield energy:I
+aload_0
+iconst_2
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String range
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield range:I
+return
+
+  protected int getEnergy();
+    Code:
+aload_0
+getfield energy:I
+ireturn
+
+  protected int getRange();
+    Code:
+aload_0
+getfield range:I
+ireturn
+}

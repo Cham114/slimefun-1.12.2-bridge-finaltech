@@ -1,0 +1,387 @@
+Compiled from "DustFactoryDirt.java"
+public class io.taraxacum.finaltech.core.item.machine.operation.DustFactoryDirt extends io.taraxacum.finaltech.core.item.machine.operation.AbstractOperationMachine implements io.taraxacum.finaltech.core.interfaces.RecipeItem,io.taraxacum.finaltech.core.interfaces.MenuUpdater {
+  public final int baseAmountDifficulty;
+
+  public final int baseTypeDifficulty;
+
+  public final int multiAmountDifficulty;
+
+  public final int multiTypeDifficulty;
+
+  public final int deviationDifficulty;
+
+  public io.taraxacum.finaltech.core.item.machine.operation.DustFactoryDirt(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractOperationMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+sipush        1024
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String difficulty
+aastore
+dup
+iconst_1
+ldc String base
+aastore
+dup
+iconst_2
+ldc String amount
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield baseAmountDifficulty:I
+aload_0
+bipush        16
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String difficulty
+aastore
+dup
+iconst_1
+ldc String base
+aastore
+dup
+iconst_2
+ldc String type
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield baseTypeDifficulty:I
+aload_0
+bipush        64
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String difficulty
+aastore
+dup
+iconst_1
+ldc String multi
+aastore
+dup
+iconst_2
+ldc String amount
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield multiAmountDifficulty:I
+aload_0
+iconst_1
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String difficulty
+aastore
+dup
+iconst_1
+ldc String multi
+aastore
+dup
+iconst_2
+ldc String type
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield multiTypeDifficulty:I
+aload_0
+bipush        -4
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_2
+anewarray String
+dup
+iconst_0
+ldc String difficulty
+aastore
+dup
+iconst_1
+ldc String deviation
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield deviationDifficulty:I
+return
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockBreakHandler onBlockBreak();
+    Code:
+new DustFactoryDirt$1
+dup
+aload_0
+iconst_0
+iconst_0
+invokespecial DustFactoryDirt$1."<init>":(DustFactoryDirt;ZZ)V
+areturn
+
+  protected io.taraxacum.finaltech.core.menu.AbstractMachineMenu setMachineMenu();
+    Code:
+new DustFactoryDirtMenu
+dup
+aload_0
+invokespecial DustFactoryDirtMenu."<init>":(AbstractMachine;)V
+areturn
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload_0
+invokevirtual getMachineProcessor:()MachineProcessor;
+aload_1
+invokevirtual MachineProcessor.getOperation:(Block;)MachineOperation;
+checkcast DustFactoryOperation
+astore        5
+aload_0
+invokevirtual getInputSlot:()[I
+astore        6
+aload         6
+arraylength
+istore        7
+iconst_0
+istore        8
+iload         8
+iload         7
+if_icmpge     178
+aload         6
+iload         8
+iaload
+istore        9
+aload         4
+iload         9
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+astore        10
+aload         10
+invokestatic ItemStackUtil.isItemNull:(ItemStack;)Z
+ifeq          67
+goto          172
+aload         5
+ifnonnull     100
+new DustFactoryOperation
+dup
+aload_0
+getfield baseAmountDifficulty:I
+aload_0
+getfield baseTypeDifficulty:I
+invokespecial DustFactoryOperation."<init>":(II)V
+astore        5
+aload_0
+invokevirtual getMachineProcessor:()MachineProcessor;
+aload_1
+aload         5
+invokevirtual MachineProcessor.startOperation:(Block;MachineOperation;)Z
+pop
+aload         5
+aload         10
+invokevirtual DustFactoryOperation.addItem:(ItemStack;)V
+aload         4
+iload         9
+aload         10
+invokevirtual ItemStack.getAmount:()I
+invokevirtual BlockMenu.consumeItem:(II)V
+aload         5
+invokevirtual DustFactoryOperation.getResult:()ItemStack;
+astore        11
+aload         11
+ifnull        172
+aload         4
+invokevirtual BlockMenu.toInventory:()Inventory;
+aload_0
+invokevirtual getOutputSlot:()[I
+aload         11
+invokestatic MachineUtil.calMaxMatch:(Inventory;[ItemStack;)I
+ifle          172
+aload         4
+aload         11
+aload_0
+invokevirtual getOutputSlot:()[I
+invokevirtual BlockMenu.pushItem:(ItemStack;[I)ItemStack;
+pop
+aload_0
+invokevirtual getMachineProcessor:()MachineProcessor;
+aload_1
+invokevirtual MachineProcessor.endOperation:(Block;)Z
+pop
+aconst_null
+astore        5
+iinc          8, 1
+goto          33
+aload         5
+ifnonnull     211
+new DustFactoryOperation
+dup
+aload_0
+getfield baseAmountDifficulty:I
+aload_0
+getfield baseTypeDifficulty:I
+invokespecial DustFactoryOperation."<init>":(II)V
+astore        5
+aload_0
+invokevirtual getMachineProcessor:()MachineProcessor;
+aload_1
+aload         5
+invokevirtual MachineProcessor.startOperation:(Block;MachineOperation;)Z
+pop
+aload         4
+invokevirtual BlockMenu.hasViewer:()Z
+ifeq          276
+aload_0
+aload         4
+bipush        22
+aload_0
+iconst_4
+anewarray String
+dup
+iconst_0
+aload         5
+invokevirtual DustFactoryOperation.getAmountCount:()I
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_1
+aload         5
+invokevirtual DustFactoryOperation.getTypeCount:()I
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_2
+aload         5
+invokevirtual DustFactoryOperation.getAmountDifficulty:()I
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_3
+aload         5
+invokevirtual DustFactoryOperation.getTypeDifficulty:()I
+invokestatic String.valueOf:(I)String;
+aastore
+invokevirtual updateMenu:(BlockMenu;SlimefunItem;[String;)V
+return
+
+  public void updateMenu(me.mrCookieSlime.Slimefun.api.inventory.BlockMenu, int, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, java.lang.String...);
+    Code:
+aload_0
+aload_1
+iload_2
+aload_3
+aload         4
+invokespecial InterfaceMethod MenuUpdater.updateMenu:(BlockMenu;SlimefunItem;[String;)V
+aload         4
+arraylength
+iconst_4
+if_icmpne     113
+aload         4
+iconst_0
+aaload
+invokestatic Integer.parseInt:(String;)I
+istore        5
+aload         4
+iconst_1
+aaload
+invokestatic Integer.parseInt:(String;)I
+istore        6
+aload         4
+iconst_2
+aaload
+invokestatic Integer.parseInt:(String;)I
+istore        7
+aload         4
+iconst_3
+aaload
+invokestatic Integer.parseInt:(String;)I
+istore        8
+aload_1
+iload_2
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+astore        9
+iload         5
+ifne          80
+iload         6
+ifne          80
+aload         9
+getstatic Material.RED_STAINED_GLASS_PANE:Material;
+invokevirtual ItemStack.setType:(Material;)V
+goto          113
+iload         5
+iload         7
+if_icmpgt     94
+iload         6
+iload         8
+if_icmple     105
+aload         9
+getstatic Material.YELLOW_STAINED_GLASS_PANE:Material;
+invokevirtual ItemStack.setType:(Material;)V
+goto          113
+aload         9
+getstatic Material.GREEN_STAINED_GLASS_PANE:Material;
+invokevirtual ItemStack.setType:(Material;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_4
+anewarray String
+dup
+iconst_0
+aload_0
+getfield baseAmountDifficulty:I
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_1
+aload_0
+getfield baseTypeDifficulty:I
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_2
+aload_0
+getfield baseAmountDifficulty:I
+aload_0
+getfield deviationDifficulty:I
+aload_0
+getfield multiAmountDifficulty:I
+imul
+iadd
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_3
+aload_0
+getfield baseTypeDifficulty:I
+aload_0
+getfield deviationDifficulty:I
+aload_0
+getfield multiTypeDifficulty:I
+imul
+iadd
+invokestatic String.valueOf:(I)String;
+aastore
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

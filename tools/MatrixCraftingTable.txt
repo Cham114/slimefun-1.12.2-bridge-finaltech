@@ -1,0 +1,80 @@
+Compiled from "MatrixCraftingTable.java"
+public class io.taraxacum.finaltech.core.item.machine.manual.MatrixCraftingTable extends io.taraxacum.finaltech.core.item.machine.manual.AbstractManualMachine implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.machine.manual.MatrixCraftingTable(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractManualMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  protected io.taraxacum.finaltech.core.menu.manual.AbstractManualMachineMenu newMachineMenu();
+    Code:
+new MatrixCraftingTableMenu
+dup
+aload_0
+invokespecial MatrixCraftingTableMenu."<init>":(AbstractMachine;)V
+areturn
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload         4
+invokevirtual BlockMenu.hasViewer:()Z
+ifeq          32
+aload_0
+invokevirtual getMachineMenu:()AbstractManualMachineMenu;
+aload         4
+invokevirtual BlockMenu.toInventory:()Inventory;
+aload_1
+invokeinterface #34,  1           // InterfaceMethod Block.getLocation:()Location;
+invokevirtual AbstractManualMachineMenu.updateInventory:(Inventory;Location;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipeWithBorder:(LanguageManager;RecipeItem;[String;)V
+aload_0
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+invokestatic RecipeUtil.registerRecipeByRecipeType:(RecipeItem;RecipeType;)V
+return
+
+  public java.util.List<org.bukkit.inventory.ItemStack> getDisplayRecipes();
+    Code:
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+astore_1
+invokestatic RecipeTypeRegistry.getInstance:()RecipeTypeRegistry;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+invokevirtual RecipeTypeRegistry.getByRecipeType:(RecipeType;)List;
+invokeinterface #85,  1           // InterfaceMethod List.iterator:()Iterator;
+astore_2
+aload_2
+invokeinterface #91,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          66
+aload_2
+invokeinterface #96,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast SlimefunItem
+astore_3
+aload_1
+getstatic Icon.BORDER_ICON:ItemStack;
+invokeinterface #108,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+aload_3
+invokevirtual SlimefunItem.getRecipeOutput:()ItemStack;
+invokeinterface #108,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+goto          23
+aload_1
+areturn
+}

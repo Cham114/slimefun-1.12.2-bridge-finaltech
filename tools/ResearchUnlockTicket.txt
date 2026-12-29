@@ -1,0 +1,109 @@
+Compiled from "ResearchUnlockTicket.java"
+public class io.taraxacum.finaltech.core.item.usable.ResearchUnlockTicket extends io.taraxacum.finaltech.core.item.usable.UsableSlimefunItem implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.usable.ResearchUnlockTicket(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial UsableSlimefunItem."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  protected void function(io.github.thebusybiscuit.slimefun4.api.events.PlayerRightClickEvent);
+    Code:
+aload_1
+invokevirtual PlayerRightClickEvent.cancel:()V
+aload_1
+invokevirtual PlayerRightClickEvent.getPlayer:()Player;
+astore_2
+new ArrayList
+dup
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getResearches:()List;
+invokespecial ArrayList."<init>":(Collection;)V
+astore_3
+aload_3
+invokestatic JavaUtil.shuffle:(List;)List;
+astore_3
+aload_2
+invokestatic PlayerProfile.find:(OfflinePlayer;)Optional;
+astore        4
+aload         4
+invokevirtual Optional.isPresent:()Z
+ifeq          179
+aload         4
+invokevirtual Optional.get:()Object;
+checkcast PlayerProfile
+invokevirtual PlayerProfile.hasUnlockedEverything:()Z
+ifne          179
+aload         4
+invokevirtual Optional.get:()Object;
+checkcast PlayerProfile
+astore        5
+aload_3
+new Random
+dup
+invokespecial Random."<init>":()V
+aload_3
+invokeinterface #63,  1           // InterfaceMethod List.size:()I
+iconst_1
+isub
+invokevirtual Random.nextInt:(I)I
+invokeinterface #73,  2           // InterfaceMethod List.get:(I)Object;
+checkcast Research
+astore        6
+aload         6
+invokevirtual Research.getAffectedItems:()List;
+astore        7
+aload         5
+aload         6
+invokevirtual PlayerProfile.hasUnlocked:(Research;)Z
+ifne          179
+aload         6
+aload_2
+invokevirtual Research.canUnlock:(Player;)Z
+ifeq          179
+aload         7
+invokeinterface #89,  1           // InterfaceMethod List.isEmpty:()Z
+ifne          179
+new PlayerPreResearchEvent
+dup
+aload_2
+aload         6
+aload         7
+iconst_0
+invokeinterface #73,  2           // InterfaceMethod List.get:(I)Object;
+checkcast SlimefunItem
+invokespecial PlayerPreResearchEvent."<init>":(Player;Research;SlimefunItem;)V
+astore        8
+invokestatic Bukkit.getPluginManager:()PluginManager;
+aload         8
+invokeinterface #105,  2          // InterfaceMethod PluginManager.callEvent:(Event;)V
+aload         8
+invokevirtual PlayerPreResearchEvent.isCancelled:()Z
+ifne          179
+aload         6
+aload_2
+iconst_1
+invokevirtual Research.unlock:(Player;Z)V
+aload_1
+invokevirtual PlayerRightClickEvent.getItem:()ItemStack;
+astore        5
+aload         5
+aload         5
+invokevirtual ItemStack.getAmount:()I
+iconst_1
+isub
+invokevirtual ItemStack.setAmount:(I)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

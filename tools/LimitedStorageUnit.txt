@@ -1,0 +1,39 @@
+Compiled from "LimitedStorageUnit.java"
+public class io.taraxacum.finaltech.core.item.machine.unit.LimitedStorageUnit extends io.taraxacum.finaltech.core.item.machine.unit.AbstractStorageUnit implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.machine.unit.LimitedStorageUnit(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  protected io.taraxacum.finaltech.core.menu.AbstractMachineMenu setMachineMenu();
+    Code:
+new LimitedStorageUnitMenu
+dup
+aload_0
+invokespecial LimitedStorageUnitMenu."<init>":(AbstractMachine;)V
+areturn
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+aload_0
+invokestatic MachineUtil.calMachineSlotSize:(AbstractMachine;)Integer;
+invokestatic String.valueOf:(Object;)String;
+aastore
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

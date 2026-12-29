@@ -1,0 +1,21 @@
+Compiled from "SuperAxe.java"
+public class io.taraxacum.finaltech.core.item.tool.SuperAxe extends io.taraxacum.finaltech.core.item.tool.SuperTool implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.tool.SuperAxe(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial SuperTool."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

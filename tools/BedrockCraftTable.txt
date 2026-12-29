@@ -1,0 +1,243 @@
+Compiled from "BedrockCraftTable.java"
+public class io.taraxacum.finaltech.core.item.multiblock.BedrockCraftTable extends io.taraxacum.finaltech.core.item.multiblock.AbstractMultiBlockItem implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.multiblock.BedrockCraftTable(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+getstatic BlockFace.SELF:BlockFace;
+invokespecial AbstractMultiBlockItem."<init>":(ItemGroup;SlimefunItemStack;[ItemStack;BlockFace;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipeWithBorder:(LanguageManager;RecipeItem;[String;)V
+aload_0
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+invokestatic RecipeUtil.registerRecipeByRecipeType:(RecipeItem;RecipeType;)V
+return
+
+  public void onInteract(org.bukkit.entity.Player, org.bukkit.block.Block);
+    Code:
+aload_2
+getstatic BlockFace.UP:BlockFace;
+invokeinterface #40,  2           // InterfaceMethod Block.getRelative:(BlockFace;)Block;
+astore_3
+aload_3
+iconst_0
+invokestatic PaperLib.getBlockState:(Block;Z)BlockStateSnapshotResult;
+invokevirtual BlockStateSnapshotResult.getState:()BlockState;
+astore        4
+aload         4
+invokeinterface #58,  1           // InterfaceMethod BlockState.getBlockData:()BlockData;
+astore        7
+aload         7
+instanceof Directional
+ifeq          291
+aload         7
+checkcast Directional
+astore        5
+aload         4
+instanceof InventoryHolder
+ifeq          291
+aload         4
+checkcast InventoryHolder
+astore        6
+aload_3
+aload         5
+invokeinterface #68,  1           // InterfaceMethod Directional.getFacing:()BlockFace;
+invokeinterface #40,  2           // InterfaceMethod Block.getRelative:(BlockFace;)Block;
+astore        7
+aload         7
+invokeinterface #72,  1           // InterfaceMethod Block.getType:()Material;
+invokevirtual Material.isAir:()Z
+ifeq          291
+aload         6
+invokeinterface #82,  1           // InterfaceMethod InventoryHolder.getInventory:()Inventory;
+astore        8
+aload         8
+invokeinterface #86,  1           // InterfaceMethod Inventory.getSize:()I
+invokestatic JavaUtil.generateInts:(I)[I
+astore        9
+invokestatic RecipeTypeRegistry.getInstance:()RecipeTypeRegistry;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+invokevirtual RecipeTypeRegistry.getByRecipeType:(RecipeType;)List;
+aload         8
+aload         9
+invokestatic BasicCraft.doCraft:(List;Inventory;[I)BasicCraft;
+astore        10
+aload         10
+ifnull        291
+aload         10
+invokevirtual BasicCraft.getMatchAmount:()I
+ifle          291
+aload         10
+invokevirtual BasicCraft.getMatchItem:()SlimefunItem;
+astore        13
+aload         13
+instanceof SimpleValidItem
+ifeq          171
+aload         13
+checkcast SimpleValidItem
+astore        12
+aload         12
+invokeinterface #123,  1          // InterfaceMethod SimpleValidItem.getValidItem:()ItemStack;
+goto          179
+aload         10
+invokevirtual BasicCraft.getMatchItem:()SlimefunItem;
+invokevirtual SlimefunItem.getRecipeOutput:()ItemStack;
+astore        11
+aload         10
+aload         10
+invokevirtual BasicCraft.getMatchAmount:()I
+aload         11
+invokevirtual ItemStack.getMaxStackSize:()I
+aload         11
+invokevirtual ItemStack.getAmount:()I
+idiv
+invokestatic Math.min:(II)I
+invokevirtual BasicCraft.setMatchAmount:(I)V
+aload         11
+aload         11
+invokevirtual ItemStack.getAmount:()I
+aload         10
+invokevirtual BasicCraft.getMatchAmount:()I
+imul
+invokevirtual ItemStack.setAmount:(I)V
+aload         10
+aload         8
+aload         9
+invokevirtual BasicCraft.consumeItem:(Inventory;[I)V
+aload_2
+invokeinterface #157,  1          // InterfaceMethod Block.getWorld:()World;
+aload_3
+aload         5
+invokeinterface #68,  1           // InterfaceMethod Directional.getFacing:()BlockFace;
+invokeinterface #40,  2           // InterfaceMethod Block.getRelative:(BlockFace;)Block;
+invokestatic LocationUtil.getCenterLocation:(Block;)Location;
+aload         11
+aload_0
+aload         5
+invokedynamic #167,  0            // InvokeDynamic #0:accept:(BedrockCraftTable;Directional;)Consumer;
+invokeinterface #171,  4          // InterfaceMethod World.dropItem:(Location;ItemStack;Consumer;)Item;
+pop
+aload_2
+invokeinterface #157,  1          // InterfaceMethod Block.getWorld:()World;
+aload_2
+invokeinterface #177,  1          // InterfaceMethod Block.getLocation:()Location;
+getstatic Sound.ENTITY_ARROW_HIT_PLAYER:Sound;
+fconst_1
+fconst_1
+invokeinterface #187,  5          // InterfaceMethod World.playSound:(Location;Sound;FF)V
+return
+aload_2
+invokeinterface #157,  1          // InterfaceMethod Block.getWorld:()World;
+aload_2
+invokeinterface #177,  1          // InterfaceMethod Block.getLocation:()Location;
+getstatic Sound.ENTITY_ARMOR_STAND_BREAK:Sound;
+fconst_1
+fconst_1
+invokeinterface #187,  5          // InterfaceMethod World.playSound:(Location;Sound;FF)V
+return
+
+  public int getRegisterRecipeDelay();
+    Code:
+iconst_1
+ireturn
+
+  public java.util.List<org.bukkit.inventory.ItemStack> getDisplayRecipes();
+    Code:
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+astore_1
+invokestatic RecipeTypeRegistry.getInstance:()RecipeTypeRegistry;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+invokevirtual RecipeTypeRegistry.getByRecipeType:(RecipeType;)List;
+invokeinterface #199,  1          // InterfaceMethod List.iterator:()Iterator;
+astore_2
+aload_2
+invokeinterface #205,  1          // InterfaceMethod Iterator.hasNext:()Z
+ifeq          66
+aload_2
+invokeinterface #210,  1          // InterfaceMethod Iterator.next:()Object;
+checkcast SlimefunItem
+astore_3
+aload_1
+getstatic Icon.BORDER_ICON:ItemStack;
+invokeinterface #220,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+aload_3
+invokevirtual SlimefunItem.getRecipeOutput:()ItemStack;
+invokeinterface #220,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+goto          23
+aload_1
+areturn
+
+  private org.bukkit.util.Vector newByBlockFace(org.bukkit.block.BlockFace);
+    Code:
+new Vector
+dup
+invokespecial Vector."<init>":()V
+astore_2
+getstatic BedrockCraftTable$1.$SwitchMap$org$bukkit$block$BlockFace:[I
+aload_1
+invokevirtual BlockFace.ordinal:()I
+iaload
+tableswitch   { // 1 to 5
+52
+61
+70
+79
+88
+               default: 97
+          }
+aload_2
+iconst_1
+invokevirtual Vector.setX:(I)Vector;
+pop
+goto          103
+aload_2
+iconst_1
+invokevirtual Vector.setZ:(I)Vector;
+pop
+goto          103
+aload_2
+iconst_m1
+invokevirtual Vector.setX:(I)Vector;
+pop
+goto          103
+aload_2
+iconst_m1
+invokevirtual Vector.setZ:(I)Vector;
+pop
+goto          103
+aload_2
+iconst_1
+invokevirtual Vector.setY:(I)Vector;
+pop
+goto          103
+aload_2
+iconst_2
+invokevirtual Vector.setY:(I)Vector;
+pop
+aload_2
+areturn
+
+  private void lambda$onInteract$0(org.bukkit.block.data.Directional, org.bukkit.entity.Item);
+    Code:
+aload_2
+aload_0
+aload_1
+invokeinterface #68,  1           // InterfaceMethod Directional.getFacing:()BlockFace;
+invokevirtual newByBlockFace:(BlockFace;)Vector;
+invokeinterface #252,  2          // InterfaceMethod Item.setVelocity:(Vector;)V
+return
+}

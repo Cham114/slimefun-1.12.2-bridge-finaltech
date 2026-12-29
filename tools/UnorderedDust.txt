@@ -1,0 +1,54 @@
+Compiled from "UnorderedDust.java"
+public class io.taraxacum.finaltech.core.item.unusable.UnorderedDust extends io.taraxacum.finaltech.core.item.unusable.UnusableSlimefunItem implements io.taraxacum.finaltech.core.interfaces.RecipeItem,io.taraxacum.libs.slimefun.interfaces.SimpleValidItem {
+  private final io.taraxacum.libs.plugin.dto.ItemWrapper templateValidItem;
+
+  public io.taraxacum.finaltech.core.item.unusable.UnorderedDust(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial UnusableSlimefunItem."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+new ItemStack
+dup
+aload_0
+invokevirtual getItem:()ItemStack;
+invokespecial ItemStack."<init>":(ItemStack;)V
+astore        5
+aload         5
+invokestatic SfItemUtil.setSpecialItemKey:(ItemStack;)V
+aload_0
+new ItemWrapper
+dup
+aload         5
+invokespecial ItemWrapper."<init>":(ItemStack;)V
+putfield templateValidItem:ItemWrapper;
+return
+
+  public void registerDefaultRecipes();
+    Code:
+aload_0
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_DIRT:SlimefunItemStack;
+invokevirtual registerDescriptiveRecipe:(ItemStack;)V
+aload_0
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_STONE:SlimefunItemStack;
+invokevirtual registerDescriptiveRecipe:(ItemStack;)V
+return
+
+  public org.bukkit.inventory.ItemStack getValidItem();
+    Code:
+aload_0
+getfield templateValidItem:ItemWrapper;
+invokevirtual ItemWrapper.getItemStack:()ItemStack;
+invokestatic ItemStackUtil.cloneItem:(ItemStack;)ItemStack;
+areturn
+
+  public boolean verifyItem(org.bukkit.inventory.ItemStack);
+    Code:
+aload_1
+aload_0
+getfield templateValidItem:ItemWrapper;
+invokestatic ItemStackUtil.isItemSimilar:(ItemStack;ItemWrapper;)Z
+ireturn
+}

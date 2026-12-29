@@ -1,0 +1,205 @@
+Compiled from "DustFactoryDirtMenu.java"
+public class io.taraxacum.finaltech.core.menu.limit.DustFactoryDirtMenu extends io.taraxacum.finaltech.core.menu.limit.AbstractLimitMachineMenu {
+  public static final int STATUS_SLOT;
+
+  private static final int[] BORDER;
+
+  private static final int[] INPUT_BORDER;
+
+  private static final int[] OUTPUT_BORDER;
+
+  private static final int[] INPUT_SLOT;
+
+  private static final int[] OUTPUT_SLOT;
+
+  public io.taraxacum.finaltech.core.menu.limit.DustFactoryDirtMenu(io.taraxacum.finaltech.core.item.machine.AbstractMachine);
+    Code:
+aload_0
+aload_1
+invokespecial AbstractLimitMachineMenu."<init>":(AbstractMachine;)V
+return
+
+  protected int[] getBorder();
+    Code:
+getstatic BORDER:[I
+areturn
+
+  protected int[] getInputBorder();
+    Code:
+getstatic INPUT_BORDER:[I
+areturn
+
+  protected int[] getOutputBorder();
+    Code:
+getstatic OUTPUT_BORDER:[I
+areturn
+
+  public int[] getInputSlot();
+    Code:
+getstatic INPUT_SLOT:[I
+areturn
+
+  public int[] getOutputSlot();
+    Code:
+getstatic OUTPUT_SLOT:[I
+areturn
+
+  static {};
+    Code:
+bipush        11
+newarray       int
+dup
+iconst_0
+iconst_3
+iastore
+dup
+iconst_1
+iconst_4
+iastore
+dup
+iconst_2
+iconst_5
+iastore
+dup
+iconst_3
+bipush        12
+iastore
+dup
+iconst_4
+bipush        14
+iastore
+dup
+iconst_5
+bipush        21
+iastore
+dup
+bipush        6
+bipush        22
+iastore
+dup
+bipush        7
+bipush        23
+iastore
+dup
+bipush        8
+bipush        30
+iastore
+dup
+bipush        9
+bipush        31
+iastore
+dup
+bipush        10
+bipush        32
+iastore
+putstatic BORDER:[I
+bipush        8
+newarray       int
+dup
+iconst_0
+iconst_0
+iastore
+dup
+iconst_1
+iconst_1
+iastore
+dup
+iconst_2
+iconst_2
+iastore
+dup
+iconst_3
+bipush        11
+iastore
+dup
+iconst_4
+bipush        20
+iastore
+dup
+iconst_5
+bipush        27
+iastore
+dup
+bipush        6
+bipush        28
+iastore
+dup
+bipush        7
+bipush        29
+iastore
+putstatic INPUT_BORDER:[I
+bipush        8
+newarray       int
+dup
+iconst_0
+bipush        6
+iastore
+dup
+iconst_1
+bipush        7
+iastore
+dup
+iconst_2
+bipush        8
+iastore
+dup
+iconst_3
+bipush        15
+iastore
+dup
+iconst_4
+bipush        24
+iastore
+dup
+iconst_5
+bipush        33
+iastore
+dup
+bipush        6
+bipush        34
+iastore
+dup
+bipush        7
+bipush        35
+iastore
+putstatic OUTPUT_BORDER:[I
+iconst_4
+newarray       int
+dup
+iconst_0
+bipush        9
+iastore
+dup
+iconst_1
+bipush        10
+iastore
+dup
+iconst_2
+bipush        18
+iastore
+dup
+iconst_3
+bipush        19
+iastore
+putstatic INPUT_SLOT:[I
+iconst_4
+newarray       int
+dup
+iconst_0
+bipush        16
+iastore
+dup
+iconst_1
+bipush        17
+iastore
+dup
+iconst_2
+bipush        25
+iastore
+dup
+iconst_3
+bipush        26
+iastore
+putstatic OUTPUT_SLOT:[I
+return
+}

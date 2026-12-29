@@ -1,0 +1,2442 @@
+Compiled from "FinalTechItems.java"
+public final class io.taraxacum.finaltech.setup.FinalTechItems {
+  public static final io.taraxacum.finaltech.core.item.unusable.CopyCard COPY_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Gearwheel GEARWHEEL;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.UnorderedDust UNORDERED_DUST;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.OrderedDust ORDERED_DUST;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Bug BUG;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Ether ETHER;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Box BOX;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Shine SHINE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Entropy ENTROPY;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Annular ANNULAR;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Singularity SINGULARITY;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Spirochete SPIROCHETE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Shell SHELL;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.ItemPhony ITEM_PHONY;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Justifiability JUSTIFIABILITY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.EquivalentConcept EQUIVALENT_CONCEPT;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.ReplaceableCard WATER_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.ReplaceableCard LAVA_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.ReplaceableCard MILK_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.ReplaceableCard FLINT_AND_STEEL_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.module.QuantityModule QUANTITY_MODULE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.module.EnergizedQuantityModule ENERGIZED_QUANTITY_MODULE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.module.OverloadedQuantityModule OVERLOADED_QUANTITY_MODULE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Logic LOGIC_FALSE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.Logic LOGIC_TRUE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_ZERO;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_ONE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_TWO;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_THREE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_FOUR;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_FIVE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_SIX;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_SEVEN;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_EIGHT;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_NINE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_TEN;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_ELEVEN;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_TWELVE;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_THIRTEEN;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_FOURTEEN;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.DigitalNumber DIGITAL_FIFTEEN;
+
+  public static final io.taraxacum.finaltech.core.item.usable.PotionEffectCompressor POTION_EFFECT_COMPRESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.usable.PotionEffectDilator POTION_EFFECT_DILATOR;
+
+  public static final io.taraxacum.finaltech.core.item.usable.PotionEffectPurifier POTION_EFFECT_PURIFIER;
+
+  public static final io.taraxacum.finaltech.core.item.usable.GravityReversalRune GRAVITY_REVERSAL_RUNE;
+
+  public static final io.taraxacum.finaltech.core.item.usable.StaffElementalLine STAFF_ELEMENTAL_LINE;
+
+  public static final io.taraxacum.finaltech.core.item.usable.MenuViewer MENU_VIEWER;
+
+  public static final io.taraxacum.finaltech.core.item.usable.RouteViewer ROUTE_VIEWER;
+
+  public static final io.taraxacum.finaltech.core.item.usable.LocationRecorder LOCATION_RECORDER;
+
+  public static final io.taraxacum.finaltech.core.item.usable.MachineConfigurator MACHINE_CONFIGURATOR;
+
+  public static final io.taraxacum.finaltech.core.item.usable.PortableEnergyStorage PORTABLE_ENERGY_STORAGE;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineChargeCardL1 MACHINE_CHARGE_CARD_L1;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineChargeCardL2 MACHINE_CHARGE_CARD_L2;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineChargeCardL3 MACHINE_CHARGE_CARD_L3;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineAccelerateCardL1 MACHINE_ACCELERATE_CARD_L1;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineAccelerateCardL2 MACHINE_ACCELERATE_CARD_L2;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineAccelerateCardL3 MACHINE_ACCELERATE_CARD_L3;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineActivateCardL1 MACHINE_ACTIVATE_CARD_L1;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineActivateCardL2 MACHINE_ACTIVATE_CARD_L2;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MachineActivateCardL3 MACHINE_ACTIVATE_CARD_L3;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EnergyCard ENERGY_CARD_K;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EnergyCard ENERGY_CARD_M;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EnergyCard ENERGY_CARD_B;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EnergyCard ENERGY_CARD_T;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EnergyCard ENERGY_CARD_Q;
+
+  public static final io.taraxacum.finaltech.core.item.usable.MagicHypnotic MAGIC_HYPNOTIC;
+
+  public static final io.taraxacum.finaltech.core.item.usable.ResearchUnlockTicket RESEARCH_UNLOCK_TICKET;
+
+  public static final io.taraxacum.finaltech.core.item.usable.EntropyCleaner ENTROPY_CLEANER;
+
+  public static final io.taraxacum.finaltech.core.item.tool.SuperShovel SUPER_SHOVEL;
+
+  public static final io.taraxacum.finaltech.core.item.tool.UltimateShovel ULTIMATE_SHOVEL;
+
+  public static final io.taraxacum.finaltech.core.item.tool.SuperPickaxe SUPER_PICKAXE;
+
+  public static final io.taraxacum.finaltech.core.item.tool.UltimatePickaxe ULTIMATE_PICKAXE;
+
+  public static final io.taraxacum.finaltech.core.item.tool.SuperAxe SUPER_AXE;
+
+  public static final io.taraxacum.finaltech.core.item.tool.UltimateAxe ULTIMATE_AXE;
+
+  public static final io.taraxacum.finaltech.core.item.tool.SuperHoe SUPER_HOE;
+
+  public static final io.taraxacum.finaltech.core.item.tool.UltimateHoe ULTIMATE_HOE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.BasicGenerator BASIC_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.AdvancedGenerator ADVANCED_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.CarbonadoGenerator CARBONADO_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.EnergizedGenerator ENERGIZED_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.EnergizedStackGenerator ENERGIZED_STACK_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.OverloadedGenerator OVERLOADED_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.DustGenerator DUST_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.TimeGenerator TIME_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.EnergizedChargeBase ENERGIZED_CHARGE_BASE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.OverloadedChargeBase OVERLOADED_CHARGE_BASE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.SmallExpandedCapacitor SMALL_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.MediumExpandedCapacitor MEDIUM_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.BigExpandedCapacitor BIG_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.LargeExpandedCapacitor LARGE_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.CarbonadoExpandedCapacitor CARBONADO_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.EnergizedExpandedCapacitor ENERGIZED_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.EnergizedStackExpandedCapacitor ENERGIZED_STACK_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.OverloadedExpandedCapacitor OVERLOADED_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.TimeCapacitor TIME_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.line.pile.NormalElectricityShootPile NORMAL_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.NormalConsumableElectricityShootPile NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.NormalConfigurableElectricityShootPile NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.line.pile.EnergizedElectricityShootPile ENERGIZED_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.line.pile.OverloadedElectricityShootPile OVERLOADED_ELECTRICITY_SHOOT_PILE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.VariableWireResistance VARIABLE_WIRE_RESISTANCE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.VariableWireCapacitor VARIABLE_WIRE_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.EnergizedAccelerator ENERGIZED_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.OverloadedAccelerator OVERLOADED_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.NormalStorageUnit NORMAL_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.DividedStorageUnit DIVIDED_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.LimitedStorageUnit LIMITED_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.StackStorageUnit STACK_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.DividedLimitedStorageUnit DIVIDED_LIMITED_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.DividedStackStorageUnit DIVIDED_STACK_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.LimitedStackStorageUnit LIMITED_STACK_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.RandomInputStorageUnit RANDOM_INPUT_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.RandomOutputStorageUnit RANDOM_OUTPUT_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.RandomAccessStorageUnit RANDOM_ACCESS_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.DistributeLeftStorageUnit DISTRIBUTE_LEFT_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.unit.DistributeRightStorageUnit DISTRIBUTE_RIGHT_STORAGE_UNIT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.storage.StorageInteractPort STORAGE_INTERACT_PORT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.storage.StorageInsertPort STORAGE_INSERT_PORT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.storage.StorageWithdrawPort STORAGE_WITHDRAW_PORT;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.StorageCard STORAGE_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.RemoteAccessor REMOTE_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ConsumableRemoteAccessor CONSUMABLE_REMOTE_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ConfigurableRemoteAccessor CONFIGURABLE_REMOTE_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ExpandedConsumableRemoteAccessor EXPANDED_CONSUMABLE_REMOTE_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ExpandedConfigurableRemoteAccessor EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.RandomAccessor RANDOM_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.AreaAccessor AREA_ACCESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.Transporter TRANSPORTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ConsumableTransporter CONSUMABLE_TRANSPORTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ConfigurableTransporter CONFIGURABLE_TRANSPORTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ExpandedConsumableTransporter EXPANDED_CONSUMABLE_TRANSPORTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ExpandedConfigurableTransporter EXPANDED_CONFIGURABLE_TRANSPORTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.logic.LogicNotNullComparator LOGIC_COMPARATOR_NOTNULL;
+
+  public static final io.taraxacum.finaltech.core.item.machine.logic.LogicAmountComparator LOGIC_COMPARATOR_AMOUNT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.logic.LogicSimilarComparator LOGIC_COMPARATOR_SIMILAR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.logic.LogicEqualComparator LOGIC_COMPARATOR_EQUAL;
+
+  public static final io.taraxacum.finaltech.core.item.machine.LogicCrafter LOGIC_CRAFTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.DigitAdder DIGIT_ADDER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.BasicFrameMachine BASIC_FRAME_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.PointTransfer POINT_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.MeshTransfer MESH_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.LineTransfer LINE_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.LocationTransfer LOCATION_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.AdvancedPointTransfer ADVANCED_POINT_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.AdvancedMeshTransfer ADVANCED_MESH_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.AdvancedLineTransfer ADVANCED_LINE_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.cargo.AdvancedLocationTransfer ADVANCED_LOCATION_TRANSFER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.ConfigurationCopier CONFIGURATION_COPIER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.ConfigurationPaster CONFIGURATION_PASTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.clicker.ClickWorkMachine CLICK_WORK_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.tower.SimulateClickMachine SIMULATE_CLICK_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.tower.ConsumableSimulateClickMachine CONSUMABLE_SIMULATE_CLICK_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.multiblock.BedrockCraftTable BEDROCK_CRAFT_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.MatrixCraftingTable MATRIX_CRAFTING_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.CardOperationTable CARD_OPERATION_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.operation.DustFactoryDirt DUST_FACTORY_DIRT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.DustFactoryStone DUST_FACTORY_STONE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.EquivalentExchangeTable EQUIVALENT_EXCHANGE_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.operation.ItemSerializationConstructor ITEM_SERIALIZATION_CONSTRUCTOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.ItemDeserializeParser ITEM_DESERIALIZE_PARSER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.operation.EtherMiner ETHER_MINER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.EnergyTable ENERGY_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.EnergyInputTable ENERGY_INPUT_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.EnergyOutputTable ENERGY_OUTPUT_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.ItemDismantleTable ITEM_DISMANTLE_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.AutoItemDismantleTable AUTO_ITEM_DISMANTLE_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.AdvancedAutoCraftFrame ADVANCED_AUTO_CRAFT_FRAME;
+
+  public static final io.taraxacum.finaltech.core.item.machine.MultiFrameMachine MULTI_FRAME_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.ItemFixer ITEM_FIXER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.CobbleStoneFactory COBBLESTONE_FACTORY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.FuelCharger FUEL_CHARGER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.FuelAccelerator FUEL_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.FuelOperator FUEL_OPERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.OperationAccelerator OPERATION_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.EnergizedOperationAccelerator ENERGIZED_OPERATION_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.OverloadedOperationAccelerator OVERLOADED_OPERATION_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.tower.CureTower CURE_TOWER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.tower.PurifyLevelTower PURIFY_LEVEL_TOWER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.tower.PurifyTimeTower PURIFY_TIME_TOWER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCraftMachine MANUAL_CRAFT_MACHINE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCraftingTable MANUAL_CRAFTING_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualEnhancedCraftingTable MANUAL_ENHANCED_CRAFTING_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualGrindStone MANUAL_GRIND_STONE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualArmorForge MANUAL_ARMOR_FORGE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualOreCrusher MANUAL_ORE_CRUSHER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCompressor MANUAL_COMPRESSOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualSmeltery MANUAL_SMELTERY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualPressureChamber MANUAL_PRESSURE_CHAMBER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualMagicWorkbench MANUAL_MAGIC_WORKBENCH;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualOreWasher MANUAL_ORE_WASHER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualComposter MANUAL_COMPOSTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualGoldPan MANUAL_GOLD_PAN;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCrucible MANUAL_CRUCIBLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualJuicer MANUAL_JUICER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualAncientAltar MANUAL_ANCIENT_ALTAR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.manual.craft.ManualHeatedPressureChamber MANUAL_HEATED_PRESSURE_CHAMBER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.basic.BasicLogicFactory BASIC_LOGIC_FACTORY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedComposter ADVANCED_COMPOSTER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedJuicer ADVANCED_JUICER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedFurnace ADVANCED_FURNACE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedGoldPan ADVANCED_GOLD_PAN;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedDustWasher ADVANCED_DUST_WASHER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedIngotFactory ADVANCED_INGOT_FACTORY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedCrucible ADVANCED_CRUCIBLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedOreGrinder ADVANCED_ORE_GRINDER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedHeatedPressureChamber ADVANCED_HEATED_PRESSURE_CHAMBER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedIngotPulverizer ADVANCED_INGOT_PULVERIZER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedAutoDrier ADVANCED_AUTO_DRIER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedPress ADVANCED_PRESS;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedFoodFactory ADVANCED_FOOD_FACTORY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedFreezer ADVANCED_FREEZER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedCarbonPress ADVANCED_CARBON_PRESS;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.advanced.AdvancedSmeltery ADVANCED_SMELTERY;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.conversion.GravelConversion GRAVEL_CONVERSION;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.conversion.SoulSandConversion SOUL_SAND_CONVERSION;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.conversion.LogicToDigitalConversion LOGIC_TO_DIGITAL_CONVERSION;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.extraction.DigitalExtraction DIGITAL_EXTRACTION;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.generator.LiquidCardGenerator LIQUID_CARD_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.generator.LogicGenerator LOGIC_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.template.generator.DigitalGenerator DIGITAL_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.EntropySeed ENTROPY_SEED;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.InfinityMachineChargeCard MATRIX_MACHINE_CHARGE_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.InfinityMachineAccelerateCard MATRIX_MACHINE_ACCELERATE_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.usable.machine.MatrixMachineActivateCard MATRIX_MACHINE_ACTIVATE_CARD;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.module.QuantityModuleMatrix MATRIX_QUANTITY_MODULE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.MatrixOperationAccelerator MATRIX_OPERATION_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.EntropyConstructor ENTROPY_CONSTRUCTOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.electric.capacitor.expanded.MatrixExpandedCapacitor MATRIX_EXPANDED_CAPACITOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.generator.MatrixGenerator MATRIX_GENERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.point.face.AdvancedAutoCraft ADVANCED_AUTO_CRAFT;
+
+  public static final io.taraxacum.finaltech.core.item.machine.MatrixItemDismantleTable MATRIX_ITEM_DISMANTLE_TABLE;
+
+  public static final io.taraxacum.finaltech.core.item.machine.range.cube.MatrixAccelerator MATRIX_ACCELERATOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.MatrixItemDeserializeParser MATRIX_ITEM_DESERIALIZE_PARSER;
+
+  public static final io.taraxacum.finaltech.core.item.machine.operation.MatrixItemSerializationConstructor MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR;
+
+  public static final io.taraxacum.finaltech.core.item.machine.MatrixReactor MATRIX_REACTOR;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.trophy.Meawerful TROPHY_MEAWERFUL;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.trophy.Shixinzia TROPHY_SHIXINZIA;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.trophy.QYhB05 TROPHY_QY;
+
+  public static final io.taraxacum.finaltech.core.item.unusable.trophy.Balugaq TROPHY_BALUGAQ;
+
+  public io.taraxacum.finaltech.setup.FinalTechItems();
+    Code:
+aload_0
+invokespecial Object."<init>":()V
+return
+
+  static {};
+    Code:
+new CopyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.COPY_CARD:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ITEM_SERIALIZATION_CONSTRUCTOR:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial CopyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic COPY_CARD:CopyCard;
+new Gearwheel
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.GEARWHEEL:SlimefunItemStack;
+getstatic RecipeType.ENHANCED_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.GEARWHEEL:[ItemStack;
+getstatic FinalTechItemStacks.GEARWHEEL:SlimefunItemStack;
+iconst_4
+invokestatic ItemStackUtil.cloneItem:(ItemStack;I)ItemStack;
+invokespecial Gearwheel."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;ItemStack;)V
+putstatic GEARWHEEL:Gearwheel;
+new UnorderedDust
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.UNORDERED_DUST:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ORDERED_DUST_FACTORY:RecipeType;
+getstatic FinalTechRecipes.UNORDERED_DUST:[ItemStack;
+invokespecial UnorderedDust."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic UNORDERED_DUST:UnorderedDust;
+new OrderedDust
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ORDERED_DUST:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ORDERED_DUST_FACTORY:RecipeType;
+getstatic FinalTechRecipes.ORDERED_DUST:[ItemStack;
+invokespecial OrderedDust."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ORDERED_DUST:OrderedDust;
+new Bug
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.BUG:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.EQUIVALENT_EXCHANGE_TABLE:RecipeType;
+getstatic FinalTechRecipes.BUG:[ItemStack;
+invokespecial Bug."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BUG:Bug;
+new Ether
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ETHER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ETHER_MINER:RecipeType;
+getstatic FinalTechRecipes.ETHER:[ItemStack;
+invokespecial Ether."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ETHER:Ether;
+new Box
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.BOX:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+getstatic FinalTechRecipes.BOX:[ItemStack;
+invokespecial Box."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BOX:Box;
+new Shine
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BOX:RecipeType;
+getstatic FinalTechRecipes.SHINE:[ItemStack;
+invokespecial Shine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SHINE:Shine;
+new Entropy
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENTROPY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENTROPY_CONSTRUCTOR:RecipeType;
+getstatic FinalTechRecipes.ENTROPY:[ItemStack;
+invokespecial Entropy."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENTROPY:Entropy;
+new Annular
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ANNULAR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.CARD_OPERATION_TABLE:RecipeType;
+getstatic FinalTechRecipes.ANNULAR:[ItemStack;
+invokespecial Annular."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ANNULAR:Annular;
+new Singularity
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SINGULARITY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ITEM_SERIALIZATION_CONSTRUCTOR:RecipeType;
+getstatic FinalTechRecipes.SINGULARITY:[ItemStack;
+invokespecial Singularity."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SINGULARITY:Singularity;
+new Spirochete
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SPIROCHETE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ITEM_SERIALIZATION_CONSTRUCTOR:RecipeType;
+getstatic FinalTechRecipes.SPIROCHETE:[ItemStack;
+invokespecial Spirochete."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SPIROCHETE:Spirochete;
+new Shell
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SHELL:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.CARD_OPERATION_TABLE:RecipeType;
+getstatic FinalTechRecipes.SHELL:[ItemStack;
+invokespecial Shell."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SHELL:Shell;
+new ItemPhony
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.PHONY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.CARD_OPERATION_TABLE:RecipeType;
+getstatic FinalTechRecipes.PHONY:[ItemStack;
+invokespecial ItemPhony."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ITEM_PHONY:ItemPhony;
+new Justifiability
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.JUSTIFIABILITY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENTROPY_SEED:RecipeType;
+getstatic FinalTechRecipes.JUSTIFIABILITY:[ItemStack;
+invokespecial Justifiability."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic JUSTIFIABILITY:Justifiability;
+new EquivalentConcept
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.EQUIVALENT_CONCEPT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENTROPY_SEED:RecipeType;
+getstatic FinalTechRecipes.EQUIVALENT_CONCEPT:[ItemStack;
+invokespecial EquivalentConcept."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EQUIVALENT_CONCEPT:EquivalentConcept;
+new ReplaceableCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.WATER_CARD:SlimefunItemStack;
+getstatic RecipeType.ENHANCED_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.WATER_CARD:[ItemStack;
+getstatic Material.WATER_BUCKET:Material;
+getstatic Material.BUCKET:Material;
+invokespecial ReplaceableCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Material;Material;)V
+putstatic WATER_CARD:ReplaceableCard;
+new ReplaceableCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.LAVA_CARD:SlimefunItemStack;
+getstatic RecipeType.ENHANCED_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LAVA_CARD:[ItemStack;
+getstatic Material.LAVA_BUCKET:Material;
+getstatic Material.BUCKET:Material;
+invokespecial ReplaceableCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Material;Material;)V
+putstatic LAVA_CARD:ReplaceableCard;
+new ReplaceableCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MILK_CARD:SlimefunItemStack;
+getstatic RecipeType.ENHANCED_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MILK_CARD:[ItemStack;
+getstatic Material.MILK_BUCKET:Material;
+getstatic Material.BUCKET:Material;
+invokespecial ReplaceableCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Material;Material;)V
+putstatic MILK_CARD:ReplaceableCard;
+new ReplaceableCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.FLINT_AND_STEEL_CARD:SlimefunItemStack;
+getstatic RecipeType.ENHANCED_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.FLINT_AND_STEEL_CARD:[ItemStack;
+getstatic Material.FLINT_AND_STEEL:Material;
+aconst_null
+invokespecial ReplaceableCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Material;Material;)V
+putstatic FLINT_AND_STEEL_CARD:ReplaceableCard;
+new QuantityModule
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.QUANTITY_MODULE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.QUANTITY_MODULE:[ItemStack;
+invokespecial QuantityModule."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic QUANTITY_MODULE:QuantityModule;
+new EnergizedQuantityModule
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_QUANTITY_MODULE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_QUANTITY_MODULE:[ItemStack;
+invokespecial EnergizedQuantityModule."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_QUANTITY_MODULE:EnergizedQuantityModule;
+new OverloadedQuantityModule
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_QUANTITY_MODULE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_QUANTITY_MODULE:[ItemStack;
+invokespecial OverloadedQuantityModule."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_QUANTITY_MODULE:OverloadedQuantityModule;
+new Logic
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_FALSE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_GENERATOR:RecipeType;
+getstatic FinalTechRecipes.LOGIC_FALSE:[ItemStack;
+iconst_0
+invokespecial Logic."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Z)V
+putstatic LOGIC_FALSE
+new Logic
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_TRUE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_GENERATOR:RecipeType;
+getstatic FinalTechRecipes.LOGIC_TRUE:[ItemStack;
+iconst_1
+invokespecial Logic."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;Z)V
+putstatic LOGIC_TRUE
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_ZERO:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_ZERO:[ItemStack;
+iconst_0
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_ZERO:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_ONE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_ONE:[ItemStack;
+iconst_1
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_ONE:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_TWO:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_TWO:[ItemStack;
+iconst_2
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_TWO:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_THREE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_THREE:[ItemStack;
+iconst_3
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_THREE:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_FOUR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_FOUR:[ItemStack;
+iconst_4
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_FOUR:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_FIVE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_FIVE:[ItemStack;
+iconst_5
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_FIVE:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_SIX:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_SIX:[ItemStack;
+bipush        6
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_SIX:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_SEVEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_SEVEN:[ItemStack;
+bipush        7
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_SEVEN:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_EIGHT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_EIGHT:[ItemStack;
+bipush        8
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_EIGHT:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_NINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_NINE:[ItemStack;
+bipush        9
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_NINE:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_TEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_TEN:[ItemStack;
+bipush        10
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_TEN:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_ELEVEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_ELEVEN:[ItemStack;
+bipush        11
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_ELEVEN:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_TWELVE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_TWELVE:[ItemStack;
+bipush        12
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_TWELVE:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_THIRTEEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_THIRTEEN:[ItemStack;
+bipush        13
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_THIRTEEN:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_FOURTEEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_FOURTEEN:[ItemStack;
+bipush        14
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_FOURTEEN:DigitalNumber;
+new DigitalNumber
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_FIFTEEN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.LOGIC_CRAFTER:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_FIFTEEN:[ItemStack;
+bipush        15
+invokespecial DigitalNumber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;I)V
+putstatic DIGITAL_FIFTEEN:DigitalNumber;
+new PotionEffectCompressor
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.POTION_EFFECT_COMPRESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.POTION_EFFECT_COMPRESSOR:[ItemStack;
+invokespecial PotionEffectCompressor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic POTION_EFFECT_COMPRESSOR:PotionEffectCompressor;
+new PotionEffectDilator
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.POTION_EFFECT_DILATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.POTION_EFFECT_DILATOR:[ItemStack;
+invokespecial PotionEffectDilator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic POTION_EFFECT_DILATOR:PotionEffectDilator;
+new PotionEffectPurifier
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.POTION_EFFECT_PURIFIER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.POTION_EFFECT_PURIFIER:[ItemStack;
+invokespecial PotionEffectPurifier."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic POTION_EFFECT_PURIFIER:PotionEffectPurifier;
+new GravityReversalRune
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.GRAVITY_REVERSAL_RUNE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.GRAVITY_REVERSAL_RUNE:[ItemStack;
+invokespecial GravityReversalRune."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic GRAVITY_REVERSAL_RUNE:GravityReversalRune;
+new StaffElementalLine
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.STAFF_ELEMENTAL_LINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.STAFF_ELEMENTAL_LINE:[ItemStack;
+invokespecial StaffElementalLine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STAFF_ELEMENTAL_LINE:StaffElementalLine;
+new MenuViewer
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MENU_VIEWER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MENU_VIEWER:[ItemStack;
+invokespecial MenuViewer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MENU_VIEWER:MenuViewer;
+new RouteViewer
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ROUTE_VIEWER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ROUTE_VIEWER:[ItemStack;
+invokespecial RouteViewer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ROUTE_VIEWER:RouteViewer;
+new LocationRecorder
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.LOCATION_RECORDER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOCATION_RECORDER:[ItemStack;
+invokespecial LocationRecorder."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOCATION_RECORDER
+new MachineConfigurator
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_CONFIGURATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_CONFIGURATOR:[ItemStack;
+invokespecial MachineConfigurator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_CONFIGURATOR:MachineConfigurator;
+new PortableEnergyStorage
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.PORTABLE_ENERGY_STORAGE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.PORTABLE_ENERGY_STORAGE:[ItemStack;
+invokespecial PortableEnergyStorage."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic PORTABLE_ENERGY_STORAGE:PortableEnergyStorage;
+new MachineChargeCardL1
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L1:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_CHARGE_CARD_L1:[ItemStack;
+invokespecial MachineChargeCardL1."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_CHARGE_CARD_L1:MachineChargeCardL1;
+new MachineChargeCardL2
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L2:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_CHARGE_CARD_L2:[ItemStack;
+invokespecial MachineChargeCardL2."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_CHARGE_CARD_L2:MachineChargeCardL2;
+new MachineChargeCardL3
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L3:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_CHARGE_CARD_L3:[ItemStack;
+invokespecial MachineChargeCardL3."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_CHARGE_CARD_L3:MachineChargeCardL3;
+new MachineAccelerateCardL1
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L1:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACCELERATE_CARD_L1:[ItemStack;
+invokespecial MachineAccelerateCardL1."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACCELERATE_CARD_L1:MachineAccelerateCardL1;
+new MachineAccelerateCardL2
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L2:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACCELERATE_CARD_L2:[ItemStack;
+invokespecial MachineAccelerateCardL2."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACCELERATE_CARD_L2:MachineAccelerateCardL2;
+new MachineAccelerateCardL3
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L3:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACCELERATE_CARD_L3:[ItemStack;
+invokespecial MachineAccelerateCardL3."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACCELERATE_CARD_L3:MachineAccelerateCardL3;
+new MachineActivateCardL1
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L1:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACTIVATE_CARD_L1:[ItemStack;
+invokespecial MachineActivateCardL1."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACTIVATE_CARD_L1:MachineActivateCardL1;
+new MachineActivateCardL2
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L2:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACTIVATE_CARD_L2:[ItemStack;
+invokespecial MachineActivateCardL2."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACTIVATE_CARD_L2:MachineActivateCardL2;
+new MachineActivateCardL3
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L3:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MACHINE_ACTIVATE_CARD_L3:[ItemStack;
+invokespecial MachineActivateCardL3."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MACHINE_ACTIVATE_CARD_L3:MachineActivateCardL3;
+new EnergyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_CARD_K:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENERGY_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_K:[ItemStack;
+ldc_w String 1000
+invokespecial EnergyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;String;)V
+putstatic ENERGY_CARD_K:EnergyCard;
+new EnergyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_CARD_M:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENERGY_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_M:[ItemStack;
+ldc_w String 1000000
+invokespecial EnergyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;String;)V
+putstatic ENERGY_CARD_M:EnergyCard;
+new EnergyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_CARD_B:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENERGY_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_B:[ItemStack;
+ldc_w String 1000000000
+invokespecial EnergyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;String;)V
+putstatic ENERGY_CARD_B:EnergyCard;
+new EnergyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_CARD_T:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENERGY_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_T:[ItemStack;
+ldc_w String 1000000000000
+invokespecial EnergyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;String;)V
+putstatic ENERGY_CARD_T:EnergyCard;
+new EnergyCard
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_CARD_Q:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.ENERGY_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_Q:[ItemStack;
+ldc_w String 1000000000000000
+invokespecial EnergyCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;String;)V
+putstatic ENERGY_CARD_Q:EnergyCard;
+new MagicHypnotic
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.MAGIC_HYPNOTIC:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MAGIC_HYPNOTIC:[ItemStack;
+invokespecial MagicHypnotic."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MAGIC_HYPNOTIC:MagicHypnotic;
+new ResearchUnlockTicket
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.RESEARCH_UNLOCK_TICKET:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.RESEARCH_UNLOCK_TICKET:[ItemStack;
+invokespecial ResearchUnlockTicket."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic RESEARCH_UNLOCK_TICKET:ResearchUnlockTicket;
+new EntropyCleaner
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ENTROPY_CLEANER:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial EntropyCleaner."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENTROPY_CLEANER:EntropyCleaner;
+new SuperShovel
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SUPER_SHOVEL:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SUPER_SHOVEL:[ItemStack;
+invokespecial SuperShovel."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SUPER_SHOVEL:SuperShovel;
+new UltimateShovel
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ULTIMATE_SHOVEL:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ULTIMATE_SHOVEL:[ItemStack;
+invokespecial UltimateShovel."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ULTIMATE_SHOVEL:UltimateShovel;
+new SuperPickaxe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SUPER_PICKAXE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SUPER_PICKAXE:[ItemStack;
+invokespecial SuperPickaxe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SUPER_PICKAXE:SuperPickaxe;
+new UltimatePickaxe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ULTIMATE_PICKAXE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ULTIMATE_PICKAXE:[ItemStack;
+invokespecial UltimatePickaxe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ULTIMATE_PICKAXE:UltimatePickaxe;
+new SuperAxe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SUPER_AXE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SUPER_AXE:[ItemStack;
+invokespecial SuperAxe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SUPER_AXE:SuperAxe;
+new UltimateAxe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ULTIMATE_AXE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ULTIMATE_AXE:[ItemStack;
+invokespecial UltimateAxe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ULTIMATE_AXE:UltimateAxe;
+new SuperHoe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.SUPER_HOE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SUPER_HOE:[ItemStack;
+invokespecial SuperHoe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SUPER_HOE:SuperHoe;
+new UltimateHoe
+dup
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+getstatic FinalTechItemStacks.ULTIMATE_HOE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ULTIMATE_HOE:[ItemStack;
+invokespecial UltimateHoe."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ULTIMATE_HOE:UltimateHoe;
+new BasicGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.BASIC_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.BASIC_GENERATOR:[ItemStack;
+invokespecial BasicGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BASIC_GENERATOR:BasicGenerator;
+new AdvancedGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_GENERATOR:[ItemStack;
+invokespecial AdvancedGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_GENERATOR:AdvancedGenerator;
+new CarbonadoGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CARBONADO_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CARBONADO_GENERATOR:[ItemStack;
+invokespecial CarbonadoGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CARBONADO_GENERATOR:CarbonadoGenerator;
+new EnergizedGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_GENERATOR:[ItemStack;
+invokespecial EnergizedGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_GENERATOR:EnergizedGenerator;
+new EnergizedStackGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_STACK_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_STACK_GENERATOR:[ItemStack;
+invokespecial EnergizedStackGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_STACK_GENERATOR:EnergizedStackGenerator;
+new OverloadedGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_GENERATOR:[ItemStack;
+invokespecial OverloadedGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_GENERATOR:OverloadedGenerator;
+new DustGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ORDERED_DUST_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ORDERED_DUST_GENERATOR:[ItemStack;
+invokespecial DustGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DUST_GENERATOR:DustGenerator;
+new TimeGenerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.TIME_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.TIME_GENERATOR:[ItemStack;
+invokespecial TimeGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TIME_GENERATOR:TimeGenerator;
+new EnergizedChargeBase
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_CHARGE_BASE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_CHARGE_BASE:[ItemStack;
+invokespecial EnergizedChargeBase."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_CHARGE_BASE:EnergizedChargeBase;
+new OverloadedChargeBase
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_CHARGE_BASE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_CHARGE_BASE:[ItemStack;
+invokespecial OverloadedChargeBase."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_CHARGE_BASE:OverloadedChargeBase;
+new SmallExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.SMALL_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SMALL_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial SmallExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SMALL_EXPANDED_CAPACITOR:SmallExpandedCapacitor;
+new MediumExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.MEDIUM_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MEDIUM_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial MediumExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MEDIUM_EXPANDED_CAPACITOR:MediumExpandedCapacitor;
+new BigExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.BIG_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.BIG_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial BigExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BIG_EXPANDED_CAPACITOR:BigExpandedCapacitor;
+new LargeExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LARGE_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LARGE_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial LargeExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LARGE_EXPANDED_CAPACITOR
+new CarbonadoExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CARBONADO_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CARBONADO_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial CarbonadoExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CARBONADO_EXPANDED_CAPACITOR:CarbonadoExpandedCapacitor;
+new EnergizedExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial EnergizedExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_EXPANDED_CAPACITOR:EnergizedExpandedCapacitor;
+new EnergizedStackExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_STACK_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_STACK_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial EnergizedStackExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_STACK_EXPANDED_CAPACITOR:EnergizedStackExpandedCapacitor;
+new OverloadedExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial OverloadedExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_EXPANDED_CAPACITOR:OverloadedExpandedCapacitor;
+new TimeCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.TIME_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.TIME_CAPACITOR:[ItemStack;
+invokespecial TimeCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TIME_CAPACITOR:TimeCapacitor;
+new NormalElectricityShootPile
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.NORMAL_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.NORMAL_ELECTRICITY_SHOOT_PILE:[ItemStack;
+invokespecial NormalElectricityShootPile."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic NORMAL_ELECTRICITY_SHOOT_PILE:NormalElectricityShootPile;
+new NormalConsumableElectricityShootPile
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE:[ItemStack;
+invokespecial NormalConsumableElectricityShootPile."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE:NormalConsumableElectricityShootPile;
+new NormalConfigurableElectricityShootPile
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE:[ItemStack;
+invokespecial NormalConfigurableElectricityShootPile."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE:NormalConfigurableElectricityShootPile;
+new EnergizedElectricityShootPile
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_ELECTRICITY_SHOOT_PILE:[ItemStack;
+invokespecial EnergizedElectricityShootPile."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_ELECTRICITY_SHOOT_PILE:EnergizedElectricityShootPile;
+new OverloadedElectricityShootPile
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_ELECTRICITY_SHOOT_PILE:[ItemStack;
+invokespecial OverloadedElectricityShootPile."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_ELECTRICITY_SHOOT_PILE:OverloadedElectricityShootPile;
+new VariableWireResistance
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.VARIABLE_WIRE_RESISTANCE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.VARIABLE_WIRE_RESISTANCE:[ItemStack;
+invokespecial VariableWireResistance."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic VARIABLE_WIRE_RESISTANCE:VariableWireResistance;
+new VariableWireCapacitor
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.VARIABLE_WIRE_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.VARIABLE_WIRE_CAPACITOR:[ItemStack;
+invokespecial VariableWireCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic VARIABLE_WIRE_CAPACITOR:VariableWireCapacitor;
+new EnergizedAccelerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_ACCELERATOR:[ItemStack;
+invokespecial EnergizedAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_ACCELERATOR:EnergizedAccelerator;
+new OverloadedAccelerator
+dup
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_ACCELERATOR:[ItemStack;
+invokespecial OverloadedAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_ACCELERATOR:OverloadedAccelerator;
+new NormalStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.NORMAL_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.NORMAL_STORAGE_UNIT:[ItemStack;
+invokespecial NormalStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic NORMAL_STORAGE_UNIT:NormalStorageUnit;
+new DividedStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DIVIDED_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIVIDED_STORAGE_UNIT:[ItemStack;
+invokespecial DividedStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIVIDED_STORAGE_UNIT:DividedStorageUnit;
+new LimitedStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LIMITED_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LIMITED_STORAGE_UNIT:[ItemStack;
+invokespecial LimitedStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LIMITED_STORAGE_UNIT
+new StackStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.STACK_STORAGE_UNIT:[ItemStack;
+invokespecial StackStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STACK_STORAGE_UNIT:StackStorageUnit;
+new DividedLimitedStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DIVIDED_LIMITED_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIVIDED_LIMITED_STORAGE_UNIT:[ItemStack;
+invokespecial DividedLimitedStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIVIDED_LIMITED_STORAGE_UNIT:DividedLimitedStorageUnit;
+new DividedStackStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DIVIDED_STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIVIDED_STACK_STORAGE_UNIT:[ItemStack;
+invokespecial DividedStackStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIVIDED_STACK_STORAGE_UNIT:DividedStackStorageUnit;
+new LimitedStackStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LIMITED_STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LIMITED_STACK_STORAGE_UNIT:[ItemStack;
+invokespecial LimitedStackStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LIMITED_STACK_STORAGE_UNIT
+new RandomInputStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.RANDOM_INPUT_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.RANDOM_INPUT_STORAGE_UNIT:[ItemStack;
+invokespecial RandomInputStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic RANDOM_INPUT_STORAGE_UNIT:RandomInputStorageUnit;
+new RandomOutputStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.RANDOM_OUTPUT_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.RANDOM_OUTPUT_STORAGE_UNIT:[ItemStack;
+invokespecial RandomOutputStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic RANDOM_OUTPUT_STORAGE_UNIT:RandomOutputStorageUnit;
+new RandomAccessStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.RANDOM_ACCESS_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.RANDOM_ACCESS_STORAGE_UNIT:[ItemStack;
+invokespecial RandomAccessStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic RANDOM_ACCESS_STORAGE_UNIT:RandomAccessStorageUnit;
+new DistributeLeftStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DISTRIBUTE_LEFT_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DISTRIBUTE_LEFT_STORAGE_UNIT:[ItemStack;
+invokespecial DistributeLeftStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DISTRIBUTE_LEFT_STORAGE_UNIT:DistributeLeftStorageUnit;
+new DistributeRightStorageUnit
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DISTRIBUTE_RIGHT_STORAGE_UNIT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DISTRIBUTE_RIGHT_STORAGE_UNIT:[ItemStack;
+invokespecial DistributeRightStorageUnit."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DISTRIBUTE_RIGHT_STORAGE_UNIT:DistributeRightStorageUnit;
+new StorageInteractPort
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.STORAGE_INTERACT_PORT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.STORAGE_INTERACT_PORT:[ItemStack;
+invokespecial StorageInteractPort."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STORAGE_INTERACT_PORT:StorageInteractPort;
+new StorageInsertPort
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.STORAGE_INSERT_PORT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.STORAGE_INSERT_PORT:[ItemStack;
+invokespecial StorageInsertPort."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STORAGE_INSERT_PORT:StorageInsertPort;
+new StorageWithdrawPort
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.STORAGE_WITHDRAW_PORT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.STORAGE_WITHDRAW_PORT:[ItemStack;
+invokespecial StorageWithdrawPort."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STORAGE_WITHDRAW_PORT:StorageWithdrawPort;
+new StorageCard
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.STORAGE_CARD:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.STORAGE_CARD:[ItemStack;
+invokespecial StorageCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic STORAGE_CARD:StorageCard;
+new RemoteAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.REMOTE_ACCESSOR:[ItemStack;
+invokespecial RemoteAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic REMOTE_ACCESSOR:RemoteAccessor;
+new ConsumableRemoteAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONSUMABLE_REMOTE_ACCESSOR:[ItemStack;
+invokespecial ConsumableRemoteAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONSUMABLE_REMOTE_ACCESSOR:ConsumableRemoteAccessor;
+new ConfigurableRemoteAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONFIGURABLE_REMOTE_ACCESSOR:[ItemStack;
+invokespecial ConfigurableRemoteAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONFIGURABLE_REMOTE_ACCESSOR:ConfigurableRemoteAccessor;
+new ExpandedConsumableRemoteAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:[ItemStack;
+invokespecial ExpandedConsumableRemoteAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:ExpandedConsumableRemoteAccessor;
+new ExpandedConfigurableRemoteAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:[ItemStack;
+invokespecial ExpandedConfigurableRemoteAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:ExpandedConfigurableRemoteAccessor;
+new RandomAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.RANDOM_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.RANDOM_ACCESSOR:[ItemStack;
+invokespecial RandomAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic RANDOM_ACCESSOR:RandomAccessor;
+new AreaAccessor
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.AREA_ACCESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.AREA_ACCESSOR:[ItemStack;
+invokespecial AreaAccessor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic AREA_ACCESSOR:AreaAccessor;
+new Transporter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.TRANSPORTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.TRANSPORTER:[ItemStack;
+invokespecial Transporter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TRANSPORTER:Transporter;
+new ConsumableTransporter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONSUMABLE_TRANSPORTER:[ItemStack;
+invokespecial ConsumableTransporter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONSUMABLE_TRANSPORTER:ConsumableTransporter;
+new ConfigurableTransporter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONFIGURABLE_TRANSPORTER:[ItemStack;
+invokespecial ConfigurableTransporter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONFIGURABLE_TRANSPORTER:ConfigurableTransporter;
+new ExpandedConsumableTransporter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.EXPANDED_CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.EXPANDED_CONSUMABLE_TRANSPORTER:[ItemStack;
+invokespecial ExpandedConsumableTransporter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EXPANDED_CONSUMABLE_TRANSPORTER:ExpandedConsumableTransporter;
+new ExpandedConfigurableTransporter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.EXPANDED_CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.EXPANDED_CONFIGURABLE_TRANSPORTER:[ItemStack;
+invokespecial ExpandedConfigurableTransporter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EXPANDED_CONFIGURABLE_TRANSPORTER:ExpandedConfigurableTransporter;
+new LogicNotNullComparator
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_NOTNULL:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_COMPARATOR_NOTNULL:[ItemStack;
+invokespecial LogicNotNullComparator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_COMPARATOR_NOTNULL
+new LogicAmountComparator
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_AMOUNT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_COMPARATOR_AMOUNT:[ItemStack;
+invokespecial LogicAmountComparator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_COMPARATOR_AMOUNT
+new LogicSimilarComparator
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_SIMILAR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_COMPARATOR_SIMILAR:[ItemStack;
+invokespecial LogicSimilarComparator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_COMPARATOR_SIMILAR
+new LogicEqualComparator
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_EQUAL:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_COMPARATOR_EQUAL:[ItemStack;
+invokespecial LogicEqualComparator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_COMPARATOR_EQUAL
+new LogicCrafter
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_CRAFTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_CRAFTER:[ItemStack;
+invokespecial LogicCrafter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_CRAFTER
+new DigitAdder
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.DIGIT_ADDER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIGIT_ADDER:[ItemStack;
+invokespecial DigitAdder."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIGIT_ADDER:DigitAdder;
+new BasicFrameMachine
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.BASIC_FRAME_MACHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.BASIC_FRAME_MACHINE:[ItemStack;
+invokespecial BasicFrameMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BASIC_FRAME_MACHINE:BasicFrameMachine;
+new PointTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.POINT_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.POINT_TRANSFER:[ItemStack;
+invokespecial PointTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic POINT_TRANSFER:PointTransfer;
+new MeshTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.MESH_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MESH_TRANSFER:[ItemStack;
+invokespecial MeshTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MESH_TRANSFER:MeshTransfer;
+new LineTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LINE_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LINE_TRANSFER:[ItemStack;
+invokespecial LineTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LINE_TRANSFER
+new LocationTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.LOCATION_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOCATION_TRANSFER:[ItemStack;
+invokespecial LocationTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOCATION_TRANSFER
+new AdvancedPointTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_POINT_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_POINT_TRANSFER:[ItemStack;
+invokespecial AdvancedPointTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_POINT_TRANSFER:AdvancedPointTransfer;
+new AdvancedMeshTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_MESH_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_MESH_TRANSFER:[ItemStack;
+invokespecial AdvancedMeshTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_MESH_TRANSFER:AdvancedMeshTransfer;
+new AdvancedLineTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_LINE_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_LINE_TRANSFER:[ItemStack;
+invokespecial AdvancedLineTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_LINE_TRANSFER:AdvancedLineTransfer;
+new AdvancedLocationTransfer
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_LOCATION_TRANSFER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_LOCATION_TRANSFER:[ItemStack;
+invokespecial AdvancedLocationTransfer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_LOCATION_TRANSFER:AdvancedLocationTransfer;
+new ConfigurationCopier
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONFIGURATION_COPIER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONFIGURATION_COPIER:[ItemStack;
+invokespecial ConfigurationCopier."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONFIGURATION_COPIER:ConfigurationCopier;
+new ConfigurationPaster
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONFIGURATION_PASTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONFIGURATION_PASTER:[ItemStack;
+invokespecial ConfigurationPaster."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONFIGURATION_PASTER:ConfigurationPaster;
+new ClickWorkMachine
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CLICK_WORK_MACHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CLICK_WORK_MACHINE:[ItemStack;
+invokespecial ClickWorkMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CLICK_WORK_MACHINE:ClickWorkMachine;
+new SimulateClickMachine
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SIMULATE_CLICK_MACHINE:[ItemStack;
+invokespecial SimulateClickMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SIMULATE_CLICK_MACHINE:SimulateClickMachine;
+new ConsumableSimulateClickMachine
+dup
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+getstatic FinalTechItemStacks.CONSUMABLE_SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.CONSUMABLE_SIMULATE_CLICK_MACHINE:[ItemStack;
+invokespecial ConsumableSimulateClickMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CONSUMABLE_SIMULATE_CLICK_MACHINE:ConsumableSimulateClickMachine;
+new BedrockCraftTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.BEDROCK_CRAFT_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipes.BEDROCK_CRAFT_TABLE:[ItemStack;
+invokespecial BedrockCraftTable."<init>":(ItemGroup;SlimefunItemStack;[ItemStack;)V
+putstatic BEDROCK_CRAFT_TABLE:BedrockCraftTable;
+new MatrixCraftingTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_CRAFTING_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_CRAFTING_TABLE:[ItemStack;
+invokespecial MatrixCraftingTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_CRAFTING_TABLE:MatrixCraftingTable;
+new CardOperationTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.CARD_OPERATION_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.CARD_OPERATION_TABLE:[ItemStack;
+invokespecial CardOperationTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CARD_OPERATION_TABLE:CardOperationTable;
+new DustFactoryDirt
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_DIRT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ORDERED_DUST_FACTORY_DIRT:[ItemStack;
+invokespecial DustFactoryDirt."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DUST_FACTORY_DIRT:DustFactoryDirt;
+new DustFactoryStone
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_STONE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ORDERED_DUST_FACTORY_STONE:[ItemStack;
+invokespecial DustFactoryStone."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DUST_FACTORY_STONE:DustFactoryStone;
+new EquivalentExchangeTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.EQUIVALENT_EXCHANGE_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.EQUIVALENT_EXCHANGE_TABLE:[ItemStack;
+invokespecial EquivalentExchangeTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic EQUIVALENT_EXCHANGE_TABLE:EquivalentExchangeTable;
+new ItemSerializationConstructor
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ITEM_SERIALIZATION_CONSTRUCTOR:[ItemStack;
+invokespecial ItemSerializationConstructor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ITEM_SERIALIZATION_CONSTRUCTOR:ItemSerializationConstructor;
+new ItemDeserializeParser
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ITEM_DESERIALIZE_PARSER:[ItemStack;
+invokespecial ItemDeserializeParser."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ITEM_DESERIALIZE_PARSER:ItemDeserializeParser;
+new EtherMiner
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ETHER_MINER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ETHER_MINER:[ItemStack;
+invokespecial EtherMiner."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ETHER_MINER:EtherMiner;
+new EnergyTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_TABLE:[ItemStack;
+invokespecial EnergyTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGY_TABLE:EnergyTable;
+new EnergyInputTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_INPUT_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_INPUT_TABLE:[ItemStack;
+invokespecial EnergyInputTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGY_INPUT_TABLE:EnergyInputTable;
+new EnergyOutputTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGY_OUTPUT_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGY_OUTPUT_TABLE:[ItemStack;
+invokespecial EnergyOutputTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGY_OUTPUT_TABLE:EnergyOutputTable;
+new ItemDismantleTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ITEM_DISMANTLE_TABLE:[ItemStack;
+invokespecial ItemDismantleTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ITEM_DISMANTLE_TABLE:ItemDismantleTable;
+new AutoItemDismantleTable
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.AUTO_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.AUTO_ITEM_DISMANTLE_TABLE:[ItemStack;
+invokespecial AutoItemDismantleTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic AUTO_ITEM_DISMANTLE_TABLE:AutoItemDismantleTable;
+new AdvancedAutoCraftFrame
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_AUTO_CRAFT_FRAME:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_AUTO_CRAFT_FRAME:[ItemStack;
+invokespecial AdvancedAutoCraftFrame."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_AUTO_CRAFT_FRAME:AdvancedAutoCraftFrame;
+new MultiFrameMachine
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MULTI_FRAME_MACHINE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MULTI_FRAME_MACHINE:[ItemStack;
+invokespecial MultiFrameMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MULTI_FRAME_MACHINE:MultiFrameMachine;
+new ItemFixer
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ITEM_FIXER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ITEM_FIXER:[ItemStack;
+invokespecial ItemFixer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ITEM_FIXER:ItemFixer;
+new CobbleStoneFactory
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.COBBLESTONE_FACTORY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.COBBLESTONE_FACTORY:[ItemStack;
+invokespecial CobbleStoneFactory."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic COBBLESTONE_FACTORY:CobbleStoneFactory;
+new FuelCharger
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.FUEL_CHARGER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.FUEL_CHARGER:[ItemStack;
+invokespecial FuelCharger."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic FUEL_CHARGER:FuelCharger;
+new FuelAccelerator
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.FUEL_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.FUEL_ACCELERATOR:[ItemStack;
+invokespecial FuelAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic FUEL_ACCELERATOR:FuelAccelerator;
+new FuelOperator
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.FUEL_OPERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.FUEL_OPERATOR:[ItemStack;
+invokespecial FuelOperator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic FUEL_OPERATOR:FuelOperator;
+new OperationAccelerator
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OPERATION_ACCELERATOR:[ItemStack;
+invokespecial OperationAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OPERATION_ACCELERATOR:OperationAccelerator;
+new EnergizedOperationAccelerator
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ENERGIZED_OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENERGIZED_OPERATION_ACCELERATOR:[ItemStack;
+invokespecial EnergizedOperationAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENERGIZED_OPERATION_ACCELERATOR:EnergizedOperationAccelerator;
+new OverloadedOperationAccelerator
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.OVERLOADED_OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.OVERLOADED_OPERATION_ACCELERATOR:[ItemStack;
+invokespecial OverloadedOperationAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic OVERLOADED_OPERATION_ACCELERATOR:OverloadedOperationAccelerator;
+new CureTower
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.CURE_TOWER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.CURE_TOWER:[ItemStack;
+invokespecial CureTower."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic CURE_TOWER:CureTower;
+new PurifyLevelTower
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.PURIFY_LEVEL_TOWER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.PURIFY_LEVEL_TOWER:[ItemStack;
+invokespecial PurifyLevelTower."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic PURIFY_LEVEL_TOWER:PurifyLevelTower;
+new PurifyTimeTower
+dup
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.PURIFY_TIME_TOWER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.PURIFY_TIME_TOWER:[ItemStack;
+invokespecial PurifyTimeTower."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic PURIFY_TIME_TOWER:PurifyTimeTower;
+new ManualCraftMachine
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_CRAFT_MACHINE:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial ManualCraftMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_CRAFT_MACHINE:ManualCraftMachine;
+new ManualCraftingTable
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_CRAFTING_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_CRAFTING_TABLE:[ItemStack;
+invokespecial ManualCraftingTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_CRAFTING_TABLE:ManualCraftingTable;
+new ManualEnhancedCraftingTable
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_ENHANCED_CRAFTING_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_ENHANCED_CRAFTING_TABLE:[ItemStack;
+invokespecial ManualEnhancedCraftingTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_ENHANCED_CRAFTING_TABLE:ManualEnhancedCraftingTable;
+new ManualGrindStone
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_GRIND_STONE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_GRIND_STONE:[ItemStack;
+invokespecial ManualGrindStone."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_GRIND_STONE:ManualGrindStone;
+new ManualArmorForge
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_ARMOR_FORGE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_ARMOR_FORGE:[ItemStack;
+invokespecial ManualArmorForge."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_ARMOR_FORGE:ManualArmorForge;
+new ManualOreCrusher
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_ORE_CRUSHER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_ORE_CRUSHER:[ItemStack;
+invokespecial ManualOreCrusher."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_ORE_CRUSHER:ManualOreCrusher;
+new ManualCompressor
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_COMPRESSOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_COMPRESSOR:[ItemStack;
+invokespecial ManualCompressor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_COMPRESSOR:ManualCompressor;
+new ManualSmeltery
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_SMELTERY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_SMELTERY:[ItemStack;
+invokespecial ManualSmeltery."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_SMELTERY:ManualSmeltery;
+new ManualPressureChamber
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_PRESSURE_CHAMBER:[ItemStack;
+invokespecial ManualPressureChamber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_PRESSURE_CHAMBER:ManualPressureChamber;
+new ManualMagicWorkbench
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_MAGIC_WORKBENCH:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_MAGIC_WORKBENCH:[ItemStack;
+invokespecial ManualMagicWorkbench."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_MAGIC_WORKBENCH:ManualMagicWorkbench;
+new ManualOreWasher
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_ORE_WASHER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_ORE_WASHER:[ItemStack;
+invokespecial ManualOreWasher."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_ORE_WASHER:ManualOreWasher;
+new ManualComposter
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_COMPOSTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_COMPOSTER:[ItemStack;
+invokespecial ManualComposter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_COMPOSTER:ManualComposter;
+new ManualGoldPan
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_GOLD_PAN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_GOLD_PAN:[ItemStack;
+invokespecial ManualGoldPan."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_GOLD_PAN:ManualGoldPan;
+new ManualCrucible
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_CRUCIBLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_CRUCIBLE:[ItemStack;
+invokespecial ManualCrucible."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_CRUCIBLE:ManualCrucible;
+new ManualJuicer
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_JUICER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_JUICER:[ItemStack;
+invokespecial ManualJuicer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_JUICER:ManualJuicer;
+new ManualAncientAltar
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_ANCIENT_ALTAR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_ANCIENT_ALTAR:[ItemStack;
+invokespecial ManualAncientAltar."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_ANCIENT_ALTAR:ManualAncientAltar;
+new ManualHeatedPressureChamber
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.MANUAL_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.MANUAL_HEATED_PRESSURE_CHAMBER:[ItemStack;
+invokespecial ManualHeatedPressureChamber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MANUAL_HEATED_PRESSURE_CHAMBER:ManualHeatedPressureChamber;
+new BasicLogicFactory
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.BASIC_LOGIC_FACTORY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.BASIC_LOGIC_FACTORY:[ItemStack;
+invokespecial BasicLogicFactory."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic BASIC_LOGIC_FACTORY:BasicLogicFactory;
+new AdvancedComposter
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_COMPOSTER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_COMPOSTER:[ItemStack;
+invokespecial AdvancedComposter."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_COMPOSTER:AdvancedComposter;
+new AdvancedJuicer
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_JUICER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_JUICER:[ItemStack;
+invokespecial AdvancedJuicer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_JUICER:AdvancedJuicer;
+new AdvancedFurnace
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_FURNACE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_FURNACE:[ItemStack;
+invokespecial AdvancedFurnace."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_FURNACE:AdvancedFurnace;
+new AdvancedGoldPan
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_GOLD_PAN:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_GOLD_PAN:[ItemStack;
+invokespecial AdvancedGoldPan."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_GOLD_PAN:AdvancedGoldPan;
+new AdvancedDustWasher
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_DUST_WASHER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_DUST_WASHER:[ItemStack;
+invokespecial AdvancedDustWasher."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_DUST_WASHER:AdvancedDustWasher;
+new AdvancedIngotFactory
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_INGOT_FACTORY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_INGOT_FACTORY:[ItemStack;
+invokespecial AdvancedIngotFactory."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_INGOT_FACTORY:AdvancedIngotFactory;
+new AdvancedCrucible
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_CRUCIBLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_CRUCIBLE:[ItemStack;
+invokespecial AdvancedCrucible."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_CRUCIBLE:AdvancedCrucible;
+new AdvancedOreGrinder
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_ORE_GRINDER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_ORE_GRINDER:[ItemStack;
+invokespecial AdvancedOreGrinder."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_ORE_GRINDER:AdvancedOreGrinder;
+new AdvancedHeatedPressureChamber
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_HEATED_PRESSURE_CHAMBER:[ItemStack;
+invokespecial AdvancedHeatedPressureChamber."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_HEATED_PRESSURE_CHAMBER:AdvancedHeatedPressureChamber;
+new AdvancedIngotPulverizer
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_INGOT_PULVERIZER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_INGOT_PULVERIZER:[ItemStack;
+invokespecial AdvancedIngotPulverizer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_INGOT_PULVERIZER:AdvancedIngotPulverizer;
+new AdvancedAutoDrier
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_AUTO_DRIER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_AUTO_DRIER:[ItemStack;
+invokespecial AdvancedAutoDrier."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_AUTO_DRIER:AdvancedAutoDrier;
+new AdvancedPress
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_PRESS:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_PRESS:[ItemStack;
+invokespecial AdvancedPress."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_PRESS:AdvancedPress;
+new AdvancedFoodFactory
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_FOOD_FACTORY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_FOOD_FACTORY:[ItemStack;
+invokespecial AdvancedFoodFactory."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_FOOD_FACTORY:AdvancedFoodFactory;
+new AdvancedFreezer
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_FREEZER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_FREEZER:[ItemStack;
+invokespecial AdvancedFreezer."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_FREEZER:AdvancedFreezer;
+new AdvancedCarbonPress
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_CARBON_PRESS:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_CARBON_PRESS:[ItemStack;
+invokespecial AdvancedCarbonPress."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_CARBON_PRESS:AdvancedCarbonPress;
+new AdvancedSmeltery
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_SMELTERY:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_SMELTERY:[ItemStack;
+invokespecial AdvancedSmeltery."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_SMELTERY:AdvancedSmeltery;
+new GravelConversion
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.GRAVEL_CONVERSION:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.GRAVEL_CONVERSION:[ItemStack;
+invokespecial GravelConversion."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic GRAVEL_CONVERSION:GravelConversion;
+new SoulSandConversion
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.SOUL_SAND_CONVERSION:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.SOUL_SAND_CONVERSION:[ItemStack;
+invokespecial SoulSandConversion."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic SOUL_SAND_CONVERSION:SoulSandConversion;
+new LogicToDigitalConversion
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_TO_DIGITAL_CONVERSION:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_TO_DIGITAL_CONVERSION:[ItemStack;
+invokespecial LogicToDigitalConversion."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_TO_DIGITAL_CONVERSION
+new DigitalExtraction
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_EXTRACTION:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_EXTRACTION:[ItemStack;
+invokespecial DigitalExtraction."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIGITAL_EXTRACTION:DigitalExtraction;
+new LiquidCardGenerator
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.LIQUID_CARD_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LIQUID_CARD_GENERATOR:[ItemStack;
+invokespecial LiquidCardGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LIQUID_CARD_GENERATOR
+new LogicGenerator
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.LOGIC_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.LOGIC_GENERATOR:[ItemStack;
+invokespecial LogicGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic LOGIC_GENERATOR
+new DigitalGenerator
+dup
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+getstatic FinalTechItemStacks.DIGITAL_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.BEDROCK_CRAFT_TABLE:RecipeType;
+getstatic FinalTechRecipes.DIGITAL_GENERATOR:[ItemStack;
+invokespecial DigitalGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic DIGITAL_GENERATOR:DigitalGenerator;
+new EntropySeed
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.ENTROPY_SEED:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENTROPY_SEED:[ItemStack;
+invokespecial EntropySeed."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENTROPY_SEED:EntropySeed;
+new InfinityMachineChargeCard
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_MACHINE_CHARGE_CARD:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_MACHINE_CHARGE_CARD:[ItemStack;
+invokespecial InfinityMachineChargeCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_MACHINE_CHARGE_CARD:InfinityMachineChargeCard;
+new InfinityMachineAccelerateCard
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACCELERATE_CARD:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_MACHINE_ACCELERATE_CARD:[ItemStack;
+invokespecial InfinityMachineAccelerateCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_MACHINE_ACCELERATE_CARD:InfinityMachineAccelerateCard;
+new MatrixMachineActivateCard
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACTIVATE_CARD:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_MACHINE_ACTIVATE_CARD:[ItemStack;
+invokespecial MatrixMachineActivateCard."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_MACHINE_ACTIVATE_CARD:MatrixMachineActivateCard;
+new QuantityModuleMatrix
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_QUANTITY_MODULE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_QUANTITY_MODULE:[ItemStack;
+invokespecial QuantityModuleMatrix."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_QUANTITY_MODULE:QuantityModuleMatrix;
+new MatrixOperationAccelerator
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_OPERATION_ACCELERATOR:[ItemStack;
+invokespecial MatrixOperationAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_OPERATION_ACCELERATOR:MatrixOperationAccelerator;
+new EntropyConstructor
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.ENTROPY_CONSTRUCTOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ENTROPY_CONSTRUCTOR:[ItemStack;
+invokespecial EntropyConstructor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ENTROPY_CONSTRUCTOR:EntropyConstructor;
+new MatrixExpandedCapacitor
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_EXPANDED_CAPACITOR:[ItemStack;
+invokespecial MatrixExpandedCapacitor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_EXPANDED_CAPACITOR:MatrixExpandedCapacitor;
+new MatrixGenerator
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_GENERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_GENERATOR:[ItemStack;
+invokespecial MatrixGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_GENERATOR:MatrixGenerator;
+new AdvancedAutoCraft
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.ADVANCED_AUTO_CRAFT:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.ADVANCED_AUTO_CRAFT:[ItemStack;
+invokespecial AdvancedAutoCraft."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic ADVANCED_AUTO_CRAFT:AdvancedAutoCraft;
+new MatrixItemDismantleTable
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_ITEM_DISMANTLE_TABLE:[ItemStack;
+invokespecial MatrixItemDismantleTable."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_ITEM_DISMANTLE_TABLE:MatrixItemDismantleTable;
+new MatrixAccelerator
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_ACCELERATOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_ACCELERATOR:[ItemStack;
+invokespecial MatrixAccelerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_ACCELERATOR:MatrixAccelerator;
+new MatrixItemDeserializeParser
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_ITEM_DESERIALIZE_PARSER:[ItemStack;
+invokespecial MatrixItemDeserializeParser."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_ITEM_DESERIALIZE_PARSER:MatrixItemDeserializeParser;
+new MatrixItemSerializationConstructor
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:[ItemStack;
+invokespecial MatrixItemSerializationConstructor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:MatrixItemSerializationConstructor;
+new MatrixReactor
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.MATRIX_REACTOR:SlimefunItemStack;
+getstatic FinalTechRecipeTypes.MATRIX_CRAFTING_TABLE:RecipeType;
+getstatic FinalTechRecipes.MATRIX_REACTOR:[ItemStack;
+invokespecial MatrixReactor."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic MATRIX_REACTOR:MatrixReactor;
+new Meawerful
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.TROPHY_MEAWERFUL:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial Meawerful."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TROPHY_MEAWERFUL:Meawerful;
+new Shixinzia
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.TROPHY_SHIXINZIA:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial Shixinzia."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TROPHY_SHIXINZIA:Shixinzia;
+new QYhB05
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.TROPHY_QYhB05:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial QYhB05."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TROPHY_QY:QYhB05;
+new Balugaq
+dup
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+getstatic FinalTechItemStacks.TROPHY_BALUGAQ:SlimefunItemStack;
+getstatic RecipeType.NULL:RecipeType;
+iconst_0
+anewarray ItemStack
+invokespecial Balugaq."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+putstatic TROPHY_BALUGAQ:Balugaq;
+return
+}

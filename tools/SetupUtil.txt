@@ -1,0 +1,3553 @@
+Compiled from "SetupUtil.java"
+public final class io.taraxacum.finaltech.setup.SetupUtil {
+  private static final java.util.List<java.lang.String> BELIEVABLE_PLUGIN_ID_LIST;
+
+  public io.taraxacum.finaltech.setup.SetupUtil();
+    Code:
+aload_0
+invokespecial Object."<init>":()V
+return
+
+  public static void setupLanguageManager(io.taraxacum.libs.plugin.dto.LanguageManager);
+    Code:
+aload_0
+iconst_1
+anewarray Function
+dup
+iconst_0
+new SetupUtil$1
+dup
+invokespecial SetupUtil$1."<init>":()V
+aastore
+invokevirtual LanguageManager.addFunction:([Function;)V
+aload_0
+iconst_1
+anewarray Function
+dup
+iconst_0
+new SetupUtil$2
+dup
+invokespecial SetupUtil$2."<init>":()V
+aastore
+invokevirtual LanguageManager.addFunction:([Function;)V
+aload_0
+iconst_1
+anewarray Function
+dup
+iconst_0
+new SetupUtil$3
+dup
+invokespecial SetupUtil$3."<init>":()V
+aastore
+invokevirtual LanguageManager.addFunction:([Function;)V
+return
+
+  private static void setupEnchantment();
+    Code:
+getstatic FinalTechItemStacks.UNORDERED_DUST:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ORDERED_DUST:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.BUG:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ETHER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.BOX:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.SHINE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ENTROPY:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.COPY_CARD:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ANNULAR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.SINGULARITY:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.SPIROCHETE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.SHELL:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.PHONY:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.JUSTIFIABILITY:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.EQUIVALENT_CONCEPT:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L2:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L3:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L2:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L3:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L2:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L3:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_POINT_TRANSFER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_MESH_TRANSFER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_LINE_TRANSFER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_LOCATION_TRANSFER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_QUANTITY_MODULE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_OPERATION_ACCELERATOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_MACHINE_CHARGE_CARD:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACCELERATE_CARD:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACTIVATE_CARD:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_AUTO_CRAFT:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_EXPANDED_CAPACITOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_GENERATOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_ACCELERATOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_REACTOR:SlimefunItemStack;
+invokestatic NullEnchantment.addAndHidden:(ItemStack;)V
+goto          268
+astore_0
+aload_0
+invokevirtual Exception.printStackTrace:()V
+invokestatic FinalTechChanged.logger:()Logger;
+ldc String Some error occurred while registering enchantment
+invokevirtual Logger.warning:(String;)V
+return
+    Exception table:
+       from    to  target type
+           0   252   255   Class Exception
+
+  public static void setupItem();
+    Code:
+getstatic FinalTechItemStacks.TROPHY_MEAWERFUL:SlimefunItemStack;
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String §fThanks for some good idea
+aastore
+invokestatic ItemStackUtil.setLore:(ItemStack;[String;)V
+getstatic FinalTechItemStacks.TROPHY_SHIXINZIA:SlimefunItemStack;
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String §fThanks for some test work
+aastore
+invokestatic ItemStackUtil.setLore:(ItemStack;[String;)V
+getstatic FinalTechItemStacks.STORAGE_CARD:SlimefunItemStack;
+getstatic ItemFlag.HIDE_ATTRIBUTES:ItemFlag;
+invokestatic ItemStackUtil.addItemFlag:(ItemStack;ItemFlag;)V
+getstatic FinalTechMenus.SUB_MENU_MATERIAL:SubFlexItemGroup;
+bipush        8
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.GEARWHEEL:Gearwheel;
+invokevirtual Gearwheel.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.UNORDERED_DUST:UnorderedDust;
+invokevirtual UnorderedDust.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.ORDERED_DUST:OrderedDust;
+invokevirtual OrderedDust.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.BUG:Bug;
+invokevirtual Bug.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.ETHER:Ether;
+invokevirtual Ether.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.BOX:Box;
+invokevirtual Box.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.SHINE:Shine;
+invokevirtual Shine.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.ENTROPY:Entropy;
+invokevirtual Entropy.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_MATERIAL:SubFlexItemGroup;
+bipush        8
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.COPY_CARD:CopyCard;
+invokevirtual CopyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ANNULAR:Annular;
+invokevirtual Annular.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.SINGULARITY:Singularity;
+invokevirtual Singularity.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.SPIROCHETE:Spirochete;
+invokevirtual Spirochete.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.SHELL:Shell;
+invokevirtual Shell.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ITEM_PHONY:ItemPhony;
+invokevirtual ItemPhony.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.JUSTIFIABILITY:Justifiability;
+invokevirtual Justifiability.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.EQUIVALENT_CONCEPT:EquivalentConcept;
+invokevirtual EquivalentConcept.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+invokestatic FinalTechChanged.getInstance:()FinalTechChanged;
+invokevirtual FinalTechChanged.getLogger:()Logger;
+ldc_w String Maybe something caused an exception, but it actually couldn\'t make any difference in working;)
+invokevirtual Logger.warning:(String;)V
+invokestatic FinalTechChanged.getInstance:()FinalTechChanged;
+invokevirtual FinalTechChanged.getLogger:()Logger;
+ldc_w String 可能出现了一些异常但是事实上这并不影响插件运行与工作, 请忽略它!
+invokevirtual Logger.warning:(String;)V
+getstatic FinalTechMenus.SUB_MENU_MATERIAL:SubFlexItemGroup;
+bipush        7
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.WATER_CARD:ReplaceableCard;
+invokevirtual ReplaceableCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.LAVA_CARD:ReplaceableCard;
+invokevirtual ReplaceableCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MILK_CARD:ReplaceableCard;
+invokevirtual ReplaceableCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.FLINT_AND_STEEL_CARD:ReplaceableCard;
+invokevirtual ReplaceableCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.QUANTITY_MODULE:QuantityModule;
+invokevirtual QuantityModule.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ENERGIZED_QUANTITY_MODULE:EnergizedQuantityModule;
+invokevirtual EnergizedQuantityModule.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.OVERLOADED_QUANTITY_MODULE:OverloadedQuantityModule;
+invokevirtual OverloadedQuantityModule.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_LOGIC_ITEM:SubFlexItemGroup;
+bipush        18
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.LOGIC_FALSE
+invokevirtual Logic.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.LOGIC_TRUE
+invokevirtual Logic.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.DIGITAL_ZERO:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.DIGITAL_ONE:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.DIGITAL_TWO:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.DIGITAL_THREE:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.DIGITAL_FOUR:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.DIGITAL_FIVE:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.DIGITAL_SIX:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        9
+getstatic FinalTechItems.DIGITAL_SEVEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        10
+getstatic FinalTechItems.DIGITAL_EIGHT:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        11
+getstatic FinalTechItems.DIGITAL_NINE:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        12
+getstatic FinalTechItems.DIGITAL_TEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        13
+getstatic FinalTechItems.DIGITAL_ELEVEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        14
+getstatic FinalTechItems.DIGITAL_TWELVE:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        15
+getstatic FinalTechItems.DIGITAL_THIRTEEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        16
+getstatic FinalTechItems.DIGITAL_FOURTEEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        17
+getstatic FinalTechItems.DIGITAL_FIFTEEN:DigitalNumber;
+invokevirtual DigitalNumber.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_TOOL:SubFlexItemGroup;
+iconst_5
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.POTION_EFFECT_COMPRESSOR:PotionEffectCompressor;
+invokevirtual PotionEffectCompressor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.POTION_EFFECT_DILATOR:PotionEffectDilator;
+invokevirtual PotionEffectDilator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.POTION_EFFECT_PURIFIER:PotionEffectPurifier;
+invokevirtual PotionEffectPurifier.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.GRAVITY_REVERSAL_RUNE:GravityReversalRune;
+invokevirtual GravityReversalRune.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.STAFF_ELEMENTAL_LINE:StaffElementalLine;
+invokevirtual StaffElementalLine.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_TOOL:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.MENU_VIEWER:MenuViewer;
+invokevirtual MenuViewer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ROUTE_VIEWER:RouteViewer;
+invokevirtual RouteViewer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.LOCATION_RECORDER
+invokevirtual LocationRecorder.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.MACHINE_CONFIGURATOR:MachineConfigurator;
+invokevirtual MachineConfigurator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.PORTABLE_ENERGY_STORAGE:PortableEnergyStorage;
+invokevirtual PortableEnergyStorage.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ENTROPY_CLEANER:EntropyCleaner;
+invokevirtual EntropyCleaner.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CONSUMABLE:SubFlexItemGroup;
+bipush        9
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.MACHINE_CHARGE_CARD_L1:MachineChargeCardL1;
+invokevirtual MachineChargeCardL1.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MACHINE_CHARGE_CARD_L2:MachineChargeCardL2;
+invokevirtual MachineChargeCardL2.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MACHINE_CHARGE_CARD_L3:MachineChargeCardL3;
+invokevirtual MachineChargeCardL3.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.MACHINE_ACCELERATE_CARD_L1:MachineAccelerateCardL1;
+invokevirtual MachineAccelerateCardL1.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.MACHINE_ACCELERATE_CARD_L2:MachineAccelerateCardL2;
+invokevirtual MachineAccelerateCardL2.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.MACHINE_ACCELERATE_CARD_L3:MachineAccelerateCardL3;
+invokevirtual MachineAccelerateCardL3.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.MACHINE_ACTIVATE_CARD_L1:MachineActivateCardL1;
+invokevirtual MachineActivateCardL1.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.MACHINE_ACTIVATE_CARD_L2:MachineActivateCardL2;
+invokevirtual MachineActivateCardL2.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.MACHINE_ACTIVATE_CARD_L3:MachineActivateCardL3;
+invokevirtual MachineActivateCardL3.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CONSUMABLE:SubFlexItemGroup;
+iconst_5
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENERGY_CARD_K:EnergyCard;
+invokevirtual EnergyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ENERGY_CARD_M:EnergyCard;
+invokevirtual EnergyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.ENERGY_CARD_B:EnergyCard;
+invokevirtual EnergyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ENERGY_CARD_T:EnergyCard;
+invokevirtual EnergyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.ENERGY_CARD_Q:EnergyCard;
+invokevirtual EnergyCard.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CONSUMABLE:SubFlexItemGroup;
+iconst_2
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.MAGIC_HYPNOTIC:MagicHypnotic;
+invokevirtual MagicHypnotic.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.RESEARCH_UNLOCK_TICKET:ResearchUnlockTicket;
+invokevirtual ResearchUnlockTicket.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_WEAPON:SubFlexItemGroup;
+bipush        8
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.SUPER_SHOVEL:SuperShovel;
+invokevirtual SuperShovel.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ULTIMATE_SHOVEL:UltimateShovel;
+invokevirtual UltimateShovel.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.SUPER_PICKAXE:SuperPickaxe;
+invokevirtual SuperPickaxe.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ULTIMATE_PICKAXE:UltimatePickaxe;
+invokevirtual UltimatePickaxe.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.SUPER_AXE:SuperAxe;
+invokevirtual SuperAxe.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ULTIMATE_AXE:UltimateAxe;
+invokevirtual UltimateAxe.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.SUPER_HOE:SuperHoe;
+invokevirtual SuperHoe.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.ULTIMATE_HOE:UltimateHoe;
+invokevirtual UltimateHoe.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_GENERATOR:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.BASIC_GENERATOR:BasicGenerator;
+invokevirtual BasicGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ADVANCED_GENERATOR:AdvancedGenerator;
+invokevirtual AdvancedGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.CARBONADO_GENERATOR:CarbonadoGenerator;
+invokevirtual CarbonadoGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ENERGIZED_GENERATOR:EnergizedGenerator;
+invokevirtual EnergizedGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.ENERGIZED_STACK_GENERATOR:EnergizedStackGenerator;
+invokevirtual EnergizedStackGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.OVERLOADED_GENERATOR:OverloadedGenerator;
+invokevirtual OverloadedGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_GENERATOR:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.DUST_GENERATOR:DustGenerator;
+invokevirtual DustGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ENERGIZED_CHARGE_BASE:EnergizedChargeBase;
+invokevirtual EnergizedChargeBase.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.OVERLOADED_CHARGE_BASE:OverloadedChargeBase;
+invokevirtual OverloadedChargeBase.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_STORAGE:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.SMALL_EXPANDED_CAPACITOR:SmallExpandedCapacitor;
+invokevirtual SmallExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MEDIUM_EXPANDED_CAPACITOR:MediumExpandedCapacitor;
+invokevirtual MediumExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.BIG_EXPANDED_CAPACITOR:BigExpandedCapacitor;
+invokevirtual BigExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.LARGE_EXPANDED_CAPACITOR
+invokevirtual LargeExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.CARBONADO_EXPANDED_CAPACITOR:CarbonadoExpandedCapacitor;
+invokevirtual CarbonadoExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ENERGIZED_EXPANDED_CAPACITOR:EnergizedExpandedCapacitor;
+invokevirtual EnergizedExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_STORAGE:SubFlexItemGroup;
+iconst_2
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENERGIZED_STACK_EXPANDED_CAPACITOR:EnergizedStackExpandedCapacitor;
+invokevirtual EnergizedStackExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.OVERLOADED_EXPANDED_CAPACITOR:OverloadedExpandedCapacitor;
+invokevirtual OverloadedExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_TRANSMISSION:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.NORMAL_ELECTRICITY_SHOOT_PILE:NormalElectricityShootPile;
+invokevirtual NormalElectricityShootPile.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ENERGIZED_ELECTRICITY_SHOOT_PILE:EnergizedElectricityShootPile;
+invokevirtual EnergizedElectricityShootPile.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.OVERLOADED_ELECTRICITY_SHOOT_PILE:OverloadedElectricityShootPile;
+invokevirtual OverloadedElectricityShootPile.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_ACCELERATOR:SubFlexItemGroup;
+iconst_2
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENERGIZED_ACCELERATOR:EnergizedAccelerator;
+invokevirtual EnergizedAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.OVERLOADED_ACCELERATOR:OverloadedAccelerator;
+invokevirtual OverloadedAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_STORAGE_UNIT:SubFlexItemGroup;
+bipush        7
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.NORMAL_STORAGE_UNIT:NormalStorageUnit;
+invokevirtual NormalStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.DIVIDED_STORAGE_UNIT:DividedStorageUnit;
+invokevirtual DividedStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.LIMITED_STORAGE_UNIT
+invokevirtual LimitedStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.STACK_STORAGE_UNIT:StackStorageUnit;
+invokevirtual StackStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.DIVIDED_LIMITED_STORAGE_UNIT:DividedLimitedStorageUnit;
+invokevirtual DividedLimitedStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.DIVIDED_STACK_STORAGE_UNIT:DividedStackStorageUnit;
+invokevirtual DividedStackStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.LIMITED_STACK_STORAGE_UNIT
+invokevirtual LimitedStackStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_STORAGE_UNIT:SubFlexItemGroup;
+iconst_5
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.RANDOM_INPUT_STORAGE_UNIT:RandomInputStorageUnit;
+invokevirtual RandomInputStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.RANDOM_OUTPUT_STORAGE_UNIT:RandomOutputStorageUnit;
+invokevirtual RandomOutputStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.RANDOM_ACCESS_STORAGE_UNIT:RandomAccessStorageUnit;
+invokevirtual RandomAccessStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.DISTRIBUTE_LEFT_STORAGE_UNIT:DistributeLeftStorageUnit;
+invokevirtual DistributeLeftStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.DISTRIBUTE_RIGHT_STORAGE_UNIT:DistributeRightStorageUnit;
+invokevirtual DistributeRightStorageUnit.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_STORAGE:SubFlexItemGroup;
+iconst_4
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.STORAGE_INTERACT_PORT:StorageInteractPort;
+invokevirtual StorageInteractPort.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.STORAGE_INSERT_PORT:StorageInsertPort;
+invokevirtual StorageInsertPort.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.STORAGE_WITHDRAW_PORT:StorageWithdrawPort;
+invokevirtual StorageWithdrawPort.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.STORAGE_CARD:StorageCard;
+invokevirtual StorageCard.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ACCESSOR:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.REMOTE_ACCESSOR:RemoteAccessor;
+invokevirtual RemoteAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.CONSUMABLE_REMOTE_ACCESSOR:ConsumableRemoteAccessor;
+invokevirtual ConsumableRemoteAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.CONFIGURABLE_REMOTE_ACCESSOR:ConfigurableRemoteAccessor;
+invokevirtual ConfigurableRemoteAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:ExpandedConsumableRemoteAccessor;
+invokevirtual ExpandedConsumableRemoteAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:ExpandedConfigurableRemoteAccessor;
+invokevirtual ExpandedConfigurableRemoteAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.RANDOM_ACCESSOR:RandomAccessor;
+invokevirtual RandomAccessor.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ACCESSOR:SubFlexItemGroup;
+iconst_5
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.TRANSPORTER:Transporter;
+invokevirtual Transporter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.CONSUMABLE_TRANSPORTER:ConsumableTransporter;
+invokevirtual ConsumableTransporter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.CONFIGURABLE_TRANSPORTER:ConfigurableTransporter;
+invokevirtual ConfigurableTransporter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.EXPANDED_CONSUMABLE_TRANSPORTER:ExpandedConsumableTransporter;
+invokevirtual ExpandedConsumableTransporter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.EXPANDED_CONFIGURABLE_TRANSPORTER:ExpandedConfigurableTransporter;
+invokevirtual ExpandedConfigurableTransporter.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_LOGIC:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.LOGIC_COMPARATOR_NOTNULL
+invokevirtual LogicNotNullComparator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.LOGIC_COMPARATOR_AMOUNT
+invokevirtual LogicAmountComparator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.LOGIC_COMPARATOR_SIMILAR
+invokevirtual LogicSimilarComparator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.LOGIC_COMPARATOR_EQUAL
+invokevirtual LogicEqualComparator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.LOGIC_CRAFTER
+invokevirtual LogicCrafter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.DIGIT_ADDER:DigitAdder;
+invokevirtual DigitAdder.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CARGO:SubFlexItemGroup;
+bipush        9
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.BASIC_FRAME_MACHINE:BasicFrameMachine;
+invokevirtual BasicFrameMachine.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.POINT_TRANSFER:PointTransfer;
+invokevirtual PointTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MESH_TRANSFER:MeshTransfer;
+invokevirtual MeshTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.LINE_TRANSFER
+invokevirtual LineTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.LOCATION_TRANSFER
+invokevirtual LocationTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ADVANCED_POINT_TRANSFER:AdvancedPointTransfer;
+invokevirtual AdvancedPointTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.ADVANCED_MESH_TRANSFER:AdvancedMeshTransfer;
+invokevirtual AdvancedMeshTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.ADVANCED_LINE_TRANSFER:AdvancedLineTransfer;
+invokevirtual AdvancedLineTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.ADVANCED_LOCATION_TRANSFER:AdvancedLocationTransfer;
+invokevirtual AdvancedLocationTransfer.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CARGO:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.CONFIGURATION_COPIER:ConfigurationCopier;
+invokevirtual ConfigurationCopier.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.CONFIGURATION_PASTER:ConfigurationPaster;
+invokevirtual ConfigurationPaster.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.CLICK_WORK_MACHINE:ClickWorkMachine;
+invokevirtual ClickWorkMachine.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CORE_MACHINE:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.BEDROCK_CRAFT_TABLE:BedrockCraftTable;
+invokevirtual BedrockCraftTable.register:()SlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MATRIX_CRAFTING_TABLE:MatrixCraftingTable;
+invokevirtual MatrixCraftingTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.CARD_OPERATION_TABLE:CardOperationTable;
+invokevirtual CardOperationTable.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CORE_MACHINE:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.DUST_FACTORY_DIRT:DustFactoryDirt;
+invokevirtual DustFactoryDirt.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.DUST_FACTORY_STONE:DustFactoryStone;
+invokevirtual DustFactoryStone.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.EQUIVALENT_EXCHANGE_TABLE:EquivalentExchangeTable;
+invokevirtual EquivalentExchangeTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ITEM_SERIALIZATION_CONSTRUCTOR:ItemSerializationConstructor;
+invokevirtual ItemSerializationConstructor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.ITEM_DESERIALIZE_PARSER:ItemDeserializeParser;
+invokevirtual ItemDeserializeParser.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ETHER_MINER:EtherMiner;
+invokevirtual EtherMiner.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CORE_MACHINE:SubFlexItemGroup;
+bipush        7
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENERGY_TABLE:EnergyTable;
+invokevirtual EnergyTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ENERGY_INPUT_TABLE:EnergyInputTable;
+invokevirtual EnergyInputTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.ENERGY_OUTPUT_TABLE:EnergyOutputTable;
+invokevirtual EnergyOutputTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ITEM_DISMANTLE_TABLE:ItemDismantleTable;
+invokevirtual ItemDismantleTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.AUTO_ITEM_DISMANTLE_TABLE:AutoItemDismantleTable;
+invokevirtual AutoItemDismantleTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ADVANCED_AUTO_CRAFT_FRAME:AdvancedAutoCraftFrame;
+invokevirtual AdvancedAutoCraftFrame.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.MULTI_FRAME_MACHINE:MultiFrameMachine;
+invokevirtual MultiFrameMachine.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_SPECIAL_MACHINE:SubFlexItemGroup;
+bipush        8
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ITEM_FIXER:ItemFixer;
+invokevirtual ItemFixer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.COBBLESTONE_FACTORY:CobbleStoneFactory;
+invokevirtual CobbleStoneFactory.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.FUEL_CHARGER:FuelCharger;
+invokevirtual FuelCharger.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.FUEL_ACCELERATOR:FuelAccelerator;
+invokevirtual FuelAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.FUEL_OPERATOR:FuelOperator;
+invokevirtual FuelOperator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.OPERATION_ACCELERATOR:OperationAccelerator;
+invokevirtual OperationAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.ENERGIZED_OPERATION_ACCELERATOR:EnergizedOperationAccelerator;
+invokevirtual EnergizedOperationAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.OVERLOADED_OPERATION_ACCELERATOR:OverloadedOperationAccelerator;
+invokevirtual OverloadedOperationAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_TOWER:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.CURE_TOWER:CureTower;
+invokevirtual CureTower.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.PURIFY_LEVEL_TOWER:PurifyLevelTower;
+invokevirtual PurifyLevelTower.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.PURIFY_TIME_TOWER:PurifyTimeTower;
+invokevirtual PurifyTimeTower.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_MANUAL_MACHINE:SubFlexItemGroup;
+bipush        17
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.MANUAL_CRAFT_MACHINE:ManualCraftMachine;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MANUAL_CRAFTING_TABLE:ManualCraftingTable;
+invokevirtual ManualCraftingTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MANUAL_ENHANCED_CRAFTING_TABLE:ManualEnhancedCraftingTable;
+invokevirtual ManualEnhancedCraftingTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.MANUAL_GRIND_STONE:ManualGrindStone;
+invokevirtual ManualGrindStone.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.MANUAL_ARMOR_FORGE:ManualArmorForge;
+invokevirtual ManualArmorForge.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.MANUAL_ORE_CRUSHER:ManualOreCrusher;
+invokevirtual ManualOreCrusher.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.MANUAL_COMPRESSOR:ManualCompressor;
+invokevirtual ManualCompressor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.MANUAL_SMELTERY:ManualSmeltery;
+invokevirtual ManualSmeltery.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.MANUAL_PRESSURE_CHAMBER:ManualPressureChamber;
+invokevirtual ManualPressureChamber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        9
+getstatic FinalTechItems.MANUAL_MAGIC_WORKBENCH:ManualMagicWorkbench;
+invokevirtual ManualMagicWorkbench.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        10
+getstatic FinalTechItems.MANUAL_ORE_WASHER:ManualOreWasher;
+invokevirtual ManualOreWasher.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        11
+getstatic FinalTechItems.MANUAL_COMPOSTER:ManualComposter;
+invokevirtual ManualComposter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        12
+getstatic FinalTechItems.MANUAL_GOLD_PAN:ManualGoldPan;
+invokevirtual ManualGoldPan.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        13
+getstatic FinalTechItems.MANUAL_CRUCIBLE:ManualCrucible;
+invokevirtual ManualCrucible.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        14
+getstatic FinalTechItems.MANUAL_JUICER:ManualJuicer;
+invokevirtual ManualJuicer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        15
+getstatic FinalTechItems.MANUAL_ANCIENT_ALTAR:ManualAncientAltar;
+invokevirtual ManualAncientAltar.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        16
+getstatic FinalTechItems.MANUAL_HEATED_PRESSURE_CHAMBER:ManualHeatedPressureChamber;
+invokevirtual ManualHeatedPressureChamber.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_BASIC_MACHINE:SubFlexItemGroup;
+iconst_1
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.BASIC_LOGIC_FACTORY:BasicLogicFactory;
+invokevirtual BasicLogicFactory.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_MACHINE:SubFlexItemGroup;
+bipush        16
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ADVANCED_COMPOSTER:AdvancedComposter;
+invokevirtual AdvancedComposter.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.ADVANCED_JUICER:AdvancedJuicer;
+invokevirtual AdvancedJuicer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.ADVANCED_FURNACE:AdvancedFurnace;
+invokevirtual AdvancedFurnace.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ADVANCED_GOLD_PAN:AdvancedGoldPan;
+invokevirtual AdvancedGoldPan.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.ADVANCED_DUST_WASHER:AdvancedDustWasher;
+invokevirtual AdvancedDustWasher.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.ADVANCED_INGOT_FACTORY:AdvancedIngotFactory;
+invokevirtual AdvancedIngotFactory.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.ADVANCED_CRUCIBLE:AdvancedCrucible;
+invokevirtual AdvancedCrucible.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.ADVANCED_ORE_GRINDER:AdvancedOreGrinder;
+invokevirtual AdvancedOreGrinder.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.ADVANCED_HEATED_PRESSURE_CHAMBER:AdvancedHeatedPressureChamber;
+invokevirtual AdvancedHeatedPressureChamber.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        9
+getstatic FinalTechItems.ADVANCED_INGOT_PULVERIZER:AdvancedIngotPulverizer;
+invokevirtual AdvancedIngotPulverizer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        10
+getstatic FinalTechItems.ADVANCED_AUTO_DRIER:AdvancedAutoDrier;
+invokevirtual AdvancedAutoDrier.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        11
+getstatic FinalTechItems.ADVANCED_PRESS:AdvancedPress;
+invokevirtual AdvancedPress.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        12
+getstatic FinalTechItems.ADVANCED_FOOD_FACTORY:AdvancedFoodFactory;
+invokevirtual AdvancedFoodFactory.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        13
+getstatic FinalTechItems.ADVANCED_FREEZER:AdvancedFreezer;
+invokevirtual AdvancedFreezer.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        14
+getstatic FinalTechItems.ADVANCED_CARBON_PRESS:AdvancedCarbonPress;
+invokevirtual AdvancedCarbonPress.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        15
+getstatic FinalTechItems.ADVANCED_SMELTERY:AdvancedSmeltery;
+invokevirtual AdvancedSmeltery.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_CONVERSION:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.GRAVEL_CONVERSION:GravelConversion;
+invokevirtual GravelConversion.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.SOUL_SAND_CONVERSION:SoulSandConversion;
+invokevirtual SoulSandConversion.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.LOGIC_TO_DIGITAL_CONVERSION
+invokevirtual LogicToDigitalConversion.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_EXTRACTION:SubFlexItemGroup;
+iconst_1
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.DIGITAL_EXTRACTION:DigitalExtraction;
+invokevirtual DigitalExtraction.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_GENERATOR:SubFlexItemGroup;
+iconst_3
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.LIQUID_CARD_GENERATOR
+invokevirtual LiquidCardGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.LOGIC_GENERATOR
+invokevirtual LogicGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.DIGITAL_GENERATOR:DigitalGenerator;
+invokevirtual DigitalGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_FINAL_ITEM:SubFlexItemGroup;
+bipush        6
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENTROPY_SEED:EntropySeed;
+invokevirtual EntropySeed.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MATRIX_MACHINE_CHARGE_CARD:InfinityMachineChargeCard;
+invokevirtual InfinityMachineChargeCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MATRIX_MACHINE_ACCELERATE_CARD:InfinityMachineAccelerateCard;
+invokevirtual InfinityMachineAccelerateCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.MATRIX_MACHINE_ACTIVATE_CARD:MatrixMachineActivateCard;
+invokevirtual MatrixMachineActivateCard.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.MATRIX_QUANTITY_MODULE:QuantityModuleMatrix;
+invokevirtual QuantityModuleMatrix.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.MATRIX_OPERATION_ACCELERATOR:MatrixOperationAccelerator;
+invokevirtual MatrixOperationAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_FINAL_ITEM:SubFlexItemGroup;
+bipush        9
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.ENTROPY_CONSTRUCTOR:EntropyConstructor;
+invokevirtual EntropyConstructor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.MATRIX_EXPANDED_CAPACITOR:MatrixExpandedCapacitor;
+invokevirtual MatrixExpandedCapacitor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.MATRIX_GENERATOR:MatrixGenerator;
+invokevirtual MatrixGenerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.ADVANCED_AUTO_CRAFT:AdvancedAutoCraft;
+invokevirtual AdvancedAutoCraft.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_4
+getstatic FinalTechItems.MATRIX_ITEM_DISMANTLE_TABLE:MatrixItemDismantleTable;
+invokevirtual MatrixItemDismantleTable.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+iconst_5
+getstatic FinalTechItems.MATRIX_ACCELERATOR:MatrixAccelerator;
+invokevirtual MatrixAccelerator.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        6
+getstatic FinalTechItems.MATRIX_ITEM_DESERIALIZE_PARSER:MatrixItemDeserializeParser;
+invokevirtual MatrixItemDeserializeParser.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        7
+getstatic FinalTechItems.MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:MatrixItemSerializationConstructor;
+invokevirtual MatrixItemSerializationConstructor.registerThis:()AbstractMySlimefunItem;
+aastore
+dup
+bipush        8
+getstatic FinalTechItems.MATRIX_REACTOR:MatrixReactor;
+invokevirtual MatrixReactor.registerThis:()AbstractMySlimefunItem;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+getstatic FinalTechMenus.SUB_MENU_TROPHY:SubFlexItemGroup;
+iconst_4
+anewarray SlimefunItem
+dup
+iconst_0
+getstatic FinalTechItems.TROPHY_MEAWERFUL:Meawerful;
+aastore
+dup
+iconst_1
+getstatic FinalTechItems.TROPHY_SHIXINZIA:Shixinzia;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.TROPHY_QY:QYhB05;
+aastore
+dup
+iconst_3
+getstatic FinalTechItems.TROPHY_BALUGAQ:Balugaq;
+aastore
+invokevirtual SubFlexItemGroup.addTo:([SlimefunItem;)V
+return
+
+  private static void setupMenu();
+    Code:
+invokestatic FinalTechChanged.getInstance:()FinalTechChanged;
+astore_0
+getstatic FinalTechMenus.MAIN_MENU:NestedItemGroup;
+iconst_0
+invokevirtual NestedItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_ITEMS:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_ELECTRICITY_SYSTEM:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_CARGO_SYSTEM:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_FUNCTIONAL_MACHINE:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_PRODUCTIVE_MACHINE:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MENU_DISC:SubItemGroup;
+iconst_0
+invokevirtual SubItemGroup.setTier:(I)V
+getstatic FinalTechMenus.SUB_MENU_DEPRECATED:SubFlexItemGroup;
+invokevirtual SubFlexItemGroup.getSlimefunItems:()List;
+invokeinterface #1812,  1         // InterfaceMethod List.iterator:()Iterator;
+astore_1
+aload_1
+invokeinterface #1818,  1         // InterfaceMethod Iterator.hasNext:()Z
+ifeq          157
+aload_1
+invokeinterface #1824,  1         // InterfaceMethod Iterator.next:()Object;
+checkcast SlimefunItem
+astore_2
+ldc SlimefunItem
+astore_3
+aload_3
+ldc_w String blockTicker
+invokevirtual Class.getDeclaredField:(String;)Field;
+astore        4
+aload         4
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload         4
+aload_2
+aconst_null
+invokevirtual Field.set:(Object;Object;)V
+aload         4
+iconst_0
+invokevirtual Field.setAccessible:(Z)V
+aload_3
+ldc_w String ticking
+invokevirtual Class.getDeclaredField:(String;)Field;
+astore        5
+aload         5
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload         5
+aload_2
+iconst_0
+invokestatic Boolean.valueOf:(Z)Boolean;
+invokevirtual Field.set:(Object;Object;)V
+aload         5
+iconst_0
+invokevirtual Field.setAccessible:(Z)V
+goto          154
+astore_3
+aload_3
+invokevirtual ReflectiveOperationException.printStackTrace:()V
+goto          65
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_ITEM:SubFlexItemGroup;
+iconst_5
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_MATERIAL:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_LOGIC_ITEM:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_TOOL:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_CONSUMABLE:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_WEAPON:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_ITEM:SubFlexItemGroup;
+iconst_5
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_MATERIAL:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_LOGIC_ITEM:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_CONSUMABLE:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_TOOL:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_WEAPON:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_ELECTRICITY_SYSTEM:SubFlexItemGroup;
+iconst_4
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_GENERATOR:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_STORAGE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_TRANSMISSION:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_ACCELERATOR:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_ELECTRICITY_SYSTEM:SubFlexItemGroup;
+iconst_4
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_GENERATOR:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_STORAGE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_TRANSMISSION:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_ELECTRIC_ACCELERATOR:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_CARGO_SYSTEM:SubFlexItemGroup;
+iconst_5
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_STORAGE_UNIT:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_STORAGE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ACCESSOR:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_LOGIC:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_CARGO:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_CARGO_SYSTEM:SubFlexItemGroup;
+iconst_5
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_STORAGE_UNIT:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_STORAGE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ACCESSOR:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_LOGIC:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_CARGO:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_FUNCTIONAL_MACHINE:SubFlexItemGroup;
+iconst_3
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_CORE_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_SPECIAL_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_TOWER:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_FUNCTIONAL_MACHINE:SubFlexItemGroup;
+iconst_3
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_CORE_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_SPECIAL_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_TOWER:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_PRODUCTIVE_MACHINE:SubFlexItemGroup;
+bipush        6
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_MANUAL_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_BASIC_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_CONVERSION:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_EXTRACTION:SubFlexItemGroup;
+aastore
+dup
+iconst_5
+getstatic FinalTechMenus.SUB_MENU_GENERATOR:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_PRODUCTIVE_MACHINE:SubFlexItemGroup;
+bipush        6
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_MANUAL_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_BASIC_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_ADVANCED_MACHINE:SubFlexItemGroup;
+aastore
+dup
+iconst_3
+getstatic FinalTechMenus.SUB_MENU_CONVERSION:SubFlexItemGroup;
+aastore
+dup
+iconst_4
+getstatic FinalTechMenus.SUB_MENU_EXTRACTION:SubFlexItemGroup;
+aastore
+dup
+iconst_5
+getstatic FinalTechMenus.SUB_MENU_GENERATOR:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+getstatic FinalTechMenus.MAIN_MENU_DISC:SubFlexItemGroup;
+iconst_3
+anewarray ItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_FINAL_ITEM:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_TROPHY:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_DEPRECATED:SubFlexItemGroup;
+aastore
+invokevirtual MainItemGroup.addTo:(ItemGroup;[ItemGroup;)V
+getstatic FinalTechMenus.MAIN_MENU_DISC:SubFlexItemGroup;
+iconst_3
+anewarray SubFlexItemGroup
+dup
+iconst_0
+getstatic FinalTechMenus.SUB_MENU_FINAL_ITEM:SubFlexItemGroup;
+aastore
+dup
+iconst_1
+getstatic FinalTechMenus.SUB_MENU_TROPHY:SubFlexItemGroup;
+aastore
+dup
+iconst_2
+getstatic FinalTechMenus.SUB_MENU_DEPRECATED:SubFlexItemGroup;
+aastore
+invokevirtual SubFlexItemGroup.addFrom:([SubFlexItemGroup;)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+iconst_0
+invokevirtual MainItemGroup.setTier:(I)V
+getstatic FinalTechMenus.MAIN_ITEM_GROUP:MainItemGroup;
+aload_0
+invokevirtual MainItemGroup.register:(SlimefunAddon;)V
+return
+    Exception table:
+       from    to  target type
+          84   146   149   Class NoSuchFieldException
+          84   146   149   Class IllegalAccessException
+
+  private static void setupResearch();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String REPLACEABLE_CARD
+iconst_1
+iconst_0
+iconst_4
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.WATER_CARD:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.LAVA_CARD:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.MILK_CARD:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.FLINT_AND_STEEL_CARD:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String ORDER_DUST
+invokestatic Slimefun.getInstalledAddons:()Set;
+invokeinterface #1928,  1         // InterfaceMethod Set.size:()I
+iconst_1
+iconst_5
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.ORDERED_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.UNORDERED_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_DIRT:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.ORDERED_DUST_FACTORY_STONE:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.ORDERED_DUST_GENERATOR:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String BUG
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getEnabledSlimefunItems:()List;
+invokeinterface #1953,  1         // InterfaceMethod List.size:()I
+i2d
+ldc2_w double 0.5d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+iconst_3
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.BUG:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.EQUIVALENT_EXCHANGE_TABLE:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.BASIC_LOGIC_FACTORY:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String ETHER
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getEnabledSlimefunItems:()List;
+invokeinterface #1953,  1         // InterfaceMethod List.size:()I
+i2d
+ldc2_w double 0.5d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.ETHER:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ETHER_MINER:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String ENTROPY
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getResearches:()List;
+invokeinterface #1953,  1         // InterfaceMethod List.size:()I
+i2d
+ldc2_w double 0.5d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+iconst_3
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.ENTROPY:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ENTROPY_SEED:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.ENTROPY_CONSTRUCTOR:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String BOX
+invokestatic FinalTechChanged.getSeed:()J
+l2i
+invokestatic Math.abs:(I)I
+bipush        20
+irem
+iconst_1
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.BOX:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.SHINE:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String COPY_CARD
+getstatic ConstantTableUtil.ITEM_COPY_CARD_AMOUNT:I
+i2d
+ldc2_w double 0.25d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+iconst_4
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.COPY_CARD:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ANNULAR:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String QUANTITY_MODULE
+getstatic ConstantTableUtil.ITEM_COPY_CARD_AMOUNT:I
+i2d
+ldc2_w double 0.25d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+iconst_3
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.QUANTITY_MODULE:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ENERGIZED_QUANTITY_MODULE:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.OVERLOADED_QUANTITY_MODULE:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String PHONY
+getstatic ConstantTableUtil.ITEM_SINGULARITY_AMOUNT:I
+getstatic ConstantTableUtil.ITEM_SPIROCHETE_AMOUNT:I
+imul
+i2d
+ldc2_w double 0.6d
+invokestatic Math.pow:(DD)D
+d2i
+iconst_1
+bipush        20
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.SINGULARITY:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.SPIROCHETE:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.SHELL:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.PHONY:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.JUSTIFIABILITY:SlimefunItemStack;
+aastore
+dup
+iconst_5
+getstatic FinalTechItemStacks.EQUIVALENT_CONCEPT:SlimefunItemStack;
+aastore
+dup
+bipush        6
+getstatic FinalTechItemStacks.ENTROPY_SEED:SlimefunItemStack;
+aastore
+dup
+bipush        7
+getstatic FinalTechItemStacks.MATRIX_MACHINE_CHARGE_CARD:SlimefunItemStack;
+aastore
+dup
+bipush        8
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACCELERATE_CARD:SlimefunItemStack;
+aastore
+dup
+bipush        9
+getstatic FinalTechItemStacks.MATRIX_MACHINE_ACTIVATE_CARD:SlimefunItemStack;
+aastore
+dup
+bipush        10
+getstatic FinalTechItemStacks.MATRIX_QUANTITY_MODULE:SlimefunItemStack;
+aastore
+dup
+bipush        11
+getstatic FinalTechItemStacks.MATRIX_OPERATION_ACCELERATOR:SlimefunItemStack;
+aastore
+dup
+bipush        12
+getstatic FinalTechItemStacks.MATRIX_EXPANDED_CAPACITOR:SlimefunItemStack;
+aastore
+dup
+bipush        13
+getstatic FinalTechItemStacks.MATRIX_GENERATOR:SlimefunItemStack;
+aastore
+dup
+bipush        14
+getstatic FinalTechItemStacks.ADVANCED_AUTO_CRAFT:SlimefunItemStack;
+aastore
+dup
+bipush        15
+getstatic FinalTechItemStacks.MATRIX_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+aastore
+dup
+bipush        16
+getstatic FinalTechItemStacks.MATRIX_ACCELERATOR:SlimefunItemStack;
+aastore
+dup
+bipush        17
+getstatic FinalTechItemStacks.MATRIX_ITEM_DESERIALIZE_PARSER:SlimefunItemStack;
+aastore
+dup
+bipush        18
+getstatic FinalTechItemStacks.MATRIX_ITEM_SERIALIZATION_CONSTRUCTOR:SlimefunItemStack;
+aastore
+dup
+bipush        19
+getstatic FinalTechItemStacks.MATRIX_REACTOR:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String LOGIC
+iconst_1
+iconst_0
+bipush        28
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.LOGIC_FALSE:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.LOGIC_TRUE:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.DIGITAL_ZERO:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.DIGITAL_ONE:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.DIGITAL_TWO:SlimefunItemStack;
+aastore
+dup
+iconst_5
+getstatic FinalTechItemStacks.DIGITAL_THREE:SlimefunItemStack;
+aastore
+dup
+bipush        6
+getstatic FinalTechItemStacks.DIGITAL_FOUR:SlimefunItemStack;
+aastore
+dup
+bipush        7
+getstatic FinalTechItemStacks.DIGITAL_FIVE:SlimefunItemStack;
+aastore
+dup
+bipush        8
+getstatic FinalTechItemStacks.DIGITAL_SIX:SlimefunItemStack;
+aastore
+dup
+bipush        9
+getstatic FinalTechItemStacks.DIGITAL_SEVEN:SlimefunItemStack;
+aastore
+dup
+bipush        10
+getstatic FinalTechItemStacks.DIGITAL_EIGHT:SlimefunItemStack;
+aastore
+dup
+bipush        11
+getstatic FinalTechItemStacks.DIGITAL_NINE:SlimefunItemStack;
+aastore
+dup
+bipush        12
+getstatic FinalTechItemStacks.DIGITAL_TEN:SlimefunItemStack;
+aastore
+dup
+bipush        13
+getstatic FinalTechItemStacks.DIGITAL_ELEVEN:SlimefunItemStack;
+aastore
+dup
+bipush        14
+getstatic FinalTechItemStacks.DIGITAL_TWELVE:SlimefunItemStack;
+aastore
+dup
+bipush        15
+getstatic FinalTechItemStacks.DIGITAL_THIRTEEN:SlimefunItemStack;
+aastore
+dup
+bipush        16
+getstatic FinalTechItemStacks.DIGITAL_FOURTEEN:SlimefunItemStack;
+aastore
+dup
+bipush        17
+getstatic FinalTechItemStacks.DIGITAL_FIFTEEN:SlimefunItemStack;
+aastore
+dup
+bipush        18
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_NOTNULL:SlimefunItemStack;
+aastore
+dup
+bipush        19
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_AMOUNT:SlimefunItemStack;
+aastore
+dup
+bipush        20
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_SIMILAR:SlimefunItemStack;
+aastore
+dup
+bipush        21
+getstatic FinalTechItemStacks.LOGIC_COMPARATOR_EQUAL:SlimefunItemStack;
+aastore
+dup
+bipush        22
+getstatic FinalTechItemStacks.LOGIC_CRAFTER:SlimefunItemStack;
+aastore
+dup
+bipush        23
+getstatic FinalTechItemStacks.DIGIT_ADDER:SlimefunItemStack;
+aastore
+dup
+bipush        24
+getstatic FinalTechItemStacks.LOGIC_GENERATOR:SlimefunItemStack;
+aastore
+dup
+bipush        25
+getstatic FinalTechItemStacks.DIGITAL_GENERATOR:SlimefunItemStack;
+aastore
+dup
+bipush        26
+getstatic FinalTechItemStacks.LOGIC_TO_DIGITAL_CONVERSION:SlimefunItemStack;
+aastore
+dup
+bipush        27
+getstatic FinalTechItemStacks.DIGITAL_EXTRACTION:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String MACHINE_CARD
+bipush        10
+iconst_0
+bipush        9
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L1:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L2:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.MACHINE_CHARGE_CARD_L3:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L1:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L2:SlimefunItemStack;
+aastore
+dup
+iconst_5
+getstatic FinalTechItemStacks.MACHINE_ACCELERATE_CARD_L3:SlimefunItemStack;
+aastore
+dup
+bipush        6
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L1:SlimefunItemStack;
+aastore
+dup
+bipush        7
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L2:SlimefunItemStack;
+aastore
+dup
+bipush        8
+getstatic FinalTechItemStacks.MACHINE_ACTIVATE_CARD_L3:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String ENERGY_CARD
+bipush        10
+iconst_0
+bipush        8
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.ENERGY_CARD_K:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ENERGY_CARD_M:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.ENERGY_CARD_B:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.ENERGY_CARD_T:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.ENERGY_CARD_Q:SlimefunItemStack;
+aastore
+dup
+iconst_5
+getstatic FinalTechItemStacks.ENERGY_TABLE:SlimefunItemStack;
+aastore
+dup
+bipush        6
+getstatic FinalTechItemStacks.ENERGY_INPUT_TABLE:SlimefunItemStack;
+aastore
+dup
+bipush        7
+getstatic FinalTechItemStacks.ENERGY_OUTPUT_TABLE:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String CONSUMABLE_ITEM
+bipush        10
+iconst_0
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.MAGIC_HYPNOTIC:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.RESEARCH_UNLOCK_TICKET:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String SIMPLE_TOOL
+bipush        10
+iconst_0
+iconst_5
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.STAFF_ELEMENTAL_LINE:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.POTION_EFFECT_COMPRESSOR:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.POTION_EFFECT_DILATOR:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.POTION_EFFECT_PURIFIER:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.GRAVITY_REVERSAL_RUNE:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+ldc_w String MACHINE_TOOL
+bipush        10
+iconst_0
+iconst_5
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.MENU_VIEWER:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.ROUTE_VIEWER:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItemStacks.LOCATION_RECORDER:SlimefunItemStack;
+aastore
+dup
+iconst_3
+getstatic FinalTechItemStacks.MACHINE_CONFIGURATOR:SlimefunItemStack;
+aastore
+dup
+iconst_4
+getstatic FinalTechItemStacks.PORTABLE_ENERGY_STORAGE:SlimefunItemStack;
+aastore
+invokestatic ResearchUtil.setResearches:(LanguageManager;String;IZ[ItemStack;)Research;
+pop
+getstatic FinalTechItemStacks.SUPER_SHOVEL:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_SHOVEL:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ULTIMATE_SHOVEL:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_SHOVEL:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SUPER_PICKAXE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_PICKAXE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ULTIMATE_PICKAXE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_PICKAXE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SUPER_AXE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_AXE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ULTIMATE_AXE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_AXE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SUPER_HOE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_HOE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ULTIMATE_HOE:SlimefunItemStack;
+getstatic SlimefunItems.SOULBOUND_HOE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.BASIC_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CARBONADO_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_STACK_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_GENERATOR:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_CHARGE_BASE:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_CHARGE_BASE:SlimefunItemStack;
+getstatic SlimefunItems.SOLAR_GENERATOR_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SMALL_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.SMALL_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MEDIUM_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.MEDIUM_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.BIG_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.BIG_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.LARGE_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.LARGE_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CARBONADO_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.CARBONADO_EDGED_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.ENERGIZED_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_STACK_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.ENERGIZED_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_EXPANDED_CAPACITOR:SlimefunItemStack;
+getstatic SlimefunItems.ENERGIZED_CAPACITOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.NORMAL_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic SlimefunItems.ENERGY_REGULATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.NORMAL_CONSUMABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic SlimefunItems.ENERGY_REGULATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.NORMAL_CONFIGURABLE_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic SlimefunItems.ENERGY_REGULATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic SlimefunItems.ENERGY_REGULATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_ELECTRICITY_SHOOT_PILE:SlimefunItemStack;
+getstatic SlimefunItems.ENERGY_REGULATOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.NETHER_STAR_REACTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.NETHER_STAR_REACTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.NORMAL_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.BACKPACK_SMALL:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.DIVIDED_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.LIMITED_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.DIVIDED_LIMITED_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.GILDED_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.DIVIDED_STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.GILDED_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.LIMITED_STACK_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.GILDED_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.RANDOM_INPUT_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.RANDOM_OUTPUT_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.RANDOM_ACCESS_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.WOVEN_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.DISTRIBUTE_LEFT_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.ANDROID_INTERFACE_FUEL:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.DISTRIBUTE_RIGHT_STORAGE_UNIT:SlimefunItemStack;
+getstatic SlimefunItems.ANDROID_INTERFACE_ITEMS:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.STORAGE_INTERACT_PORT:SlimefunItemStack;
+getstatic SlimefunItems.RADIANT_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.STORAGE_INSERT_PORT:SlimefunItemStack;
+getstatic SlimefunItems.RADIANT_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.STORAGE_WITHDRAW_PORT:SlimefunItemStack;
+getstatic SlimefunItems.RADIANT_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.STORAGE_CARD:SlimefunItemStack;
+getstatic SlimefunItems.RADIANT_BACKPACK:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.EXPANDED_CONSUMABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.EXPANDED_CONFIGURABLE_REMOTE_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.RANDOM_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.AREA_ACCESSOR:SlimefunItemStack;
+getstatic SlimefunItems.REACTOR_ACCESS_PORT:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.TRANSPORTER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TELEPORTATION_MATRIX:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TELEPORTATION_MATRIX:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TELEPORTATION_MATRIX:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.EXPANDED_CONSUMABLE_TRANSPORTER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TELEPORTATION_MATRIX:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.EXPANDED_CONFIGURABLE_TRANSPORTER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TELEPORTATION_MATRIX:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.BASIC_FRAME_MACHINE:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_CONNECTOR_NODE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.POINT_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MESH_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.LINE_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.LOCATION_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_POINT_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_MESH_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_LINE_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_LOCATION_TRANSFER:SlimefunItemStack;
+getstatic SlimefunItems.CARGO_MANAGER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONFIGURATION_COPIER:SlimefunItemStack;
+getstatic SlimefunItems.CRAFTING_MOTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONFIGURATION_PASTER:SlimefunItemStack;
+getstatic SlimefunItems.CRAFTING_MOTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CLICK_WORK_MACHINE:SlimefunItemStack;
+getstatic SlimefunItems.GPS_ACTIVATION_DEVICE_PERSONAL:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+getstatic SlimefunItems.GPS_ACTIVATION_DEVICE_SHARED:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CONSUMABLE_SIMULATE_CLICK_MACHINE:SlimefunItemStack;
+getstatic SlimefunItems.GPS_ACTIVATION_DEVICE_SHARED:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MATRIX_CRAFTING_TABLE:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+getstatic SlimefunItems.NUCLEAR_REACTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.AUTO_ITEM_DISMANTLE_TABLE:SlimefunItemStack;
+getstatic SlimefunItems.NUCLEAR_REACTOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CARD_OPERATION_TABLE:SlimefunItemStack;
+getstatic SlimefunItems.WITHER_ASSEMBLER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_AUTO_CRAFT_FRAME:SlimefunItemStack;
+getstatic SlimefunItems.ENHANCED_AUTO_CRAFTER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MULTI_FRAME_MACHINE:SlimefunItemStack;
+getstatic SlimefunItems.ENHANCED_AUTO_CRAFTER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ITEM_FIXER:SlimefunItemStack;
+getstatic SlimefunItems.IRON_GOLEM_ASSEMBLER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.COBBLESTONE_FACTORY:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.FUEL_CHARGER:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.FUEL_OPERATOR:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.FUEL_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ENERGIZED_OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.OVERLOADED_OPERATION_ACCELERATOR:SlimefunItemStack;
+getstatic SlimefunItems.PROGRAMMABLE_ANDROID_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.CURE_TOWER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TRANSMITTER_4:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.PURIFY_LEVEL_TOWER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TRANSMITTER_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.PURIFY_TIME_TOWER:SlimefunItemStack;
+getstatic SlimefunItems.GPS_TRANSMITTER_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_GRIND_STONE:SlimefunItemStack;
+getstatic SlimefunItems.GRIND_STONE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_ARMOR_FORGE:SlimefunItemStack;
+getstatic SlimefunItems.ARMOR_FORGE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_ORE_CRUSHER:SlimefunItemStack;
+getstatic SlimefunItems.ORE_CRUSHER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_COMPRESSOR:SlimefunItemStack;
+getstatic SlimefunItems.COMPRESSOR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_SMELTERY:SlimefunItemStack;
+getstatic SlimefunItems.SMELTERY:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic SlimefunItems.PRESSURE_CHAMBER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_MAGIC_WORKBENCH:SlimefunItemStack;
+getstatic SlimefunItems.MAGIC_WORKBENCH:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_ORE_WASHER:SlimefunItemStack;
+getstatic SlimefunItems.ORE_WASHER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_COMPOSTER:SlimefunItemStack;
+getstatic SlimefunItems.COMPOSTER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_GOLD_PAN:SlimefunItemStack;
+getstatic SlimefunItems.GOLD_PAN:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_CRUCIBLE:SlimefunItemStack;
+getstatic SlimefunItems.CRUCIBLE:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_JUICER:SlimefunItemStack;
+getstatic SlimefunItems.JUICER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_ANCIENT_ALTAR:SlimefunItemStack;
+getstatic SlimefunItems.ANCIENT_ALTAR:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.MANUAL_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic SlimefunItems.HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_COMPOSTER:SlimefunItemStack;
+getstatic SlimefunItems.FOOD_COMPOSTER_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_JUICER:SlimefunItemStack;
+getstatic SlimefunItems.JUICER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_FURNACE:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_FURNACE_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_GOLD_PAN:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_GOLD_PAN_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_DUST_WASHER:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_DUST_WASHER_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_INGOT_FACTORY:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_INGOT_FACTORY_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_CRUCIBLE:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIFIED_CRUCIBLE_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_ORE_GRINDER:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_ORE_GRINDER_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_HEATED_PRESSURE_CHAMBER:SlimefunItemStack;
+getstatic SlimefunItems.HEATED_PRESSURE_CHAMBER_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_INGOT_PULVERIZER:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_INGOT_PULVERIZER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_AUTO_DRIER:SlimefunItemStack;
+getstatic SlimefunItems.AUTO_DRIER:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_PRESS:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_PRESS_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_FOOD_FACTORY:SlimefunItemStack;
+getstatic SlimefunItems.FOOD_FABRICATOR_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_FREEZER:SlimefunItemStack;
+getstatic SlimefunItems.FREEZER_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_CARBON_PRESS:SlimefunItemStack;
+getstatic SlimefunItems.CARBON_PRESS_3:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_SMELTERY:SlimefunItemStack;
+getstatic SlimefunItems.ELECTRIC_SMELTERY_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.ADVANCED_COMPOSTER:SlimefunItemStack;
+getstatic SlimefunItems.FOOD_COMPOSTER_2:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.GRAVEL_CONVERSION:SlimefunItemStack;
+getstatic SlimefunItems.GOLD_PAN:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+getstatic FinalTechItemStacks.SOUL_SAND_CONVERSION:SlimefunItemStack;
+getstatic SlimefunItems.NETHER_GOLD_PAN:SlimefunItemStack;
+invokestatic ResearchUtil.setResearchBySlimefunItems:(SlimefunItemStack;SlimefunItemStack;)V
+return
+
+  private static void setupCommand();
+    Code:
+invokestatic FinalTechChanged.getInstance:()FinalTechChanged;
+astore_0
+aload_0
+ldc_w String finaltech-copy-card
+invokevirtual FinalTechChanged.getCommand:(String;)PluginCommand;
+new TransformToCopyCardItem
+dup
+invokespecial TransformToCopyCardItem."<init>":()V
+invokevirtual PluginCommand.setExecutor:(CommandExecutor;)V
+aload_0
+ldc_w String finaltech-storage-card
+invokevirtual FinalTechChanged.getCommand:(String;)PluginCommand;
+new TransformToStorageItem
+dup
+invokespecial TransformToStorageItem."<init>":()V
+invokevirtual PluginCommand.setExecutor:(CommandExecutor;)V
+aload_0
+ldc_w String finaltech-info
+invokevirtual FinalTechChanged.getCommand:(String;)PluginCommand;
+new ShowItemInfo
+dup
+invokespecial ShowItemInfo."<init>":()V
+invokevirtual PluginCommand.setExecutor:(CommandExecutor;)V
+aload_0
+ldc_w String finaltech-valid-item
+invokevirtual FinalTechChanged.getCommand:(String;)PluginCommand;
+new TransformToValidItem
+dup
+invokespecial TransformToValidItem."<init>":()V
+invokevirtual PluginCommand.setExecutor:(CommandExecutor;)V
+return
+
+  public static void init();
+    Code:
+invokestatic FinalTechChanged.getConfigManager:()ConfigFileManager;
+astore_0
+aload_0
+iconst_1
+invokestatic Boolean.valueOf:(Z)Boolean;
+iconst_2
+anewarray String
+dup
+iconst_0
+ldc_w String enable
+aastore
+dup
+iconst_1
+ldc_w String item
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Boolean
+invokevirtual Boolean.booleanValue:()Z
+ifeq          49
+invokestatic setupEnchantment:()V
+invokestatic setupItem:()V
+invokestatic setupMenu:()V
+invokestatic setupResearch:()V
+invokestatic setupCommand:()V
+return
+
+  public static void registerBlockTicker();
+    Code:
+iconst_0
+invokestatic registerBlockTicker:(I)V
+return
+
+  private static void registerBlockTicker(int);
+    Code:
+invokestatic FinalTechChanged.getConfigManager:()ConfigFileManager;
+astore_1
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getAllSlimefunItems:()List;
+astore_2
+aload_2
+invokeinterface #1953,  1         // InterfaceMethod List.size:()I
+istore_3
+iload_0
+iload_3
+if_icmpge     1247
+aload_2
+iload_0
+invokeinterface #2640,  2         // InterfaceMethod List.get:(I)Object;
+checkcast SlimefunItem
+astore        4
+aload         4
+invokevirtual SlimefunItem.getAddon:()SlimefunAddon;
+astore        5
+aload         4
+invokevirtual SlimefunItem.getBlockTicker:()BlockTicker;
+ifnull        1241
+aload         4
+invokevirtual SlimefunItem.getBlockTicker:()BlockTicker;
+astore        6
+invokestatic FinalTechChanged.debugMode:()Z
+ifeq          72
+aload         6
+aload         4
+invokestatic BlockTickerUtil.getDebugModeBlockTicker:(BlockTicker;SlimefunItem;)BlockTicker;
+astore        6
+aload         4
+instanceof RecipeDisplayItem
+ifeq          214
+aload         4
+checkcast RecipeDisplayItem
+astore        7
+aload         7
+invokeinterface #2663,  1         // InterfaceMethod RecipeDisplayItem.getDisplayRecipes:()List;
+invokeinterface #1812,  1         // InterfaceMethod List.iterator:()Iterator;
+astore        8
+aload         8
+invokeinterface #1818,  1         // InterfaceMethod Iterator.hasNext:()Z
+ifeq          214
+aload         8
+invokeinterface #1824,  1         // InterfaceMethod Iterator.next:()Object;
+checkcast ItemStack
+astore        9
+aload         9
+invokestatic SlimefunItem.getByItem:(ItemStack;)SlimefunItem;
+astore        10
+aload         10
+instanceof SimpleValidItem
+ifeq          211
+aload         10
+checkcast SimpleValidItem
+astore        11
+getstatic BELIEVABLE_PLUGIN_ID_LIST
+aload         10
+invokevirtual SlimefunItem.getAddon:()SlimefunAddon;
+invokeinterface #2676,  1         // InterfaceMethod SlimefunAddon.getName:()String;
+invokeinterface #2682,  2         // InterfaceMethod List.contains:(Object;)Z
+ifne          211
+aload         11
+aload         9
+invokeinterface #2686,  2         // InterfaceMethod SimpleValidItem.verifyItem:(ItemStack;)Z
+ifeq          211
+invokestatic FinalTechChanged.getConfigManager:()ConfigFileManager;
+new Random
+dup
+invokespecial Random."<init>":()V
+ldc2_w long 9223372036854775807l
+invokevirtual Random.nextLong:(J)J
+invokestatic Long.valueOf:(J)Long;
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc_w String valid-item-seed
+aastore
+invokevirtual ConfigFileManager.setValue:(Object;[String;)Boolean;
+pop
+goto          101
+aload_1
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String interval
+aastore
+dup
+iconst_2
+ldc_w String general
+aastore
+dup
+iconst_3
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+invokevirtual ConfigFileManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          349
+aload_1
+iconst_m1
+invokestatic Integer.valueOf:(I)Integer;
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String interval
+aastore
+dup
+iconst_2
+ldc_w String general
+aastore
+dup
+iconst_3
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+istore        7
+iload         7
+ifle          333
+aload         6
+iload         7
+invokestatic BlockTickerUtil.getGeneralIntervalBlockTicker:(BlockTicker;I)BlockTicker;
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2735,  0           // InvokeDynamic #0:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+goto          349
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2742,  0           // InvokeDynamic #1:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.warning:(String;)V
+aload_1
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String interval
+aastore
+dup
+iconst_2
+ldc_w String independent
+aastore
+dup
+iconst_3
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+invokevirtual ConfigFileManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          485
+aload_1
+iconst_m1
+invokestatic Integer.valueOf:(I)Integer;
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String interval
+aastore
+dup
+iconst_2
+ldc_w String independent
+aastore
+dup
+iconst_3
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+istore        7
+iload         7
+iconst_1
+if_icmple     469
+aload         6
+iload         7
+invokestatic BlockTickerUtil.getIndependentIntervalBlockTicker:(BlockTicker;I)BlockTicker;
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2748,  0           // InvokeDynamic #2:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+goto          485
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2749,  0           // InvokeDynamic #3:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.warning:(String;)V
+aload_1
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String range-limit
+aastore
+dup
+iconst_2
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+dup
+iconst_3
+ldc_w String range
+aastore
+invokevirtual ConfigFileManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          783
+aload_1
+iconst_m1
+invokestatic Integer.valueOf:(I)Integer;
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String range-limit
+aastore
+dup
+iconst_2
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+dup
+iconst_3
+ldc_w String range
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+istore        7
+iload         7
+ifle          767
+aload_1
+iconst_0
+invokestatic Integer.valueOf:(I)Integer;
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String range-limit
+aastore
+dup
+iconst_2
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+dup
+iconst_3
+ldc_w String mul-range
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+istore        8
+aload_1
+iconst_0
+invokestatic Boolean.valueOf:(Z)Boolean;
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String range-limit
+aastore
+dup
+iconst_2
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+dup
+iconst_3
+ldc_w String drop-self
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Boolean
+invokevirtual Boolean.booleanValue:()Z
+istore        9
+aload_1
+ldc_w String {1} is not allowed to be placed too closely
+iconst_4
+anewarray String
+dup
+iconst_0
+ldc_w String tweak
+aastore
+dup
+iconst_1
+ldc_w String range-limit
+aastore
+dup
+iconst_2
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aastore
+dup
+iconst_3
+ldc_w String message
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast String
+astore        10
+aload         6
+iload         7
+iload         8
+iload         9
+aload         10
+invokestatic BlockTickerUtil.getRangeLimitBlockTicker:(BlockTicker;String;)BlockTicker;
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2766,  0           // InvokeDynamic #4:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+iload         9
+ifeq          764
+invokestatic FinalTechChanged.logger:()Logger;
+ldc_w String Please be carefully if you installed slimefun addon \'基岩科技\'(BedrockTechnology) and you set drop-self as true.
+invokevirtual Logger.warning:(String;)V
+invokestatic FinalTechChanged.logger:()Logger;
+ldc_w String There is a duplication bug, and we may fix it in next version
+invokevirtual Logger.warning:(String;)V
+goto          783
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2771,  0           // InvokeDynamic #5:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.warning:(String;)V
+aload         6
+invokevirtual BlockTicker.isSynchronized:()Z
+ifne          830
+invokestatic FinalTechChanged.getForceSlimefunMultiThread:()Z
+ifne          826
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.isAsyncSlimefunItem:(String;)Z
+ifne          826
+invokestatic FinalTechChanged.getAsyncSlimefunPluginSet:()Set;
+aload         5
+invokeinterface #2676,  1         // InterfaceMethod SlimefunAddon.getName:()String;
+invokeinterface #2787,  2         // InterfaceMethod Set.contains:(Object;)Z
+ifeq          830
+iconst_1
+goto          831
+iconst_0
+istore        7
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.isAntiAccelerateSlimefunItem:(String;)Z
+ifne          862
+invokestatic FinalTechChanged.getAntiAccelerateSlimefunPluginSet:()Set;
+aload         5
+invokeinterface #2676,  1         // InterfaceMethod SlimefunAddon.getName:()String;
+invokeinterface #2787,  2         // InterfaceMethod Set.contains:(Object;)Z
+ifeq          866
+iconst_1
+goto          867
+iconst_0
+istore        8
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.isPerformanceLimitSlimefunItem:(String;)Z
+ifne          898
+invokestatic FinalTechChanged.getPerformanceLimitSlimefunPluginSet:()Set;
+aload         5
+invokeinterface #2676,  1         // InterfaceMethod SlimefunAddon.getName:()String;
+invokeinterface #2787,  2         // InterfaceMethod Set.contains:(Object;)Z
+ifeq          902
+iconst_1
+goto          903
+iconst_0
+istore        9
+iload         7
+ifne          920
+iload         8
+ifne          920
+iload         9
+ifeq          993
+aload         6
+iload         7
+iload         8
+iload         9
+invokestatic BlockTickerUtil.generateBlockTicker:(BlockTicker;ZZZ)BlockTicker;
+astore        6
+iload         8
+ifeq          963
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.addAntiAccelerateSlimefunItem:(String;)Z
+pop
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2807,  0           // InvokeDynamic #6:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+iload         9
+ifeq          993
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.addPerformanceLimitSlimefunItem:(String;)Z
+pop
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2811,  0           // InvokeDynamic #7:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+aload_1
+iconst_0
+invokestatic Boolean.valueOf:(Z)Boolean;
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc_w String super-ban
+aastore
+invokevirtual ConfigFileManager.getOrDefault:(Object;[String;)Object;
+checkcast Boolean
+invokevirtual Boolean.booleanValue:()Z
+ifeq          1050
+aload         4
+invokevirtual SlimefunItem.isDisabled:()Z
+ifeq          1050
+aconst_null
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2817,  0           // InvokeDynamic #8:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+goto          1123
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.isNoBlockTickerSlimefunItem:(String;)Z
+ifeq          1083
+aconst_null
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2817,  0           // InvokeDynamic #8:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+goto          1123
+invokestatic FinalTechChanged.getNoBlockTickerSlimefunPluginSet:()Set;
+aload         5
+invokeinterface #2824,  1         // InterfaceMethod SlimefunAddon.getJavaPlugin:()JavaPlugin;
+invokevirtual JavaPlugin.getName:()String;
+invokeinterface #2787,  2         // InterfaceMethod Set.contains:(Object;)Z
+ifeq          1123
+aconst_null
+astore        6
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokedynamic #2817,  0           // InvokeDynamic #8:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+aload         4
+invokevirtual SlimefunItem.getBlockTicker:()BlockTicker;
+aload         6
+if_acmpeq     1241
+ldc SlimefunItem
+astore        10
+aload         10
+ldc_w String blockTicker
+invokevirtual Class.getDeclaredField:(String;)Field;
+astore        11
+aload         11
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload         11
+aload         4
+aload         6
+invokevirtual Field.set:(Object;Object;)V
+aload         11
+iconst_0
+invokevirtual Field.setAccessible:(Z)V
+aload         6
+ifnonnull     1206
+aload         10
+ldc_w String ticking
+invokevirtual Class.getDeclaredField:(String;)Field;
+astore        12
+aload         12
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload         12
+aload         4
+iconst_0
+invokestatic Boolean.valueOf:(Z)Boolean;
+invokevirtual Field.set:(Object;Object;)V
+aload         12
+iconst_0
+invokevirtual Field.setAccessible:(Z)V
+iload         7
+ifeq          1241
+invokestatic FinalTechChanged.logger:()Logger;
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+aload         4
+invokevirtual SlimefunItem.getItemName:()String;
+invokedynamic #2834,  0           // InvokeDynamic #9:makeConcatWithConstants:(String;String;)String;
+invokevirtual Logger.info:(String;)V
+aload         4
+invokevirtual SlimefunItem.getId:()String;
+invokestatic FinalTechChanged.addAsyncSlimefunItem:(String;)Z
+pop
+iinc          0, 1
+goto          18
+goto          1262
+astore_1
+aload_1
+invokevirtual Exception.printStackTrace:()V
+iinc          0, 1
+iload_0
+invokestatic registerBlockTicker:(I)V
+return
+    Exception table:
+       from    to  target type
+           0  1247  1250   Class Exception
+
+  public static void dataLossFix();
+    Code:
+invokestatic FinalTechChanged.getInstance:()FinalTechChanged;
+invokevirtual FinalTechChanged.getServer:()Server;
+invokeinterface #2844,  1         // InterfaceMethod Server.getWorlds:()List;
+invokeinterface #1812,  1         // InterfaceMethod List.iterator:()Iterator;
+astore_0
+aload_0
+invokeinterface #1818,  1         // InterfaceMethod Iterator.hasNext:()Z
+ifeq          426
+aload_0
+invokeinterface #1824,  1         // InterfaceMethod Iterator.next:()Object;
+checkcast World
+astore_1
+aload_1
+invokestatic BlockStorage.getStorage:(World;)BlockStorage;
+astore_2
+aload_2
+ifnull        423
+aload_2
+ldc_w BlockStorage
+ldc_w String inventories
+invokestatic ReflectionUtil.getProperty:(Object;Class;String;)Object;
+checkcast Map
+astore_3
+aload_3
+ifnull        415
+iconst_0
+istore        4
+invokestatic FinalTechChanged.logger:()Logger;
+aload_1
+invokeinterface #2867,  1         // InterfaceMethod World.getName:()String;
+invokedynamic #2868,  0           // InvokeDynamic #10:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+aload_3
+invokeinterface #2869,  1         // InterfaceMethod Map.entrySet:()Set;
+invokeinterface #2872,  1         // InterfaceMethod Set.iterator:()Iterator;
+astore        5
+aload         5
+invokeinterface #1818,  1         // InterfaceMethod Iterator.hasNext:()Z
+ifeq          370
+aload         5
+invokeinterface #1824,  1         // InterfaceMethod Iterator.next:()Object;
+checkcast Map$Entry
+astore        6
+aload         6
+invokeinterface #2875,  1         // InterfaceMethod Map$Entry.getKey:()Object;
+checkcast Location
+astore        7
+aload         7
+invokevirtual Location.getBlock:()Block;
+invokeinterface #2884,  1         // InterfaceMethod Block.getType:()Material;
+invokevirtual Material.isAir:()Z
+ifeq          149
+goto          96
+aload         7
+invokestatic LocationInfo.get:(Location;)LocationInfo;
+astore        8
+aload         8
+ifnonnull     367
+aload         6
+invokeinterface #2900,  1         // InterfaceMethod Map$Entry.getValue:()Object;
+checkcast BlockMenu
+invokevirtual BlockMenu.getPreset:()BlockMenuPreset;
+invokevirtual BlockMenuPreset.getID:()String;
+astore        9
+aload         9
+invokestatic SlimefunItem.getById:(String;)SlimefunItem;
+astore        10
+aload         10
+ifnull        367
+aload         10
+instanceof AbstractMachine
+ifne          367
+aload         10
+invokevirtual SlimefunItem.getItem:()ItemStack;
+invokevirtual ItemStack.getType:()Material;
+aload         7
+invokevirtual Location.getBlock:()Block;
+invokeinterface #2884,  1         // InterfaceMethod Block.getType:()Material;
+invokevirtual Material.equals:(Object;)Z
+ifeq          367
+invokestatic FinalTechChanged.logger:()Logger;
+aload         7
+invokestatic String.valueOf:(Object;)String;
+aload         9
+aload         10
+invokevirtual SlimefunItem.getItemName:()String;
+invokedynamic #2931,  0           // InvokeDynamic #11:makeConcatWithConstants:(String;String;String;)String;
+invokevirtual Logger.warning:(String;)V
+aload         9
+invokestatic FinalTechChanged.getDataLossFixCustomMap:(String;)Map;
+astore        11
+aload         11
+ifnonnull     274
+invokestatic FinalTechChanged.logger:()Logger;
+aload         9
+invokedynamic #2938,  0           // InvokeDynamic #12:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.warning:(String;)V
+goto          96
+aload         7
+ldc_w String id
+aload         9
+invokestatic BlockStorage.addBlockInfo:(Location;String;String;)V
+aload         11
+invokeinterface #2869,  1         // InterfaceMethod Map.entrySet:()Set;
+invokeinterface #2872,  1         // InterfaceMethod Set.iterator:()Iterator;
+astore        12
+aload         12
+invokeinterface #1818,  1         // InterfaceMethod Iterator.hasNext:()Z
+ifeq          348
+aload         12
+invokeinterface #1824,  1         // InterfaceMethod Iterator.next:()Object;
+checkcast Map$Entry
+astore        13
+aload         7
+aload         13
+invokeinterface #2875,  1         // InterfaceMethod Map$Entry.getKey:()Object;
+checkcast String
+aload         13
+invokeinterface #2900,  1         // InterfaceMethod Map$Entry.getValue:()Object;
+checkcast String
+invokestatic BlockStorage.addBlockInfo:(Location;String;String;)V
+goto          298
+invokestatic FinalTechChanged.logger:()Logger;
+aload         7
+invokestatic String.valueOf:(Object;)String;
+invokedynamic #2945,  0           // InvokeDynamic #13:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+iinc          4, 1
+goto          96
+iload         4
+ifle          406
+invokestatic FinalTechChanged.logger:()Logger;
+iload         4
+iload         4
+iconst_1
+if_icmpne     392
+ldc_w String  is
+goto          395
+ldc_w String s are
+invokedynamic #2950,  0           // InvokeDynamic #14:makeConcatWithConstants:(String;)String;
+invokevirtual Logger.info:(String;)V
+goto          415
+invokestatic FinalTechChanged.logger:()Logger;
+ldc_w String Data Loss Fix: nothing changed! This is the best situation!
+invokevirtual Logger.info:(String;)V
+goto          423
+astore_3
+aload_3
+invokevirtual Exception.printStackTrace:()V
+goto          17
+return
+    Exception table:
+       from    to  target type
+          45   415   418   Class Exception
+
+  static {};
+    Code:
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+putstatic BELIEVABLE_PLUGIN_ID_LIST
+return
+}

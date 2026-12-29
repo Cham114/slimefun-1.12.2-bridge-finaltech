@@ -1,0 +1,79 @@
+Compiled from "Gearwheel.java"
+public class io.taraxacum.finaltech.core.item.unusable.Gearwheel extends io.taraxacum.finaltech.core.item.unusable.UnusableSlimefunItem implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  public io.taraxacum.finaltech.core.item.unusable.Gearwheel(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[], org.bukkit.inventory.ItemStack);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+aload         5
+invokespecial UnusableSlimefunItem."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+new ShapedRecipe
+dup
+new NamespacedKey
+dup
+aload_0
+invokevirtual getAddon:()SlimefunAddon;
+invokeinterface #17,  1           // InterfaceMethod SlimefunAddon.getJavaPlugin:()JavaPlugin;
+aload_0
+invokevirtual getId:()String;
+invokespecial NamespacedKey."<init>":(Plugin;String;)V
+aload_0
+invokevirtual getRecipeOutput:()ItemStack;
+invokespecial ShapedRecipe."<init>":(NamespacedKey;ItemStack;)V
+astore_1
+aload_1
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String ggg
+aastore
+dup
+iconst_1
+ldc String ddd
+aastore
+dup
+iconst_2
+ldc String aaa
+aastore
+invokevirtual ShapedRecipe.shape:([String;)ShapedRecipe;
+pop
+aload_1
+bipush        103
+getstatic Material.POLISHED_GRANITE:Material;
+invokevirtual ShapedRecipe.setIngredient:(Material;)ShapedRecipe;
+pop
+aload_1
+bipush        100
+getstatic Material.POLISHED_DIORITE:Material;
+invokevirtual ShapedRecipe.setIngredient:(Material;)ShapedRecipe;
+pop
+aload_1
+bipush        97
+getstatic Material.POLISHED_ANDESITE:Material;
+invokevirtual ShapedRecipe.setIngredient:(Material;)ShapedRecipe;
+pop
+aload_0
+invokevirtual getAddon:()SlimefunAddon;
+invokeinterface #17,  1           // InterfaceMethod SlimefunAddon.getJavaPlugin:()JavaPlugin;
+invokevirtual JavaPlugin.getServer:()Server;
+aload_1
+invokeinterface #71,  2           // InterfaceMethod Server.addRecipe:(Recipe;)Z
+pop
+aload_0
+iconst_1
+invokevirtual setUseableInWorkbench:(Z)SlimefunItem;
+pop
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

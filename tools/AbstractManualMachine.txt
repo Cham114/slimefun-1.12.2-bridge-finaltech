@@ -1,0 +1,61 @@
+Compiled from "AbstractManualMachine.java"
+public abstract class io.taraxacum.finaltech.core.item.machine.manual.AbstractManualMachine extends io.taraxacum.finaltech.core.item.machine.AbstractMachine {
+  private io.taraxacum.finaltech.core.menu.manual.AbstractManualMachineMenu menu;
+
+  public io.taraxacum.finaltech.core.item.machine.manual.AbstractManualMachine(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockPlaceHandler onBlockPlace();
+    Code:
+getstatic MachineUtil.BLOCK_PLACE_HANDLER_PLACER_DENY:BlockPlaceHandler;
+areturn
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockBreakHandler onBlockBreak();
+    Code:
+aload_0
+invokestatic MachineUtil.simpleBlockBreakerHandler:(AbstractMachine;)BlockBreakHandler;
+areturn
+
+  protected final io.taraxacum.finaltech.core.menu.manual.AbstractManualMachineMenu setMachineMenu();
+    Code:
+aload_0
+aload_0
+invokevirtual newMachineMenu:()AbstractManualMachineMenu;
+putfield menu:AbstractManualMachineMenu;
+aload_0
+getfield menu:AbstractManualMachineMenu;
+areturn
+
+  protected boolean isSynchronized();
+    Code:
+iconst_0
+ireturn
+
+  protected final io.taraxacum.finaltech.core.menu.manual.AbstractManualMachineMenu getMachineMenu();
+    Code:
+aload_0
+getfield menu:AbstractManualMachineMenu;
+ifnonnull     15
+aload_0
+aload_0
+invokevirtual newMachineMenu:()AbstractManualMachineMenu;
+putfield menu:AbstractManualMachineMenu;
+aload_0
+getfield menu:AbstractManualMachineMenu;
+areturn
+
+  protected abstract io.taraxacum.finaltech.core.menu.manual.AbstractManualMachineMenu newMachineMenu();
+
+  protected io.taraxacum.finaltech.core.menu.AbstractMachineMenu setMachineMenu();
+    Code:
+aload_0
+invokevirtual setMachineMenu:()AbstractManualMachineMenu;
+areturn
+}

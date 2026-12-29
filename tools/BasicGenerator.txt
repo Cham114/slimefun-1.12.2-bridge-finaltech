@@ -1,0 +1,275 @@
+Compiled from "BasicGenerator.java"
+public class io.taraxacum.finaltech.core.item.machine.range.cube.generator.BasicGenerator extends io.taraxacum.finaltech.core.item.machine.range.cube.generator.AbstractCubeElectricGenerator {
+  private final int energy;
+
+  private final int range;
+
+  public io.taraxacum.finaltech.core.item.machine.range.cube.generator.BasicGenerator(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractCubeElectricGenerator."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+iconst_1
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String energy
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield energy:I
+aload_0
+iconst_2
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String range
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield range:I
+return
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload         4
+invokevirtual BlockMenu.hasViewer:()Z
+istore        5
+aload_0
+invokevirtual getAddon:()SlimefunAddon;
+invokeinterface #52,  1           // InterfaceMethod SlimefunAddon.getJavaPlugin:()JavaPlugin;
+astore        6
+iconst_0
+istore        7
+aload_0
+invokevirtual getInputSlot:()[I
+astore        8
+aload         8
+arraylength
+istore        9
+iconst_0
+istore        10
+iload         10
+iload         9
+if_icmpge     202
+aload         8
+iload         10
+iaload
+istore        11
+aload         4
+iload         11
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+astore        12
+aload         12
+aload_0
+invokevirtual getItem:()ItemStack;
+invokestatic ItemStackUtil.isItemSimilar:(ItemStack;ItemStack;)Z
+ifeq          111
+ldc int 2147483647
+aload_0
+invokevirtual getEnergy:()I
+idiv
+aload         12
+invokevirtual ItemStack.getAmount:()I
+if_icmpge     96
+ldc int 2147483647
+goto          106
+aload_0
+invokevirtual getEnergy:()I
+aload         12
+invokevirtual ItemStack.getAmount:()I
+imul
+istore        7
+goto          202
+aload         12
+invokestatic ItemStackUtil.isItemNull:(ItemStack;)Z
+ifne          190
+getstatic FinalTechItems.STORAGE_CARD:StorageCard;
+aload         12
+invokevirtual StorageCard.verifyItem:(ItemStack;)Z
+ifeq          190
+aload         12
+invokestatic StringItemUtil.parseItemInCard:(ItemStack;)ItemStack;
+aload_0
+invokevirtual getItem:()ItemStack;
+invokestatic ItemStackUtil.isItemSimilar:(ItemStack;ItemStack;)Z
+ifeq          190
+aload         12
+invokestatic StringItemUtil.parseAmountInCard:(ItemStack;)String;
+getstatic StringNumberUtil.INTEGER_MAX_VALUE:String;
+invokestatic StringNumberUtil.min:(String;String;)String;
+invokestatic Integer.parseInt:(String;)I
+istore        13
+ldc int 2147483647
+aload_0
+invokevirtual getEnergy:()I
+idiv
+iload         13
+if_icmpge     178
+ldc int 2147483647
+goto          185
+aload_0
+invokevirtual getEnergy:()I
+iload         13
+imul
+istore        7
+goto          202
+aload_0
+invokevirtual getEnergy:()I
+istore        7
+iinc          10, 1
+goto          41
+iconst_4
+iload         7
+invokestatic Math.min:(II)I
+istore        8
+aload_0
+aload_1
+aload_0
+invokevirtual getRange:()I
+aload_0
+iload         8
+iload         5
+aload         6
+invokedynamic #132,  0            // InvokeDynamic #0:apply:(BasicGenerator;JavaPlugin;)RangeMachine$RangeFunction;
+invokevirtual cubeFunction:(Block;RangeMachine$RangeFunction;)I
+istore        9
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload         4
+invokevirtual BlockMenu.hasViewer:()Z
+ifeq          275
+aload_0
+aload         4
+iconst_4
+aload_0
+iconst_2
+anewarray String
+dup
+iconst_0
+iload         9
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_1
+iload         8
+invokestatic String.valueOf:(I)String;
+aastore
+invokevirtual updateMenu:(BlockMenu;SlimefunItem;[String;)V
+return
+
+  protected int getEnergy();
+    Code:
+aload_0
+getfield energy:I
+ireturn
+
+  protected int getRange();
+    Code:
+aload_0
+getfield range:I
+ireturn
+
+  private java.lang.Integer lambda$tick$2(int, boolean, org.bukkit.plugin.java.JavaPlugin, org.bukkit.Location);
+    Code:
+aload         4
+invokestatic LocationInfo.get:(Location;)LocationInfo;
+astore        5
+aload         5
+ifnull        138
+aload_0
+getfield notAllowedId:Set;
+aload         5
+invokevirtual LocationInfo.getId:()String;
+invokeinterface #163,  2          // InterfaceMethod Set.contains:(Object;)Z
+ifne          138
+aload         5
+invokevirtual LocationInfo.getSlimefunItem:()SlimefunItem;
+astore        7
+aload         7
+instanceof EnergyNetComponent
+ifeq          138
+aload         7
+checkcast EnergyNetComponent
+astore        6
+aload         6
+invokeinterface #175,  1          // InterfaceMethod EnergyNetComponent.getEnergyComponentType:()EnergyNetComponentType;
+getstatic EnergyNetComponentType.GENERATOR:EnergyNetComponentType;
+if_acmpeq     138
+invokestatic FinalTechChanged.getLocationRunnableFactory:()ServerRunnableLockFactory;
+aload         5
+invokevirtual LocationInfo.getId:()String;
+invokestatic FinalTechChanged.isAsyncSlimefunItem:(String;)Z
+aload_0
+aload         6
+iload_1
+aload         5
+invokedynamic #195,  0            // InvokeDynamic #1:run:(BasicGenerator;EnergyNetComponent;LocationInfo;)Runnable;
+iconst_1
+anewarray Location
+dup
+iconst_0
+aload         4
+aastore
+invokestatic BlockTickerUtil.runTask:(ServerRunnableLockFactory;Runnable;[Object;)V
+iload_2
+ifeq          133
+aload         4
+invokevirtual Location.clone:()Location;
+astore        7
+aload_3
+invokevirtual JavaPlugin.getServer:()Server;
+invokeinterface #217,  1          // InterfaceMethod Server.getScheduler:()BukkitScheduler;
+aload_3
+aload_3
+aload         7
+invokedynamic #223,  0            // InvokeDynamic #2:run:(JavaPlugin;Location;)Runnable;
+invokeinterface #226,  3          // InterfaceMethod BukkitScheduler.runTaskAsynchronously:(Plugin;Runnable;)BukkitTask;
+pop
+iconst_1
+invokestatic Integer.valueOf:(I)Integer;
+areturn
+iconst_0
+invokestatic Integer.valueOf:(I)Integer;
+areturn
+
+  private static void lambda$tick$1(org.bukkit.plugin.java.JavaPlugin, org.bukkit.Location);
+    Code:
+aload_0
+getstatic Particle.WAX_OFF:Particle;
+lconst_0
+iconst_1
+anewarray Block
+dup
+iconst_0
+aload_1
+invokevirtual Location.getBlock:()Block;
+aastore
+invokestatic ParticleUtil.drawCubeByBlock:(Plugin;Particle;J[Block;)V
+return
+
+  private void lambda$tick$0(io.github.thebusybiscuit.slimefun4.core.attributes.EnergyNetComponent, int, io.taraxacum.libs.slimefun.dto.LocationInfo);
+    Code:
+aload_0
+aload_1
+iload_2
+aload_3
+invokevirtual chargeMachine:(EnergyNetComponent;LocationInfo;)V
+return
+}

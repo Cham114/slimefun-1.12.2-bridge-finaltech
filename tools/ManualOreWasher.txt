@@ -1,0 +1,197 @@
+Compiled from "ManualOreWasher.java"
+public class io.taraxacum.finaltech.core.item.machine.manual.craft.ManualOreWasher extends io.taraxacum.finaltech.core.item.machine.manual.craft.AbstractManualCraftMachine {
+  public io.taraxacum.finaltech.core.item.machine.manual.craft.ManualOreWasher(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractManualCraftMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+astore_1
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.IRON_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.GOLD_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.COPPER_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.TIN_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.ZINC_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.ALUMINUM_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.MAGNESIUM_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.LEAD_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_1
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_2
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.SILVER_DUST:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic SlimefunItems.STONE_CHUNK:SlimefunItemStack;
+aastore
+iconst_1
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #28,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+aload_0
+new RandomMachineRecipe
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.SIFTED_ORE:SlimefunItemStack;
+aastore
+aload_1
+invokespecial RandomMachineRecipe."<init>":([ItemStack;List;)V
+invokevirtual registerRecipe:(MachineRecipe;)V
+aload_0
+new ItemStack
+dup
+getstatic Material.SAND:Material;
+iconst_2
+invokespecial ItemStack."<init>":(Material;I)V
+getstatic SlimefunItems.SALT:SlimefunItemStack;
+invokevirtual registerRecipe:(ItemStack;ItemStack;)V
+aload_0
+getstatic SlimefunItems.PULVERIZED_ORE:SlimefunItemStack;
+getstatic SlimefunItems.PURE_ORE_CLUSTER:SlimefunItemStack;
+invokevirtual registerRecipe:(ItemStack;ItemStack;)V
+return
+}

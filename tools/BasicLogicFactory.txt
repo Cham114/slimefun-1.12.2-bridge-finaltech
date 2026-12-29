@@ -1,0 +1,39 @@
+Compiled from "BasicLogicFactory.java"
+public class io.taraxacum.finaltech.core.item.machine.template.basic.BasicLogicFactory extends io.taraxacum.finaltech.core.item.machine.template.basic.AbstractBasicMachine {
+  public io.taraxacum.finaltech.core.item.machine.template.basic.BasicLogicFactory(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractBasicMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+aload_0
+iconst_3
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.LOGIC_FALSE:SlimefunItemStack;
+aastore
+dup
+iconst_1
+getstatic FinalTechItemStacks.LOGIC_TRUE:SlimefunItemStack;
+aastore
+dup
+iconst_2
+getstatic FinalTechItems.BUG:Bug;
+invokevirtual Bug.getValidItem:()ItemStack;
+aastore
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+getstatic FinalTechItemStacks.ENTROPY:SlimefunItemStack;
+aastore
+invokevirtual registerRecipe:([ItemStack;[ItemStack;)V
+return
+}

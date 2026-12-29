@@ -1,0 +1,211 @@
+Compiled from "DustFactoryStone.java"
+public class io.taraxacum.finaltech.core.item.machine.DustFactoryStone extends io.taraxacum.finaltech.core.item.machine.AbstractMachine implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  private final double SLEEP;
+
+  public io.taraxacum.finaltech.core.item.machine.DustFactoryStone(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+iconst_1
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String sleep
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+i2d
+putfield SLEEP:D
+return
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockPlaceHandler onBlockPlace();
+    Code:
+new DustFactoryStone$1
+dup
+aload_0
+iconst_0
+invokespecial DustFactoryStone$1."<init>":(DustFactoryStone;Z)V
+areturn
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockBreakHandler onBlockBreak();
+    Code:
+aload_0
+invokestatic MachineUtil.simpleBlockBreakerHandler:(AbstractMachine;)BlockBreakHandler;
+areturn
+
+  protected io.taraxacum.finaltech.core.menu.AbstractMachineMenu setMachineMenu();
+    Code:
+new OrderedDustFactoryStoneMenu
+dup
+aload_0
+invokespecial OrderedDustFactoryStoneMenu."<init>":(AbstractMachine;)V
+areturn
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload         4
+invokevirtual BlockMenu.toInventory:()Inventory;
+aload_0
+invokevirtual getInputSlot:()[I
+invokestatic MachineUtil.slotCount:(Inventory;[I)I
+aload_0
+invokevirtual getInputSlot:()[I
+arraylength
+if_icmpeq     27
+return
+new HashSet
+dup
+aload_0
+invokevirtual getInputSlot:()[I
+arraylength
+invokespecial HashSet."<init>":(I)V
+astore        5
+new ItemWrapper
+dup
+aload         4
+aload_0
+invokevirtual getInputSlot:()[I
+iconst_0
+iaload
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+invokespecial ItemWrapper."<init>":(ItemStack;)V
+astore        6
+iconst_1
+istore        7
+aload_0
+invokevirtual getInputSlot:()[I
+astore        8
+aload         8
+arraylength
+istore        9
+iconst_0
+istore        10
+iload         10
+iload         9
+if_icmpge     141
+aload         8
+iload         10
+iaload
+istore        11
+aload         4
+iload         11
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+astore        12
+aload         5
+aload         12
+invokevirtual ItemStack.getAmount:()I
+invokestatic Integer.valueOf:(I)Integer;
+invokeinterface #88,  2           // InterfaceMethod Set.add:(Object;)Z
+pop
+iload         7
+ifeq          135
+aload         6
+aload         12
+invokestatic ItemStackUtil.isItemSimilar:(ItemWrapper;ItemStack;)Z
+ifne          135
+iconst_0
+istore        7
+iinc          10, 1
+goto          78
+aload_0
+invokevirtual getInputSlot:()[I
+astore        8
+aload         8
+arraylength
+istore        9
+iconst_0
+istore        10
+iload         10
+iload         9
+if_icmpge     185
+aload         8
+iload         10
+iaload
+istore        11
+aload         4
+iload         11
+getstatic ItemStackUtil.AIR:ItemStack;
+invokevirtual BlockMenu.replaceExistingItem:(ItemStack;)V
+iinc          10, 1
+goto          155
+aload         5
+invokeinterface #108,  1          // InterfaceMethod Set.size:()I
+aload_0
+invokevirtual getInputSlot:()[I
+arraylength
+if_icmpne     227
+iload         7
+ifeq          227
+aload         4
+getstatic FinalTechItems.ORDERED_DUST:OrderedDust;
+invokevirtual OrderedDust.getValidItem:()ItemStack;
+aload_0
+invokevirtual getOutputSlot:()[I
+invokestatic JavaUtil.shuffle:([I)[I
+invokevirtual BlockMenu.pushItem:(ItemStack;[I)ItemStack;
+pop
+goto          268
+invokestatic Math.random:()D
+aload         5
+invokeinterface #108,  1          // InterfaceMethod Set.size:()I
+i2d
+aload_0
+invokevirtual getInputSlot:()[I
+arraylength
+i2d
+ddiv
+dcmpg
+ifge          268
+aload         4
+getstatic FinalTechItems.UNORDERED_DUST:UnorderedDust;
+invokevirtual UnorderedDust.getValidItem:()ItemStack;
+aload_0
+invokevirtual getOutputSlot:()[I
+invokestatic JavaUtil.shuffle:([I)[I
+invokevirtual BlockMenu.pushItem:(ItemStack;[I)ItemStack;
+pop
+return
+
+  protected boolean isSynchronized();
+    Code:
+iconst_0
+ireturn
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String %.2f
+iconst_1
+anewarray Object
+dup
+iconst_0
+ldc2_w double 100.0d
+aload_0
+invokevirtual getInputSlot:()[I
+arraylength
+i2d
+ddiv
+invokestatic Double.valueOf:(D)Double;
+aastore
+invokestatic String.format:(String;[Object;)String;
+aastore
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

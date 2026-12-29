@@ -1,0 +1,19 @@
+from pathlib import Path
+import subprocess,zipfile,tempfile,re
+here=Path(__file__).resolve().parent
+root=here.parents[3]
+jar=next(root.glob('1.21.11*/粘液*/server/plugins/*FinalTECH*.jar'))
+cfr=root/'1.12.2ae2/build/cfr.jar'
+with zipfile.ZipFile(jar) as z, tempfile.TemporaryDirectory(dir=here) as tmp:
+    files={n:z.read(n) for n in z.namelist() if n.endswith('.class')}
+    ranking=sorted(((len(b),n) for n,b in files.items() if b'GEARWHEEL' in b or b'ORDERED_DUST' in b),reverse=True)
+    print(ranking[:18],flush=True)
+    for length,n in ranking[:10]:
+        if length<4000:continue
+        cl=Path(tmp)/Path(n).name
+        cl.write_bytes(files[n]); r=subprocess.run(['java','-Dfile.encoding=UTF-8','-jar',str(cfr),str(cl),'--silent','true'],stdout=subprocess.PIPE,stderr=subprocess.PIPE)
+        text=r.stdout.decode('utf8',errors='replace')
+        text=re.sub(r'\s*\(ItemStack\)\s*',' ',text)
+        text=re.sub(r'(?:io|org|me|com|top)\.(?:[a-zA-Z_0-9]+\.)+([A-Z][A-Za-z0-9_$]+)',r'\1',text)
+        (here/(cl.stem+'.tmp')).write_text(text,encoding='utf8')
+        print(cl.stem,len(text),r.stderr[:200],flush=True)

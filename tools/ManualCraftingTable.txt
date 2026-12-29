@@ -1,0 +1,93 @@
+Compiled from "ManualCraftingTable.java"
+public class io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCraftingTable extends io.taraxacum.finaltech.core.item.machine.manual.craft.AbstractManualCraftMachine {
+  public io.taraxacum.finaltech.core.item.machine.manual.craft.ManualCraftingTable(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractManualCraftMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+aload_0
+invokevirtual getAddon:()SlimefunAddon;
+invokeinterface #13,  1           // InterfaceMethod SlimefunAddon.getJavaPlugin:()JavaPlugin;
+invokevirtual JavaPlugin.getServer:()Server;
+invokeinterface #25,  1           // InterfaceMethod Server.recipeIterator:()Iterator;
+astore_1
+aload_1
+invokeinterface #31,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          189
+aload_1
+invokeinterface #37,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast Recipe
+astore_2
+aload_2
+instanceof ShapedRecipe
+ifeq          149
+aload_2
+checkcast ShapedRecipe
+invokevirtual ShapedRecipe.getIngredientMap:()Map;
+invokeinterface #49,  1           // InterfaceMethod Map.entrySet:()Set;
+astore_3
+new ArrayList
+dup
+aload_3
+invokeinterface #57,  1           // InterfaceMethod Set.size:()I
+invokespecial ArrayList."<init>":(I)V
+astore        4
+aload_3
+invokeinterface #66,  1           // InterfaceMethod Set.iterator:()Iterator;
+astore        5
+aload         5
+invokeinterface #31,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          123
+aload         5
+invokeinterface #37,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast Map$Entry
+astore        6
+aload         4
+aload         6
+invokeinterface #71,  1           // InterfaceMethod Map$Entry.getValue:()Object;
+checkcast ItemStack
+invokeinterface #76,  2           // InterfaceMethod List.add:(Object;)Z
+pop
+goto          80
+aload_0
+iconst_0
+aload         4
+invokestatic ItemStackUtil.getNoNullItemArray:(List;)[ItemStack;
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload_2
+invokeinterface #88,  1           // InterfaceMethod Recipe.getResult:()ItemStack;
+aastore
+invokevirtual registerRecipeInCard:(I[ItemStack;[ItemStack;)V
+goto          186
+aload_2
+instanceof ShapelessRecipe
+ifeq          186
+aload_2
+checkcast ShapelessRecipe
+invokevirtual ShapelessRecipe.getIngredientList:()List;
+astore_3
+aload_0
+iconst_0
+aload_3
+invokestatic ItemStackUtil.getNoNullItemArray:(List;)[ItemStack;
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload_2
+invokeinterface #88,  1           // InterfaceMethod Recipe.getResult:()ItemStack;
+aastore
+invokevirtual registerRecipeInCard:(I[ItemStack;[ItemStack;)V
+goto          18
+return
+}

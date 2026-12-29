@@ -1,0 +1,187 @@
+Compiled from "DustFactoryOperation.java"
+public class io.taraxacum.finaltech.core.operation.DustFactoryOperation implements io.github.thebusybiscuit.slimefun4.core.machines.MachineOperation {
+  private final int amountDifficulty;
+
+  private final int typeDifficulty;
+
+  private final io.taraxacum.libs.plugin.dto.ItemWrapper[] matchItemList;
+
+  private int amountCount;
+
+  private int typeCount;
+
+  public io.taraxacum.finaltech.core.operation.DustFactoryOperation(int, int);
+    Code:
+aload_0
+invokespecial Object."<init>":()V
+aload_0
+iconst_0
+putfield amountCount:I
+aload_0
+iconst_0
+putfield typeCount:I
+aload_0
+iload_1
+putfield amountDifficulty:I
+aload_0
+iload_2
+putfield typeDifficulty:I
+aload_0
+iload_2
+iconst_1
+iadd
+anewarray ItemWrapper
+putfield matchItemList:[ItemWrapper;
+return
+
+  public void addItem(org.bukkit.inventory.ItemStack);
+    Code:
+aload_1
+invokestatic ItemStackUtil.isItemNull:(ItemStack;)Z
+ifeq          8
+return
+aload_0
+dup
+getfield amountCount:I
+aload_1
+invokevirtual ItemStack.getAmount:()I
+iadd
+putfield amountCount:I
+aload_0
+getfield amountCount:I
+aload_0
+getfield amountDifficulty:I
+iconst_1
+iadd
+if_icmple     44
+aload_0
+aload_0
+getfield amountDifficulty:I
+iconst_1
+iadd
+putfield amountCount:I
+aload_0
+getfield typeCount:I
+aload_0
+getfield typeDifficulty:I
+if_icmpgt     126
+iconst_1
+istore_2
+iconst_0
+istore_3
+iload_3
+aload_0
+getfield typeCount:I
+if_icmpge     95
+aload_0
+getfield matchItemList:[ItemWrapper;
+iload_3
+aaload
+astore        4
+aload_1
+aload         4
+invokestatic ItemStackUtil.isItemSimilar:(ItemStack;ItemWrapper;)Z
+ifeq          89
+iconst_0
+istore_2
+goto          95
+iinc          3, 1
+goto          59
+iload_2
+ifeq          126
+aload_0
+getfield matchItemList:[ItemWrapper;
+aload_0
+dup
+getfield typeCount:I
+dup_x1
+iconst_1
+iadd
+putfield typeCount:I
+new ItemWrapper
+dup
+aload_1
+invokestatic ItemStackUtil.cloneItem:(ItemStack;)ItemStack;
+invokespecial ItemWrapper."<init>":(ItemStack;)V
+aastore
+return
+
+  public int getAmountCount();
+    Code:
+aload_0
+getfield amountCount:I
+ireturn
+
+  public int getTypeCount();
+    Code:
+aload_0
+getfield typeCount:I
+ireturn
+
+  public int getAmountDifficulty();
+    Code:
+aload_0
+getfield amountDifficulty:I
+ireturn
+
+  public int getTypeDifficulty();
+    Code:
+aload_0
+getfield typeDifficulty:I
+ireturn
+
+  public boolean isFinished();
+    Code:
+aload_0
+getfield amountCount:I
+aload_0
+getfield amountDifficulty:I
+if_icmplt     26
+aload_0
+getfield typeCount:I
+aload_0
+getfield typeDifficulty:I
+if_icmplt     26
+iconst_1
+goto          27
+iconst_0
+ireturn
+
+  public org.bukkit.inventory.ItemStack getResult();
+    Code:
+aload_0
+getfield amountCount:I
+aload_0
+getfield amountDifficulty:I
+if_icmpne     29
+aload_0
+getfield typeCount:I
+aload_0
+getfield typeDifficulty:I
+if_icmpne     29
+getstatic FinalTechItems.ORDERED_DUST:OrderedDust;
+invokevirtual OrderedDust.getValidItem:()ItemStack;
+areturn
+aload_0
+invokevirtual isFinished:()Z
+ifeq          43
+getstatic FinalTechItems.UNORDERED_DUST:UnorderedDust;
+invokevirtual UnorderedDust.getValidItem:()ItemStack;
+areturn
+aconst_null
+areturn
+
+  public void addProgress(int);
+    Code:
+return
+
+  public int getProgress();
+    Code:
+iconst_0
+ireturn
+
+  public int getTotalTicks();
+    Code:
+iconst_0
+ireturn
+}

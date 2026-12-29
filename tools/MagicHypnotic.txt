@@ -1,0 +1,177 @@
+Compiled from "MagicHypnotic.java"
+public class io.taraxacum.finaltech.core.item.usable.MagicHypnotic extends io.taraxacum.finaltech.core.item.usable.UsableSlimefunItem implements io.taraxacum.finaltech.core.interfaces.RecipeItem {
+  private final int interval;
+
+  private final int threshold;
+
+  public io.taraxacum.finaltech.core.item.usable.MagicHypnotic(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial UsableSlimefunItem."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+sipush        500
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String interval
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield interval:I
+aload_0
+iconst_2
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String threshold
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield threshold:I
+return
+
+  protected void function(io.github.thebusybiscuit.slimefun4.api.events.PlayerRightClickEvent);
+    Code:
+aload_1
+invokevirtual PlayerRightClickEvent.cancel:()V
+aload_1
+invokevirtual PlayerRightClickEvent.getPlayer:()Player;
+astore_2
+invokestatic PotionEffectType.values:()[PotionEffectType;
+astore_3
+aload_3
+invokestatic FinalTechChanged.getRandom:()Random;
+aload_3
+arraylength
+invokevirtual Random.nextInt:(I)I
+aaload
+astore        4
+iconst_0
+istore        5
+iconst_0
+istore        6
+aload_2
+invokeinterface #64,  1           // InterfaceMethod Player.getActivePotionEffects:()Collection;
+invokeinterface #70,  1           // InterfaceMethod Collection.iterator:()Iterator;
+astore        7
+aload         7
+invokeinterface #76,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          147
+aload         7
+invokeinterface #82,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast PotionEffect
+astore        8
+aload         8
+invokevirtual PotionEffect.getType:()PotionEffectType;
+aload         4
+invokevirtual Object.equals:(Object;)Z
+ifeq          134
+iconst_1
+istore        5
+aload_2
+aload         8
+invokevirtual PotionEffect.getType:()PotionEffectType;
+invokeinterface #98,  2           // InterfaceMethod Player.removePotionEffect:(PotionEffectType;)V
+aload_2
+new PotionEffect
+dup
+aload         8
+invokevirtual PotionEffect.getType:()PotionEffectType;
+aload         8
+invokevirtual PotionEffect.getDuration:()I
+aload_2
+invokeinterface #105,  1          // InterfaceMethod Player.getLevel:()I
+iadd
+iconst_1
+iadd
+aload         8
+invokevirtual PotionEffect.getAmplifier:()I
+invokespecial PotionEffect."<init>":(PotionEffectType;II)V
+invokeinterface #114,  2          // InterfaceMethod Player.addPotionEffect:(PotionEffect;)Z
+pop
+goto          147
+iload         6
+aload         8
+invokevirtual PotionEffect.getDuration:()I
+iadd
+istore        6
+goto          44
+iload         5
+ifne          177
+aload_2
+new PotionEffect
+dup
+aload         4
+aload_2
+invokeinterface #105,  1          // InterfaceMethod Player.getLevel:()I
+iconst_1
+iadd
+iconst_0
+invokespecial PotionEffect."<init>":(PotionEffectType;II)V
+invokeinterface #114,  2          // InterfaceMethod Player.addPotionEffect:(PotionEffect;)Z
+pop
+invokestatic FinalTechChanged.getRandom:()Random;
+invokevirtual Random.nextDouble:()D
+aload_2
+invokeinterface #64,  1           // InterfaceMethod Player.getActivePotionEffects:()Collection;
+invokeinterface #122,  1          // InterfaceMethod Collection.size:()I
+i2d
+invokestatic PotionEffectType.values:()[PotionEffectType;
+arraylength
+i2d
+ddiv
+dcmpl
+ifle          222
+new VoidCurse
+dup
+iload         6
+iconst_1
+invokespecial VoidCurse."<init>":(II)V
+aload_2
+ldc LivingEntity
+invokestatic TaskTicker.applyOrAddTo:(TickerTask;Object;Class;)TaskTicker;
+pop
+aload_1
+invokevirtual PlayerRightClickEvent.getItem:()ItemStack;
+astore        7
+aload         7
+aload         7
+invokevirtual ItemStack.getAmount:()I
+iconst_1
+isub
+invokevirtual ItemStack.setAmount:(I)V
+return
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_0
+anewarray String
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+
+  int getThreshold();
+    Code:
+aload_0
+getfield threshold:I
+ireturn
+
+  int getInterval();
+    Code:
+aload_0
+getfield interval:I
+ireturn
+}

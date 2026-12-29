@@ -1,0 +1,1018 @@
+Compiled from "RecipeUtil.java"
+public class io.taraxacum.finaltech.util.RecipeUtil {
+  public io.taraxacum.finaltech.util.RecipeUtil();
+    Code:
+aload_0
+invokespecial Object."<init>":()V
+return
+
+  public static void registerRecipeBySlimefunId(io.taraxacum.finaltech.core.interfaces.RecipeItem, java.lang.String);
+    Code:
+aload_1
+invokestatic SlimefunItem.getById:(String;)SlimefunItem;
+astore_2
+aload_2
+instanceof Composter
+ifne          19
+aload_2
+instanceof Crucible
+ifeq          35
+aload_2
+checkcast RecipeDisplayItem
+invokeinterface #19,  1           // InterfaceMethod RecipeDisplayItem.getDisplayRecipes:()List;
+astore_3
+aload_0
+aload_3
+invokestatic registerRecipeBySimpleDisplayRecipe:(RecipeItem;List;)V
+return
+aload_2
+invokevirtual Object.getClass:()Class;
+ldc String getMachineRecipes
+invokestatic ReflectionUtil.getMethod:(Class;String;)Method;
+astore_3
+aload_3
+ifnull        206
+aload_3
+invokevirtual Method.getReturnType:()Class;
+ldc List
+invokevirtual Object.equals:(Object;)Z
+ifeq          206
+aload_3
+iconst_1
+invokevirtual Method.setAccessible:(Z)V
+aload_3
+aload_2
+iconst_0
+anewarray Object
+invokevirtual Method.invoke:(Object;[Object;)Object;
+checkcast List
+astore        4
+aload         4
+ifnull        205
+aload         4
+invokeinterface #60,  1           // InterfaceMethod List.iterator:()Iterator;
+astore        5
+aload         5
+invokeinterface #64,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          205
+aload         5
+invokeinterface #70,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast MachineRecipe
+astore        6
+iconst_0
+istore        7
+aload         6
+invokevirtual MachineRecipe.getOutput:()[ItemStack;
+astore        8
+aload         8
+arraylength
+istore        9
+iconst_0
+istore        10
+iload         10
+iload         9
+if_icmpge     180
+aload         8
+iload         10
+aaload
+astore        11
+aload         11
+invokestatic SlimefunItem.getByItem:(ItemStack;)SlimefunItem;
+astore        12
+aload         12
+ifnull        174
+aload         12
+invokevirtual SlimefunItem.isDisabled:()Z
+ifeq          174
+iconst_1
+istore        7
+goto          180
+iinc          10, 1
+goto          134
+iload         7
+ifne          202
+aload_0
+iconst_0
+aload         6
+invokevirtual MachineRecipe.getInput:()[ItemStack;
+aload         6
+invokevirtual MachineRecipe.getOutput:()[ItemStack;
+invokeinterface #90,  4           // InterfaceMethod RecipeItem.registerRecipeInCard:(I[ItemStack;[ItemStack;)V
+goto          94
+return
+aload_2
+invokevirtual Object.getClass:()Class;
+ldc String getRecipes
+invokestatic ReflectionUtil.getMethod:(Class;String;)Method;
+astore_3
+aload_3
+ifnull        381
+aload_3
+iconst_1
+invokevirtual Method.setAccessible:(Z)V
+aload_3
+aload_2
+iconst_0
+anewarray Object
+invokevirtual Method.invoke:(Object;[Object;)Object;
+checkcast List
+astore        4
+aload         4
+ifnull        380
+iconst_0
+istore        5
+iload         5
+iconst_2
+imul
+iconst_1
+iadd
+aload         4
+invokeinterface #98,  1           // InterfaceMethod List.size:()I
+if_icmpge     380
+aload         4
+iload         5
+iconst_2
+imul
+invokeinterface #102,  2          // InterfaceMethod List.get:(I)Object;
+checkcast "[ItemStack;"
+astore        6
+aload         4
+iload         5
+iconst_2
+imul
+iconst_1
+iadd
+invokeinterface #102,  2          // InterfaceMethod List.get:(I)Object;
+checkcast "[ItemStack;"
+astore        7
+iconst_0
+istore        8
+aload         7
+astore        9
+aload         9
+arraylength
+istore        10
+iconst_0
+istore        11
+iload         11
+iload         10
+if_icmpge     358
+aload         9
+iload         11
+aaload
+astore        12
+aload         12
+invokestatic SlimefunItem.getByItem:(ItemStack;)SlimefunItem;
+astore        13
+aload         13
+ifnull        352
+aload         13
+invokevirtual SlimefunItem.isDisabled:()Z
+ifeq          352
+iconst_1
+istore        8
+goto          358
+iinc          11, 1
+goto          312
+iload         8
+ifne          374
+aload_0
+iconst_0
+aload         6
+aload         7
+invokeinterface #90,  4           // InterfaceMethod RecipeItem.registerRecipeInCard:(I[ItemStack;[ItemStack;)V
+iinc          5, 1
+goto          247
+return
+aload_2
+instanceof RecipeDisplayItem
+ifeq          405
+aload_2
+checkcast RecipeDisplayItem
+invokeinterface #19,  1           // InterfaceMethod RecipeDisplayItem.getDisplayRecipes:()List;
+astore        4
+aload_0
+aload         4
+invokestatic registerRecipeBySimpleDisplayRecipe:(RecipeItem;List;)V
+goto          450
+astore_3
+aload_3
+invokevirtual ReflectiveOperationException.printStackTrace:()V
+aload_0
+invokeinterface #117,  1          // InterfaceMethod RecipeItem.clearRecipe:()V
+aload_2
+instanceof RecipeDisplayItem
+ifeq          446
+aload_2
+checkcast RecipeDisplayItem
+invokeinterface #19,  1           // InterfaceMethod RecipeDisplayItem.getDisplayRecipes:()List;
+astore        4
+aload_0
+aload         4
+invokestatic registerRecipeBySimpleDisplayRecipe:(RecipeItem;List;)V
+goto          450
+aload_3
+invokevirtual ReflectiveOperationException.printStackTrace:()V
+return
+    Exception table:
+       from    to  target type
+           5    34   408   Class InvocationTargetException
+           5    34   408   Class IllegalAccessException
+          35   205   408   Class InvocationTargetException
+          35   205   408   Class IllegalAccessException
+         206   380   408   Class InvocationTargetException
+         206   380   408   Class IllegalAccessException
+         381   405   408   Class InvocationTargetException
+         381   405   408   Class IllegalAccessException
+
+  public static void registerRecipeByRecipeType(io.taraxacum.finaltech.core.interfaces.RecipeItem, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType);
+    Code:
+invokestatic Slimefun.getRegistry:()SlimefunRegistry;
+invokevirtual SlimefunRegistry.getEnabledSlimefunItems:()List;
+astore_2
+aload_2
+invokeinterface #60,  1           // InterfaceMethod List.iterator:()Iterator;
+astore_3
+aload_3
+invokeinterface #64,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          66
+aload_3
+invokeinterface #70,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast SlimefunItem
+astore        4
+aload         4
+invokevirtual SlimefunItem.isDisabled:()Z
+ifne          63
+aload_1
+aload         4
+invokevirtual SlimefunItem.getRecipeType:()RecipeType;
+invokevirtual RecipeType.equals:(Object;)Z
+ifeq          63
+aload_0
+iconst_0
+aload         4
+invokeinterface #138,  3          // InterfaceMethod RecipeItem.registerRecipeInCard:(SlimefunItem;)V
+goto          14
+return
+
+  public static void registerRecipeBySimpleDisplayRecipe(io.taraxacum.finaltech.core.interfaces.RecipeItem, java.util.List<org.bukkit.inventory.ItemStack>);
+    Code:
+iconst_0
+istore_2
+iload_2
+aload_1
+invokeinterface #98,  1           // InterfaceMethod List.size:()I
+if_icmpge     99
+iconst_0
+istore_3
+aload_1
+iload_2
+iconst_1
+iadd
+invokeinterface #102,  2          // InterfaceMethod List.get:(I)Object;
+checkcast ItemStack
+astore        4
+aload         4
+invokestatic SlimefunItem.getByItem:(ItemStack;)SlimefunItem;
+astore        5
+aload         5
+ifnull        46
+aload         5
+invokevirtual SlimefunItem.isDisabled:()Z
+istore_3
+iload_3
+ifne          93
+aload_0
+iconst_0
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload_1
+iload_2
+invokeinterface #102,  2          // InterfaceMethod List.get:(I)Object;
+checkcast ItemStack
+aastore
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload_1
+iload_2
+iconst_1
+iadd
+invokeinterface #102,  2          // InterfaceMethod List.get:(I)Object;
+checkcast ItemStack
+aastore
+invokeinterface #90,  4           // InterfaceMethod RecipeItem.registerRecipeInCard:(I[ItemStack;[ItemStack;)V
+iinc          2, 2
+goto          2
+return
+
+  public static void registerDescriptiveRecipeWithBorder(io.taraxacum.libs.plugin.dto.LanguageManager, io.taraxacum.finaltech.core.interfaces.RecipeItem, java.lang.String...);
+    Code:
+aload_1
+invokeinterface #143,  1          // InterfaceMethod RecipeItem.getId:()String;
+astore_3
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+invokevirtual LanguageManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          47
+aload_0
+aload_1
+aload_2
+invokestatic registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+aload_1
+invokeinterface #168,  1          // InterfaceMethod RecipeItem.registerBorder:()V
+return
+
+  public static void registerDescriptiveRecipe(io.taraxacum.libs.plugin.dto.LanguageManager, io.taraxacum.finaltech.core.interfaces.RecipeItem, java.lang.String...);
+    Code:
+aload_1
+invokeinterface #143,  1          // InterfaceMethod RecipeItem.getId:()String;
+astore_3
+iconst_1
+istore        4
+iload         4
+iinc          4, 1
+invokestatic String.valueOf:(I)String;
+astore        5
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String name
+aastore
+invokevirtual LanguageManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          498
+aconst_null
+astore        6
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String output
+aastore
+invokevirtual LanguageManager.containPath:([String;)Boolean;
+invokevirtual Boolean.booleanValue:()Z
+ifeq          177
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String output
+aastore
+invokevirtual LanguageManager.getString:([String;)String;
+astore        7
+aload         7
+invokestatic SlimefunItem.getById:(String;)SlimefunItem;
+astore        8
+aload         8
+ifnull        155
+aload         8
+invokevirtual SlimefunItem.getItem:()ItemStack;
+astore        6
+goto          177
+aload         7
+invokestatic Material.getMaterial:(String;)Material;
+ifnull        177
+new ItemStack
+dup
+aload         7
+invokestatic Material.getMaterial:(String;)Material;
+invokespecial ItemStack."<init>":(Material;)V
+astore        6
+aload         6
+ifnull        342
+aload_2
+arraylength
+ifne          262
+aload_1
+aload         6
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String name
+aastore
+invokevirtual LanguageManager.getString:([String;)String;
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String lore
+aastore
+invokevirtual LanguageManager.getStringArray:([String;)[String;
+invokeinterface #202,  4          // InterfaceMethod RecipeItem.registerDescriptiveRecipe:(ItemStack;String;[String;)V
+goto          495
+aload_1
+aload         6
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String name
+aastore
+invokevirtual LanguageManager.getString:([String;)String;
+aload_0
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String lore
+aastore
+invokevirtual LanguageManager.getStringArray:([String;)[String;
+aload_2
+invokevirtual LanguageManager.replaceStringArray:([String;[String;)[String;
+invokeinterface #202,  4          // InterfaceMethod RecipeItem.registerDescriptiveRecipe:(ItemStack;String;[String;)V
+goto          495
+aload_2
+arraylength
+ifne          420
+aload_1
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String name
+aastore
+invokevirtual LanguageManager.getString:([String;)String;
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String lore
+aastore
+invokevirtual LanguageManager.getStringArray:([String;)[String;
+invokeinterface #209,  3          // InterfaceMethod RecipeItem.registerDescriptiveRecipe:(String;[String;)V
+goto          495
+aload_1
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String name
+aastore
+invokevirtual LanguageManager.getString:([String;)String;
+aload_0
+aload_0
+iconst_5
+anewarray String
+dup
+iconst_0
+ldc String items
+aastore
+dup
+iconst_1
+aload_3
+aastore
+dup
+iconst_2
+ldc String info
+aastore
+dup
+iconst_3
+aload         5
+aastore
+dup
+iconst_4
+ldc String lore
+aastore
+invokevirtual LanguageManager.getStringArray:([String;)[String;
+aload_2
+invokevirtual LanguageManager.replaceStringArray:([String;[String;)[String;
+invokeinterface #209,  3          // InterfaceMethod RecipeItem.registerDescriptiveRecipe:(String;[String;)V
+goto          10
+return
+
+  public static void registerGoldPan(io.taraxacum.finaltech.core.interfaces.RecipeItem);
+    Code:
+getstatic SlimefunItems.GOLD_PAN:SlimefunItemStack;
+ldc GoldPan
+invokevirtual SlimefunItemStack.getItem:(Class;)SlimefunItem;
+checkcast GoldPan
+astore_1
+aload_1
+invokevirtual Object.getClass:()Class;
+ldc String drops
+invokestatic ReflectionUtil.getField:(Class;String;)Field;
+astore_2
+aload_2
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload_2
+aload_1
+invokevirtual Field.get:(Object;)Object;
+checkcast Set
+astore_3
+new ArrayList
+dup
+aload_3
+invokeinterface #241,  1          // InterfaceMethod Set.size:()I
+invokespecial ArrayList."<init>":(I)V
+astore        4
+aload_3
+invokeinterface #245,  1          // InterfaceMethod Set.iterator:()Iterator;
+astore        5
+aload         5
+invokeinterface #64,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          122
+aload         5
+invokeinterface #70,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast GoldPanDrop
+astore        6
+aload         4
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload         6
+invokevirtual GoldPanDrop.getOutput:()ItemStack;
+aastore
+aload         6
+invokevirtual GoldPanDrop.getValue:()Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+goto          59
+aload_0
+new RandomMachineRecipe
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+aload_1
+invokevirtual GoldPan.getInputMaterial:()Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+aload         4
+invokespecial RandomMachineRecipe."<init>":([ItemStack;List;)V
+invokeinterface #275,  2          // InterfaceMethod RecipeItem.registerRecipe:(MachineRecipe;)V
+goto          327
+astore_2
+aload_2
+invokevirtual Exception.printStackTrace:()V
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+astore_3
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.FLINT:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+bipush        40
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.CLAY_BALL:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+bipush        20
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.SIFTED_ORE:SlimefunItemStack;
+aastore
+bipush        35
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.IRON_NUGGET:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+iconst_5
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_0
+new RandomMachineRecipe
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+aload_1
+invokevirtual GoldPan.getInputMaterial:()Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+aload_3
+invokespecial RandomMachineRecipe."<init>":([ItemStack;List;)V
+invokeinterface #275,  2          // InterfaceMethod RecipeItem.registerRecipe:(MachineRecipe;)V
+return
+    Exception table:
+       from    to  target type
+          12   155   158   Class Exception
+
+  public static void registerNetherGoldPan(io.taraxacum.finaltech.core.interfaces.RecipeItem);
+    Code:
+getstatic SlimefunItems.NETHER_GOLD_PAN:SlimefunItemStack;
+ldc_w NetherGoldPan
+invokevirtual SlimefunItemStack.getItem:(Class;)SlimefunItem;
+checkcast NetherGoldPan
+astore_1
+aload_1
+invokevirtual Object.getClass:()Class;
+ldc String drops
+invokestatic ReflectionUtil.getField:(Class;String;)Field;
+astore_2
+aload_2
+iconst_1
+invokevirtual Field.setAccessible:(Z)V
+aload_2
+aload_1
+invokevirtual Field.get:(Object;)Object;
+checkcast Set
+astore_3
+new ArrayList
+dup
+aload_3
+invokeinterface #241,  1          // InterfaceMethod Set.size:()I
+invokespecial ArrayList."<init>":(I)V
+astore        4
+aload_3
+invokeinterface #245,  1          // InterfaceMethod Set.iterator:()Iterator;
+astore        5
+aload         5
+invokeinterface #64,  1           // InterfaceMethod Iterator.hasNext:()Z
+ifeq          123
+aload         5
+invokeinterface #70,  1           // InterfaceMethod Iterator.next:()Object;
+checkcast GoldPanDrop
+astore        6
+aload         4
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+aload         6
+invokevirtual GoldPanDrop.getOutput:()ItemStack;
+aastore
+aload         6
+invokevirtual GoldPanDrop.getValue:()Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+goto          60
+aload_0
+new RandomMachineRecipe
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+aload_1
+invokevirtual NetherGoldPan.getInputMaterial:()Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+aload         4
+invokespecial RandomMachineRecipe."<init>":([ItemStack;List;)V
+invokeinterface #275,  2          // InterfaceMethod RecipeItem.registerRecipe:(MachineRecipe;)V
+goto          328
+astore_2
+aload_2
+invokevirtual Exception.printStackTrace:()V
+new ArrayList
+dup
+invokespecial ArrayList."<init>":()V
+astore_3
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.FLINT:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+bipush        40
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.CLAY_BALL:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+bipush        20
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+getstatic SlimefunItems.SIFTED_ORE:SlimefunItemStack;
+aastore
+bipush        35
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_3
+new RandomMachineRecipe$RandomOutput
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+getstatic Material.IRON_NUGGET:Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+iconst_5
+invokespecial RandomMachineRecipe$RandomOutput."<init>":([ItemStack;I)V
+invokeinterface #263,  2          // InterfaceMethod List.add:(Object;)Z
+pop
+aload_0
+new RandomMachineRecipe
+dup
+iconst_1
+anewarray ItemStack
+dup
+iconst_0
+new ItemStack
+dup
+aload_1
+invokevirtual NetherGoldPan.getInputMaterial:()Material;
+invokespecial ItemStack."<init>":(Material;)V
+aastore
+aload_3
+invokespecial RandomMachineRecipe."<init>":([ItemStack;List;)V
+invokeinterface #275,  2          // InterfaceMethod RecipeItem.registerRecipe:(MachineRecipe;)V
+return
+    Exception table:
+       from    to  target type
+          13   156   159   Class Exception
+
+  public static io.taraxacum.finaltech.core.item.unusable.ReplaceableCard getReplaceableCard(org.bukkit.inventory.ItemStack);
+    Code:
+aload_0
+invokestatic ItemStackUtil.isItemNull:(ItemStack;)Z
+ifne          17
+aload_0
+invokevirtual ItemStack.getType:()Material;
+invokestatic ReplaceableCard.getByMaterial:(Material;)ReplaceableCard;
+ifnonnull     19
+aconst_null
+areturn
+aload_0
+new ItemStack
+dup
+aload_0
+invokevirtual ItemStack.getType:()Material;
+invokespecial ItemStack."<init>":(Material;)V
+invokestatic ItemStackUtil.isItemSimilar:(ItemStack;ItemStack;)Z
+ifne          39
+aconst_null
+areturn
+aload_0
+invokevirtual ItemStack.getType:()Material;
+invokestatic ReplaceableCard.getByMaterial:(Material;)ReplaceableCard;
+areturn
+}

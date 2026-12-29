@@ -1,0 +1,240 @@
+Compiled from "DustGenerator.java"
+public class io.taraxacum.finaltech.core.item.machine.DustGenerator extends io.taraxacum.finaltech.core.item.machine.AbstractMachine implements io.taraxacum.finaltech.core.interfaces.RecipeItem,io.taraxacum.finaltech.core.interfaces.MenuUpdater,io.github.thebusybiscuit.slimefun4.core.attributes.EnergyNetProvider {
+  private final java.lang.String keyCount;
+
+  private final int capacity;
+
+  private final long countLimit;
+
+  public io.taraxacum.finaltech.core.item.machine.DustGenerator(io.github.thebusybiscuit.slimefun4.api.items.ItemGroup, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItemStack, io.github.thebusybiscuit.slimefun4.api.recipes.RecipeType, org.bukkit.inventory.ItemStack[]);
+    Code:
+aload_0
+aload_1
+aload_2
+aload_3
+aload         4
+invokespecial AbstractMachine."<init>":(ItemGroup;SlimefunItemStack;RecipeType;[ItemStack;)V
+aload_0
+ldc String count
+putfield keyCount:String;
+aload_0
+ldc int 536870911
+invokestatic Integer.valueOf:(I)Integer;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+ldc String capacity
+aastore
+invokestatic ConfigUtil.getOrDefaultItemSetting:(Object;SlimefunItem;[String;)Object;
+checkcast Integer
+invokevirtual Integer.intValue:()I
+putfield capacity:I
+aload_0
+aload_0
+getfield capacity:I
+i2l
+putfield countLimit:J
+return
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockPlaceHandler onBlockPlace();
+    Code:
+new DustGenerator$1
+dup
+aload_0
+iconst_0
+invokespecial DustGenerator$1."<init>":(DustGenerator;Z)V
+areturn
+
+  protected io.github.thebusybiscuit.slimefun4.core.handlers.BlockBreakHandler onBlockBreak();
+    Code:
+aload_0
+invokestatic MachineUtil.simpleBlockBreakerHandler:(AbstractMachine;)BlockBreakHandler;
+areturn
+
+  protected io.taraxacum.finaltech.core.menu.AbstractMachineMenu setMachineMenu();
+    Code:
+new DustGeneratorMenu
+dup
+aload_0
+invokespecial DustGeneratorMenu."<init>":(AbstractMachine;)V
+areturn
+
+  protected void tick(org.bukkit.block.Block, io.github.thebusybiscuit.slimefun4.api.items.SlimefunItem, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_1
+invokestatic BlockStorage.getInventory:(Block;)BlockMenu;
+astore        4
+aload_1
+invokeinterface #65,  1           // InterfaceMethod Block.getLocation:()Location;
+astore        5
+aload_3
+ldc String count
+invokevirtual Config.getString:(String;)String;
+invokestatic Long.parseLong:(String;)J
+ldc2_w long 2147483647l
+lrem
+lstore        6
+iconst_0
+istore        8
+aload_0
+invokevirtual getInputSlot:()[I
+astore        9
+aload         9
+arraylength
+istore        10
+iconst_0
+istore        11
+iload         11
+iload         10
+if_icmpge     168
+aload         9
+iload         11
+iaload
+istore        12
+aload         4
+iload         12
+invokevirtual BlockMenu.getItemInSlot:(I)ItemStack;
+astore        13
+getstatic FinalTechItems.UNORDERED_DUST:UnorderedDust;
+aload         13
+invokevirtual UnorderedDust.verifyItem:(ItemStack;)Z
+ifeq          114
+aload         13
+aload         13
+invokevirtual ItemStack.getAmount:()I
+iconst_1
+isub
+invokevirtual ItemStack.setAmount:(I)V
+lload         6
+lconst_1
+ladd
+dup2
+lstore        6
+aload_0
+getfield countLimit:J
+invokestatic Math.min:(JJ)J
+lstore        6
+iconst_1
+istore        8
+goto          168
+getstatic FinalTechItems.ITEM_PHONY:ItemPhony;
+aload         13
+invokevirtual ItemPhony.verifyItem:(ItemStack;)Z
+ifeq          162
+aload         13
+aload         13
+invokevirtual ItemStack.getAmount:()I
+iconst_1
+isub
+invokevirtual ItemStack.setAmount:(I)V
+lload         6
+ldc2_w long 2l
+lmul
+lstore        6
+lload         6
+aload_0
+getfield countLimit:J
+invokestatic Math.min:(JJ)J
+lstore        6
+iconst_1
+istore        8
+goto          168
+iinc          11, 1
+goto          46
+iload         8
+ifne          181
+lload         6
+ldc2_w long 2l
+ldiv
+lstore        6
+lload         6
+l2i
+istore        9
+aload         5
+ldc String count
+lload         6
+invokestatic String.valueOf:(J)String;
+invokestatic BlockStorage.addBlockInfo:(Location;String;String;)V
+lload         6
+lconst_0
+lcmp
+ifle          213
+aload_0
+aload         5
+iload         9
+invokevirtual addCharge:(Location;I)V
+aload         4
+invokevirtual BlockMenu.hasViewer:()Z
+ifeq          261
+aload_0
+aload         4
+iconst_4
+aload_0
+iconst_3
+anewarray String
+dup
+iconst_0
+lload         6
+invokestatic String.valueOf:(J)String;
+aastore
+dup
+iconst_1
+iload         9
+invokestatic String.valueOf:(I)String;
+aastore
+dup
+iconst_2
+aload_0
+aload         5
+invokevirtual getCharge:(Location;)I
+invokestatic String.valueOf:(I)String;
+aastore
+invokevirtual updateMenu:(BlockMenu;SlimefunItem;[String;)V
+return
+
+  protected boolean isSynchronized();
+    Code:
+iconst_0
+ireturn
+
+  public io.github.thebusybiscuit.slimefun4.core.networks.energy.EnergyNetComponentType getEnergyComponentType();
+    Code:
+getstatic EnergyNetComponentType.GENERATOR:EnergyNetComponentType;
+areturn
+
+  public int getGeneratedOutput(org.bukkit.Location, me.mrCookieSlime.CSCoreLibPlugin.Configuration.Config);
+    Code:
+aload_0
+aload_1
+invokevirtual getCharge:(Location;)I
+istore_3
+aload_0
+aload_1
+iconst_0
+invokevirtual setCharge:(Location;I)V
+iload_3
+ireturn
+
+  public int getCapacity();
+    Code:
+aload_0
+getfield capacity:I
+ireturn
+
+  public void registerDefaultRecipes();
+    Code:
+invokestatic FinalTechChanged.getLanguageManager:()LanguageManager;
+aload_0
+iconst_1
+anewarray String
+dup
+iconst_0
+aload_0
+getfield capacity:I
+invokestatic String.valueOf:(I)String;
+aastore
+invokestatic RecipeUtil.registerDescriptiveRecipe:(LanguageManager;RecipeItem;[String;)V
+return
+}

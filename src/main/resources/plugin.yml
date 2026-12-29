@@ -1,0 +1,6 @@
+name: FinalTECH-Changed
+version: 3.1-port.1
+main: io.taraxacum.finaltech.FinalTechChanged
+authors: [Final_ROOT, QYhB05, balugaq]
+description: 乱序技艺 - 改版 | 1.12.2 独立移植
+depend: [Slimefun]
